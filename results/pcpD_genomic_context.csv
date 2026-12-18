@@ -1,0 +1,7 @@
+tipo,início,fim,cadeia,gene,locus_tag,produto,protein_id,distância ao alvo (pb)
+CDS,331,1947,+,pcpB,,PcpB,AAF15368.2,-14
+CDS,1961,2935,+,pcpD,,PcpD,AAA68938.2,0
+CDS,3291,4214,+,pcpR,,PCP degradation regulatory protein,AAA68939.2,356
+CDS,4259,5083,+,,,probable succinoglycan biosynthesis protein,AAM49815.1,1324
+CDS,5144,7441,-,,,probable outer membrane salicin receptor,AAM49816.1,2209
+CDS,7736,8480,-,,,probable TonB-dependent receptor,AAM49817.1,4801

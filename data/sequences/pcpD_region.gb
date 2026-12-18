@@ -1,0 +1,299 @@
+LOCUS       FSU12290                8480 bp    DNA     linear   BCT 26-JUL-2016
+DEFINITION  Sphingobium chlorophenolicum PcpB (pcpB), PcpD (pcpD), PCP
+            degradation regulatory protein (pcpR), probable succinoglycan
+            biosynthesis protein, and probable outer membrane salicin receptor
+            genes, complete cds; and probable TonB-dependent receptor gene,
+            partial cds.
+ACCESSION   U12290 M98557
+VERSION     U12290.2
+KEYWORDS    .
+SOURCE      Sphingobium chlorophenolicum L-1
+  ORGANISM  Sphingobium chlorophenolicum L-1
+            Bacteria; Pseudomonadati; Pseudomonadota; Alphaproteobacteria;
+            Sphingomonadales; Sphingobiaceae; Sphingobium.
+REFERENCE   1  (bases 1 to 2519)
+  AUTHORS   Orser,C.S., Lange,C.C., Xun,L., Zahrt,T.C. and Schneider,B.J.
+  TITLE     Cloning, sequence analysis, and expression of the Flavobacterium
+            pentachlorophenol-4-monooxygenase gene in Escherichia coli
+  JOURNAL   J. Bacteriol. 175 (2), 411-416 (1993)
+   PUBMED   7678243
+REFERENCE   2  (bases 1934 to 4362)
+  AUTHORS   Lange,C.C. and Orser,C.S.
+  TITLE     Molecular analysis of pentachlorophenol degradation by
+            Flavobacterium sp. strain ATCC 39723
+  JOURNAL   Thesis (1994) Microbiology, Molecular Biology and Biochemistry,
+            University of Idaho, Moscow
+REFERENCE   3  (bases 1 to 8480)
+  AUTHORS   Cai,M. and Xun,L.
+  TITLE     Organization and regulation of pentachlorophenol-degrading genes in
+            Sphingobium chlorophenolicum ATCC 39723
+  JOURNAL   Unpublished
+REFERENCE   4  (bases 1 to 8480)
+  AUTHORS   Lange,C.C.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-JUL-1994) Cleston C. Lange, Microbiol., Mol. Biol,
+            Biochemistry, University of Idaho, Life Science Bldg./Gibb Hall,
+            Moscow, ID 83843, USA
+REFERENCE   5  (bases 1 to 8480)
+  AUTHORS   Cai,M. and Xun,L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUN-2002) School of Molecular Biosciences, Washington
+            State University, 301 Science Hall, Pullman, WA 99164-4234, USA
+  REMARK    Sequence update by submitter
+COMMENT     On or before Jun 10, 2002 this sequence version replaced M98557.1,
+            U12290.1.
+FEATURES             Location/Qualifiers
+     source          1..8480
+                     /organism="Sphingobium chlorophenolicum L-1"
+                     /mol_type="genomic DNA"
+                     /strain="ATCC 39723"
+                     /db_xref="ATCC:39723"
+                     /db_xref="taxon:690566"
+     gene            331..1947
+                     /gene="pcpB"
+     CDS             331..1947
+                     /gene="pcpB"
+                     /EC_number="1.14.13.50"
+                     /function="pentachlorophenol + 2NADH + O(2)-->
+                     tetrachloro-p-hydroquinone + NAD(+) + HCl"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="PcpB"
+                     /protein_id="AAF15368.2"
+                     /translation="MSTYPINAPGQSADAAVLIVGGGPTGLIAANELLRRGVSCRMID
+                     RLPVAHQTSKSCTIHARSMEMMEHIGIAARYIETGVRSNGFTFNFENTDANALLDFSV
+                     LPGRYPFITIYNQNETERVLRHDLEATYSFQPEWGTQLLALNQDENGIRADLRLKDGT
+                     KQTISPRWVIGADGVRSRVRECLGIAYEGEDYEENVLQMMDVGIQDFEAGDDWIHYFI
+                     GQDKFVFVTKLPGSNYRVIISDLGGANKSNLEETREAFQGYLSSFDDHATLDEPRWAT
+                     KWRVWKRMATAYRKGNVFLAGDAAHCHSPSGGSGMNVGMQDAFNLGWKIAMVERGEAK
+                     PDLLDTYHTERTPVAQQLLEGTHAMHEIIMGHGKGLTDRIELTQAPGWHDAATYRVSG
+                     MSYNYRDQLVSFNDDRLAGPSAGDRIPDAELAPRIRLFDLVRNTRPTLLVAPATEAEV
+                     AEAEKLRDLIREQWPLVKPVLVRPQGSEESIEGDVHVDSYGQLKREWGDNAKGWAALL
+                     RPDNYIHARAGLDRGDLLVQAIDAMLVRCA"
+     gene            1961..2935
+                     /gene="pcpD"
+     CDS             1961..2935
+                     /gene="pcpD"
+                     /note="probable reductase unit of two-component
+                     monooxygenase"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="PcpD"
+                     /protein_id="AAA68938.2"
+                     /translation="MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHI
+                     GVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPAN
+                     NFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQA
+                     AAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSE
+                     RVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQG
+                     VCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI"
+     gene            3291..4214
+                     /gene="pcpR"
+     CDS             3291..4214
+                     /gene="pcpR"
+                     /function="LysR type transcriptional activator for pcp
+                     genes; positive activator"
+                     /note="involved in transcriptional activation of pcpA,
+                     pcpB, and pcpE genes, respectively"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="PCP degradation regulatory protein"
+                     /protein_id="AAA68939.2"
+                     /translation="MNDSVLPLGHLMVFDALYRHGSAGKAAHALSMPQPTLSRWLAQL
+                     RTHFDDPLFVRTRSGMEPTPLAARAAPHIAEMIAIYRQHVRSELRFDPGTSNRNFRIA
+                     ASDFGQALMLPRLYATLEETAPQVRVTGVNLRHGPLVEELESGSIDIAFGGFPTLSAG
+                     IKTQTLFREEYVCVMRQSHPALTHGLDLEAFRQCRHIIVTAHEFNHVHEQVEARLLEL
+                     LPPESIRFTTENFLVSAVIAEETDVILTIPSRLARWFANRGGLTIFPVPIELPSIEVK
+                     QYWHERYDKDPGNIWLRRVIAKIGFQNPPAE"
+     CDS             4259..5083
+                     /inference="non-experimental evidence, no additional
+                     details recorded"
+                     /note="Orf21"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="probable succinoglycan biosynthesis protein"
+                     /protein_id="AAM49815.1"
+                     /translation="MSVEYMATKFQYTAVIRTNKVDDILLRVVAALREQSVPPEEILF
+                     VDSSGSEDVHASLSKIGRAVKYQGPLNFSRAVNLGVSEVGTGLTLMISSHTVPSTPRL
+                     IEDGWDEAQKVGARIIYWSPPSPDAPNPRRIDIVDRYSYNGRNGLSNSFGMFETAEAV
+                     AFPFREDVFASEDQEWAKRYLERHPDAKIVGVISPDILYLNPGYGDSAAGIAKYVQAE
+                     VAHLLFTARRSAIAPQIAGRIARSMLALSRGRISRARAHVEIVARYLWLSWKGSSA"
+     CDS             complement(5144..7441)
+                     /inference="non-experimental evidence, no additional
+                     details recorded"
+                     /note="Orf22"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="probable outer membrane salicin receptor"
+                     /protein_id="AAM49816.1"
+                     /translation="MKRAEIYLAGGAARKRRIFPATTSLLLASAALLPNTAFSQQAAD
+                     QPATSANQIEDIVVTAQKRSENVQKVPIAISALGGEALANRGFDSLATLTKLAPSIQL
+                     SNFGPIAFVTQRGIGNENSMAGGDPGVAFHFDGVYVGRRVGTLFSAFDSARVEILRGP
+                     QGTLYGRNATGGSINYITKKPVDEFEANADVTIGNYDMWRLRGAINIPVTNGISTRIV
+                     GYKEKRDGFAHNSVPGGTEANDADNYGIRGHILAEVTSNFTALISGAYIHAGGIGSQP
+                     ELRTPFPGSTTGQNLGGPPVPGTNNYLVNGTPLVNDLRPFHEAKNTSEFQDKTFRLIS
+                     ATLDLDLGPAAIKSITAYAKSTFRTQQDADFSSKDLGSLNLDEKARQFSQELQLSSTA
+                     GPGSVFNWIVGAYYFREKGYREITYRGSRYDILAAAAQVPYGFRIAGNVTSESYAFFG
+                     QATVRPTDRWSVTGGLRYTHDEKSGNNMGFQFQPPSYSGPVGGNWQKVTYRVATDYEI
+                     ADAILGYASYSTGYKSGGINQAINPNVANAIFEPEFVKAAELGLKSQFFDKRLQLNLS
+                     AYRNKYDNLQFQIFGPVGPQAFNAEGATVKGIELEFQAAPTSWLRIDGSGAYTDATFD
+                     RQILQGIQLDGNRVQRTPKWTFNLGGSIDFPLGEIADARLRADYSYTGNIYYTAFNRN
+                     TPFPGLAGSDFAPSYQSVDLRAFLYSKDRKWTGELFMTNVFNTVQIGNVFRGIGFTDV
+                     AGGGGPELVTYKPPRQFGLRIGYSF"
+     CDS             complement(7736..>8480)
+                     /inference="non-experimental evidence, no additional
+                     details recorded"
+                     /note="Orf23"
+                     /codon_start=2
+                     /transl_table=11
+                     /product="probable TonB-dependent receptor"
+                     /protein_id="AAM49817.1"
+                     /translation="NLSASYLHSKIKNFSLDDSRDPSGGRSDTVIVKDAASAANCVVQ
+                     PTGAITAQALFAAAPALGALQPVTGTNTSGVFSSCAAILQMIAEPPPAISTLLGVAPG
+                     GPLPFAFNRDLTGAPLSLPSGVAVPLSGNRLPQAPTWKFSAGAQHVSEFDNGMSLVLR
+                     VDLTYTGEYFSRSFNRPVDRIKGYEVVNAQAQLNGQDDKWFVRAFVQNLTANNAITGQ
+                     YVSDPASGLYTNSFTLEPRRYGIAAGFEF"
+ORIGIN      
+        1 ccttatgcgg ccggcacgca ggcctggtct gtgcgtgaac cgggcggctt ataggctccc
+       61 atggtttaac tttgcaacca taatgtcgcc gggcgttacc tttgcgcgat cgcccgcccg
+      121 caagaccgat tccgccgcaa gccgcgctca ttttccggcg caggttattc aggttccgaa
+      181 tgcccccaat tcgaccgcac cgcctattcg acgttaacat ccgcgccggg ctttgatact
+      241 ccggcaaaag caaatgacgg ccaagttcat tatgaacagg cacgttattt ggcagaatcc
+      301 aaagtattca tcgggagaga gattgttatt atgtcgacct atccaatcaa tgcgccgggc
+      361 caatccgccg atgccgcggt tttgatcgtc ggcggcgggc cgacggggct gattgcggcc
+      421 aatgaattgc tgcgccgcgg cgtatcgtgc cgcatgatcg atcgcctgcc ggtcgctcac
+      481 cagacgtcca aatcctgcac catccatgca agatcgatgg agatgatgga acatatcggc
+      541 atcgccgccc gctacataga aacgggcgtc aggagcaacg ggttcacgtt caacttcgag
+      601 aatacggatg cgaacgcgct gctcgacttt tccgtcctgc cgggcagata tccgttcatc
+      661 accatctata accagaatga aaccgaacgg gtgctgcggc acgatctgga ggcgacctac
+      721 agcttccagc cggaatgggg cacgcagttg ctggcgctca atcaggatga aaacggcatc
+      781 cgggctgatc tgaggctgaa ggacgggacg aagcagacga tctccccgcg ctgggtgatc
+      841 ggcgcggacg gcgtgcgcag ccgcgtccgc gaatgcctgg gcatcgccta tgaaggcgag
+      901 gattatgaag aaaatgtcct tcagatgatg gacgtcggca tccaggattt cgaagcgggc
+      961 gacgactgga ttcactattt catcggtcag gacaaattcg tcttcgtgac gaagctgccg
+     1021 ggttccaatt atcgcgtgat tatcagcgac cttggcggcg ccaacaaatc gaatctggaa
+     1081 gaaacgcggg aagccttcca gggctatctc agttccttcg acgatcatgc gacgctcgac
+     1141 gagccgcgtt gggcgaccaa atggcgggtg tggaagcgga tggcgacggc ctatcgcaag
+     1201 ggcaacgtct tcctggcagg cgacgcggcg cattgccatt cgccgtcggg cggcagcggc
+     1261 atgaacgtcg gcatgcagga cgccttcaac ctgggctgga agatcgccat ggtggaacgc
+     1321 ggcgaagcca agcccgacct gctcgacacc tatcataccg aacggacgcc cgtcgcccag
+     1381 cagttgctgg aaggcacgca cgccatgcat gagatcatca tggggcatgg caagggcctg
+     1441 accgaccgca tcgaattgac gcaggcgccc ggttggcatg acgccgccac ctaccgcgtg
+     1501 tcgggcatgt cctataatta tcgcgaccag ctcgtcagct tcaacgacga ccggctggcc
+     1561 ggacccagcg ctggcgaccg cattcccgac gcggaactgg cgccccgcat ccggttgttc
+     1621 gacctggtcc gcaacacccg gccgacgctg ctcgtggcgc ccgcgaccga agcggaagtg
+     1681 gcggaagcgg agaagctgcg cgacctgatc cgcgagcagt ggccgctggt gaagcccgtc
+     1741 ctcgtccgtc cgcagggaag cgaggaatcc atcgagggcg acgtccatgt cgacagctat
+     1801 ggccagctca agcgcgaatg gggcgacaat gcgaagggat gggcggcgct gttgaggccg
+     1861 gacaactaca tccatgcgcg ggcgggcctg gatcgcggcg atcttctggt ccaggcgatc
+     1921 gacgcgatgc ttgtgcgctg cgcctgagga gacccgtgcg atgacaaacc ccgtttcgac
+     1981 aatcgacatg acggtcacgc agatcacccg cgtggccaag gacatcaact cttacgaact
+     2041 tcgcccggaa cccggcgtga tattgccgga gttcaccgcg ggggcgcata tcggcgtttc
+     2101 gcttcccaac gggatccagc gcagctattc gctcgtcaac ccgcagggcg agagggaccg
+     2161 ttacgtgatc acggtcaacc tcgaccgcaa cagccggggc ggttcgcgct acctccacga
+     2221 gcagttgcgg gtcgggcagc gcctgtccat cgtaccgccc gccaataatt tcgccctggt
+     2281 ggagacagcc ccccactccg tcctgttcgc gggcggcatc ggcatcacgc cgatctggtc
+     2341 gatgatccaa cggttgcggg aactcggttc cacctgggag cttcattacg cctgtcgcgg
+     2401 caaggatttc gtcgcctacc gccaggaact ggagcaggcg gcggcggagg ctggagcgag
+     2461 attccacctc cacctcgatg aagaggccga cggcaaattc ctggacctgg cgggccccgt
+     2521 ggcgcaggcg ggccaggaca gcatcttcta ttgctgcggc cctgaggcga tgctccaggc
+     2581 ctataaggcg gcgacggcgg acctgccgtc cgaacgggtg cggttcgaac atttcggcgc
+     2641 ggccttgacc ggcgaaccgg cggacgacgt gttcacggtc gtgctggcgc ggcggtccgg
+     2701 ccaggaattc acggtcgaac cggggatgac gatcctggag acgctgctcc agaacggcat
+     2761 aagccggaat tactcctgca cccagggcgt ctgcggcacc tgcgagacca aggtgctgga
+     2821 gggcgaaccc gatcatcgcg actgggtctt gtccgacgag aagaaggcgt caaattcgac
+     2881 catgttgatc tgctgttcgc tgagcaaatc cccgcggctg gtgctggaca tctgaatcga
+     2941 ccgctcgaag gacgacaatg gcacgcgaaa gatggaagcg aggctcgcgc ctcgcttcca
+     3001 tcatttgcaa gccgccggat cgatcgggcg cggaacccgt cgccgcgacg gccgggacgg
+     3061 gcatcatcct ccagccgggc gggttcgtcc ccgttccggc atttcgcgcg gcgcgacttg
+     3121 cggcgggacg gaaagcggct attctgcccg ccagtgggag agaaaatggc gtacggatca
+     3181 ggacgattgc gatcccaacg gcggtttgcc gacctgctcc gcatggcctc caacgcctct
+     3241 ccgcttcgac cgctcacttt ggcttcccgc cgtgcagatg ggaaccgcgc atgaatgatt
+     3301 ccgtattacc gctcggccat ctgatggtct tcgacgccct gtaccggcat ggcagcgccg
+     3361 ggaaggcggc ccatgcgctt tccatgcccc agcccacgct gagccgctgg ctggcgcagt
+     3421 tgaggacgca tttcgacgat cccctgttcg tgcggacgcg atccggcatg gagccgacgc
+     3481 cgctcgccgc gcgcgccgcg ccgcatatcg cggagatgat cgccatctac cgccagcatg
+     3541 tgcgcagcga actgcgcttc gatcccggca cgtcgaaccg gaatttccgc atagcggcca
+     3601 gcgatttcgg acaggcgctg atgctgccca gactctatgc gacgctggag gagaccgcgc
+     3661 ctcaggtgcg cgtgacgggc gtcaatctgc gccacggccc gctggtggag gaactggagt
+     3721 ccgggagcat cgacatcgcg ttcggcggat tcccaaccct gtcggcgggc atcaagacgc
+     3781 agacgctgtt ccgggaagaa tatgtctgcg tcatgcggca atcccatccc gccctgacgc
+     3841 acggcctgga cctggaggcg ttccggcagt gccgccacat catcgtgacc gcccatgagt
+     3901 tcaatcatgt gcatgagcag gtggaggcgc gcctgctgga gctgctgccg ccggaatcca
+     3961 tccgcttcac gacggaaaac ttcctggtca gcgcggtcat cgccgaggag accgacgtca
+     4021 tcctgaccat accgtccagg ctggcgcgat ggttcgccaa ccggggcggg ctgaccatat
+     4081 ttccggttcc gatcgagttg ccctccatcg aggtcaagca atattggcat gagcgctatg
+     4141 acaaggatcc gggcaatatc tggctgcgcc gcgtgatcgc gaagatcggt ttccagaatc
+     4201 cgccggcgga gtgacaagcg cggcatcatc gactacggca tcgctttctc catgggagat
+     4261 gagcgtggaa tatatggcga ccaaattcca atataccgcc gtcatccgga ccaacaaggt
+     4321 ggacgatatc ttgctgaggg tggttgctgc cctccgtgag cagagcgtgc ctcccgaaga
+     4381 gatattgttc gtggattcct caggcagcga ggatgtgcac gcgtccctct ccaaaatcgg
+     4441 cagggcggtg aaatatcagg ggccgctcaa tttctccagg gcggtcaatc tgggggtttc
+     4501 cgaggtcggg accggactga ccctgatgat cagcagccat accgtgccat cgaccccccg
+     4561 gcttatcgag gatggctggg acgaagcgca gaaggttggg gccaggataa tctactggtc
+     4621 cccgcccagt cccgatgcgc ccaatcccag gcggatcgat atcgtcgatc gatacagcta
+     4681 taatgggcgc aacgggctgt cgaacagttt cggcatgttc gagacggcgg aagccgtcgc
+     4741 ttttcctttt cgcgaagatg tgttcgcttc cgaggatcag gaatgggcca agcgatatct
+     4801 ggaaaggcat ccggacgcca aaattgtcgg cgtcatctcg cctgacattc tttatctcaa
+     4861 tcccggctat ggcgacagcg ccgctggaat tgcgaaatat gtgcaggccg aagtggcgca
+     4921 tctgctgttc actgcgcgca ggtcggccat agcgccgcaa attgcgggcc gcatcgcccg
+     4981 atccatgctg gcgctgtcca ggggcaggat aagccgggcc agggcgcatg tggaaatcgt
+     5041 cgcgcgctat ctgtggttga gctggaaggg cagcagcgct tagccgccct tccccgcgct
+     5101 tgccggttgc ctgcttcatg acgggcaacc ggcacgcatt tcatcagaag gaatagccga
+     5161 tccgcaggcc gaattggcga ggaggcttgt aggtgaccag ttcaggtccg cctcccccgg
+     5221 cgacgtccgt gaagccgatg cccctgaaga cgttgccgat ctggacggta ttgaagacgt
+     5281 tcgtcatgaa caattcaccc gtccatttgc gatccttcga atagaggaag gccctgaggt
+     5341 cgacgctctg atagcttggc gcaaagtccg atccggccag cccagggaac ggcgtgttgc
+     5401 ggttgaaggc cgtgtaatag atgttccccg tgtaggaata gtcggcgcgc agacgggcgt
+     5461 cggcaatctc gccaagcggg aagtcgatgg agccgccgag gttgaacgtc catttgggcg
+     5521 tcctttgcac gcggtttcca tcaagctgga tgccctgcaa gatctgcctg tcgaaggtcg
+     5581 cgtcggtata ggcgcccgaa ccgtcgatgc gcagccatga ggtgggggcc gcctggaatt
+     5641 ccagttctat gcccttgacg gtcgcgcctt ccgcgttgaa ggcctgagga ccgaccgggc
+     5701 cgaatatctg gaattgaaga ttgtcatatt tgttgcggta ggccgacaga ttgagttgaa
+     5761 gccgcttgtc gaagaattgc gatttcaaac ccagttcggc ggccttgacg aattccggct
+     5821 cgaagatcgc gttggcgaca ttgggattga tcgcctggtt gatgccgccc gacttgtagc
+     5881 cggtggaata gcttgcataa cccaatatgg cgtcggcgat ctcatagtcc gtggcgacgc
+     5941 gataggtgac cttctgccag tttccgccga cgggtccgct ataggacggg ggctggaact
+     6001 ggaagcccat gttgttcccg ctcttttcgt catgcgtgta gcgcaggccg cccgtgacgc
+     6061 tccagcggtc ggtcggccgg accgtggcct ggccgaagaa ggcgtaggat tcggaggtga
+     6121 cgttgcccgc gatgcggaaa ccgtagggaa cctgggcagc ggccgccaga atatcgtagc
+     6181 ggctgccgcg ataggtgatt tcgcgatagc ccttttcccg gaaataatag gcgccgacaa
+     6241 tccagttgaa gacgctgccg gggcctgcgg tcgacgaaag ctgaagttcc tgcgagaatt
+     6301 gccgcgcctt ctcatccagg ttgagcgagc cgagatcctt cgaggagaaa tcggcgtcct
+     6361 gctgggtgcg gaaggtcgat ttcgcatagg cggtgatgga tttgatcgcc gccggtccca
+     6421 gatccaggtc cagcgtggcg ctgatcaacc gaaaggtttt gtcctggaac tccgacgtgt
+     6481 tcttggcctc atggaacggc ctgaggtcgt tcaccagcgg cgtgccgttc accagataat
+     6541 tgttggtgcc cggcaccggc ggtccaccca gattctggcc ggtcgtggac cctgggaagg
+     6601 gggtgcgaag ttcgggctgg ctgccgatgc cccctgcatg gatataggct ccggagatga
+     6661 gcgccgtgaa attgctggtc acttcggcca ggatatggcc gcgaatgccg taattgtcgg
+     6721 cgtcattcgc ctccgtcccg ccgggaacgc tgttatgggc gaagccgtcg cgcttctcct
+     6781 tatagcccac gatcctggtg ctgatgccgt tggtgacggg aatgttgatc gcgccgcgca
+     6841 gacgccacat gtcgtagttc ccgatggtga cgtcggcatt cgcctcaaat tcgtccaccg
+     6901 gcttcttggt gatgtagttg atcgacccgc cagtcgcgtt ccgtccgtac agcgtgccct
+     6961 ggggcccgcg caaaatctcg acccgcgcgc tgtcgaaggc ggagaagagg gtgccgaccc
+     7021 gacggcccac atagacgccg tcgaaatgga aggcgacgcc gggatcgccg cccgccatgc
+     7081 tgttttcatt gccgatgccg cgctgggtga cgaaggcgat ggggccgaaa ttgctgagct
+     7141 ggatcgacgg cgccagcttg gtcagcgtcg caaggctgtc gaagcccctg ttcgccagcg
+     7201 cttccccgcc cagggccgag atggcgatcg gcaccttctg gacattttcg ctgcgcttct
+     7261 gcgccgtcac cacaatgtct tcgatctggt tcgccgacgt cgccggttga tcggcggcct
+     7321 gctgggagaa ggcagtattg ggcaacagtg ccgccgaggc gagcaacagc gatgtagttg
+     7381 cagggaaaat ccgtcgtttg cgggccgcgc cccccgccaa atatatttct gcacgcttca
+     7441 tcactgctct ccctctccat gcagcctgtc gctgcgatgc ccgctatccg ttcctggtgc
+     7501 aggcttggca tgcagctaat tgtagtctgg acgagagaag caatttccat atgcgaatga
+     7561 ggttcattca cattcaccat aattggatcg acagtcgcca agaaataact ggcgcgacat
+     7621 ggccgagtaa ttacatctta cgacattcgg ttttcgagaa gaattcattc atttttcata
+     7681 tgagccgaca tggcgatacc tcccttcgcg gacgatatcg ccatggcggc accggtcaga
+     7741 attcgaatcc ggcggcgatg ccgtagcgtc gcggttccag cgtgaagctg ttggtgtaga
+     7801 ggcccgacgc cggatcggac acatattggc cggtgatcgc gttgttcgcg gtcaggttct
+     7861 ggacgaacgc cctgacgaac catttgtcgt cctggccatt gagctgggcc tgggcgttga
+     7921 cgacttcata gcccttgatc ctgtcgacgg ggcgattgaa gctgcggctg aaatattcgc
+     7981 cggtataggt gaggtcgacg cgcaggacga ggctcatgcc attgtcgaat tcgctgacat
+     8041 gctgcgcgcc cgctgagaat ttccaggtgg gcgcctgcgg aagcctgttg cccgacaggg
+     8101 gcacggccac gccggacggc aatgacagcg gcgctccggt caaatcgcga ttgaaggcga
+     8161 agggcaaggg tccgccgggc gcgacgccga gcagggtcga gatcgccggc ggcggctccg
+     8221 cgatcatttg caggatcgcc gcgcaactgg aaaagacgcc ggacgtgttg gtgccggtca
+     8281 ccggttgcag cgcgcccagc gcgggcgcgg cggcgaacag ggcctgggcg gtgatcgccc
+     8341 cggtcggctg gacgacgcaa ttcgccgcgc tggccgcgtc cttgacgatg acggtatccg
+     8401 accggccgcc ggacgggtcg cggctgtcgt cgagcgagaa attcttgatc ttggaatgca
+     8461 gataactggc gctcaggtta
+//
+

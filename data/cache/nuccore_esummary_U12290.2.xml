@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE eSummaryResult PUBLIC "-//NLM//DTD esummary v1 20041029//EN" "https://eutils.ncbi.nlm.nih.gov/eutils/dtd/20041029/esummary-v1.dtd">
+<eSummaryResult>
+<DocSum>
+	<Id>21362852</Id>
+	<Item Name="Caption" Type="String">U12290</Item>
+	<Item Name="Title" Type="String">Sphingobium chlorophenolicum PcpB (pcpB), PcpD (pcpD), PCP degradation regulatory protein (pcpR), probable succinoglycan biosynthesis protein, and probable outer membrane salicin receptor genes, complete cds; and probable TonB-dependent receptor gene, partial cds</Item>
+	<Item Name="Extra" Type="String">gi|21362852|gb|U12290.2|FSU12290[21362852]</Item>
+	<Item Name="Gi" Type="Integer">21362852</Item>
+	<Item Name="CreateDate" Type="String">1995/06/28</Item>
+	<Item Name="UpdateDate" Type="String">2016/07/26</Item>
+	<Item Name="Flags" Type="Integer"></Item>
+	<Item Name="TaxId" Type="Integer">690566</Item>
+	<Item Name="Length" Type="Integer">8480</Item>
+	<Item Name="Status" Type="String">live</Item>
+	<Item Name="ReplacedBy" Type="String"></Item>
+	<Item Name="Comment" Type="String"><![CDATA[  ]]></Item>
+	<Item Name="AccessionVersion" Type="String">U12290.2</Item>
+</DocSum>
+
+</eSummaryResult>

@@ -1,0 +1,30 @@
+campo,valor
+organismo,Sphingobium chlorophenolicum L-1
+estirpe (registo NCBI),ATCC 39723
+replicão (accession),U12290.2
+tipo de replicão,cromossoma/outro
+coordenadas CDS,1961..2935 (+)
+gene,pcpD
+GeneID NCBI,U12290.2
+locus_tag,None
+produto anotado (NCBI),PcpD
+EC (NCBI),n/d
+accession proteína (NCBI),AAA68938.2
+UniProt accession,Q47914
+UniProt estado,Reviewed
+EC (UniProt),1.1.1.404
+comprimento CDS (nt),975
+comprimento proteína (aa),324
+massa molecular (Da),35597.9
+pI,5.34
+GC CDS (%),63.8
+GC3 (%),84.6
+DNA traduz para proteína NCBI,True
+proteína NCBI == UniProt,True
+PDB (UniProt xref),n/d
+InterPro (UniProt xref),"IPR036010, IPR001041, IPR006058, IPR012675, IPR017927, IPR039261, IPR050415, IPR001433, IPR017938"
+família/domínio (InterProScan),a preencher
+fold (PDB/modelo),a preencher
+substrato,a preencher
+localização subcelular,a preencher
+evidência mais forte da função,a preencher (experimental / domínio / só similaridade)
