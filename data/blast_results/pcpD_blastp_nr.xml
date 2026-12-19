@@ -1,0 +1,2841 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.18.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>nr</BlastOutput_db>
+  <BlastOutput_query-ID>Query_4742375</BlastOutput_query-ID>
+  <BlastOutput_query-def>unnamed protein product</BlastOutput_query-def>
+  <BlastOutput_query-len>324</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>0.001</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_4742375</Iteration_query-ID>
+  <Iteration_query-def>unnamed protein product</Iteration_query-def>
+  <Iteration_query-len>324</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>ref|WP_013849281.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Sphingobium chlorophenolicum] &gt;sp|Q47914.2| RecName: Full=Tetrachlorobenzoquinone reductase; Short=TCBQ reductase [Sphingobium chlorophenolicum] &gt;gb|AAA68938.2| PcpD [Sphingobium chlorophenolicum L-1] &gt;gb|AEG51051.1| Phthalate 4,5-dioxygenase [Sphingobium chlorophenolicum L-1]</Hit_def>
+  <Hit_accession>WP_013849281</Hit_accession>
+  <Hit_len>324</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>674.47</Hsp_bit-score>
+      <Hsp_score>1739</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>324</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>324</Hsp_identity>
+      <Hsp_positive>324</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_hseq>
+      <Hsp_midline>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gb|AGJ94018.1|</Hit_id>
+  <Hit_def>2,3,5,6-tetrachlorobenzoquinone reductase [Sphingobium chlorophenolicum]</Hit_def>
+  <Hit_accession>AGJ94018</Hit_accession>
+  <Hit_len>323</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>665.996</Hsp_bit-score>
+      <Hsp_score>1717</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>323</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>322</Hsp_identity>
+      <Hsp_positive>323</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVMLA-RSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_hseq>
+      <Hsp_midline>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTV+LA RSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gb|AGJ94017.1|</Hit_id>
+  <Hit_def>2,3,5,6-tetrachlorobenzoquinone reductase [Sphingobium chlorophenolicum]</Hit_def>
+  <Hit_accession>AGJ94017</Hit_accession>
+  <Hit_len>323</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>659.833</Hsp_bit-score>
+      <Hsp_score>1701</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>323</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>319</Hsp_identity>
+      <Hsp_positive>320</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MTSPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGILRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIAPPANNFVLVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLA-RSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_hseq>
+      <Hsp_midline>MT+PVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGI RSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSI PPANNF LVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLA RSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>ref|WP_037454547.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Sphingobium chlorophenolicum] &gt;gb|KEQ52333.1| PcpD [Sphingobium chlorophenolicum]</Hit_def>
+  <Hit_accession>WP_037454547</Hit_accession>
+  <Hit_len>323</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>657.907</Hsp_bit-score>
+      <Hsp_score>1696</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>323</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>318</Hsp_identity>
+      <Hsp_positive>319</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MTSPASTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGILRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIAPPANNFVLVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLA-RSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_hseq>
+      <Hsp_midline>MT+P STIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGI RSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSI PPANNF LVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLA RSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gb|AAS20422.1|</Hit_id>
+  <Hit_def>2,3,5,6-tetrachlorobenzoquinone reductase [Sphingobium sp. UG30]</Hit_def>
+  <Hit_accession>AAS20422</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>615.15</Hsp_bit-score>
+      <Hsp_score>1585</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>296</Hsp_identity>
+      <Hsp_positive>310</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MTSPASTIDMLVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGILRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFNLVETARHSVLFAGGIGITPIWSMIQRLRELGSSWELHYACRGKEFVAFRQELEQAASEAGATFNLHLDEEANGGFLDLSGPVARAGEDSIFYCCGPEAMLQAYKAASADLPSERVRFEHFGAAPSSAPADDVFTVLA--RSGQEFTVEPGMTILETLLQNGISHNYSCTQGVCGTCESKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_hseq>
+      <Hsp_midline>MT+P STIDM VTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGI RSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNF LVETA HSVLFAGGIGITPIWSMIQRLRELGS+WELHYACRGK+FVA+RQELEQAA+EAGA F+LHLDEEA+G FLDL+GPVA+AG+DSIFYCCGPEAMLQAYKAA+ADLPSERVRFEHFGAA +  PADDVFTV+   RSGQEFTVEPGMTILETLLQNGIS NYSCTQGVCGTCE+KVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>gb|MIX2107377.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Tardibacter sp.]</Hit_def>
+  <Hit_accession>MIX2107377</Hit_accession>
+  <Hit_len>323</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>598.586</Hsp_bit-score>
+      <Hsp_score>1542</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>323</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>283</Hsp_identity>
+      <Hsp_positive>306</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MASPLSTIDMMVTQIKREARNINSYELRAEPGVILPAFTAGAHIGVSLPNGILRSYSLINPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFSLVETAPHSVLFAGGIGVTPIWSMIQRLRELGASWELHYACRGKEFVAFRQELEQAASESGAIFHLHLDDEANGGFLDISGPVARAGQDSIFYCCGPEAMLQAYKAATANLPSDRVRFEHFGAAASSAPVDDAFTVVLA-RSGREFVVEPGMTILETLLQNGISQNYSCTQGVCGTCETAVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSSRLVLDI</Hsp_hseq>
+      <Hsp_midline>M +P+STIDM VTQI R A++INSYELR EPGVILP FTAGAHIGVSLPNGI RSYSL+NPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNF+LVETAPHSVLFAGGIG+TPIWSMIQRLRELG++WELHYACRGK+FVA+RQELEQAA+E+GA FHLHLD+EA+G FLD++GPVA+AGQDSIFYCCGPEAMLQAYKAATA+LPS+RVRFEHFGAA +  P DD FTVVLA RSG+EF VEPGMTILETLLQNGIS+NYSCTQGVCGTCET VLEGEPDHRDWVLSDEKKASNSTMLICCSLSKS RLVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>gb|AAC15880.1|</Hit_id>
+  <Hit_def>pentachlorophenol 4-monooxygenase reductase, partial [Sphingobium sp. UG30]</Hit_def>
+  <Hit_accession>AAC15880</Hit_accession>
+  <Hit_len>248</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>464.151</Hsp_bit-score>
+      <Hsp_score>1193</Hsp_score>
+      <Hsp_evalue>2.49432e-162</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>250</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>224</Hsp_identity>
+      <Hsp_positive>237</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>250</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEF</Hsp_qseq>
+      <Hsp_hseq>MTSPASTIDMLVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGILRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFNLVETARHSVLFAGGIGITPIWSMIQRLRELGSSWELHYACRGKEFVAFRQELEQAASEAGATFNLHLDEEANGGFLDLSGPVARAGEDSIFYCCGPEAMLQAYKAASADLPSERVRFEHFGAAPSSAPADDVFTVLA--RSGQEF</Hsp_hseq>
+      <Hsp_midline>MT+P STIDM VTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGI RSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNF LVETA HSVLFAGGIGITPIWSMIQRLRELGS+WELHYACRGK+FVA+RQELEQAA+EAGA F+LHLDEEA+G FLDL+GPVA+AG+DSIFYCCGPEAMLQAYKAA+ADLPSERVRFEHFGAA +  PADDVFTV+   RSGQEF</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>ref|WP_326914784.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Sphingopyxis chilensis]</Hit_def>
+  <Hit_accession>WP_326914784</Hit_accession>
+  <Hit_len>325</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>429.098</Hsp_bit-score>
+      <Hsp_score>1102</Hsp_score>
+      <Hsp_evalue>2.3718e-147</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>325</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>210</Hsp_identity>
+      <Hsp_positive>250</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>328</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADD----VFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MTESLDTIDVVVKRITHEATGIASFELRPAEGGTLPPFTAGAHIDIRLGNGLVRSYSLVNPQGQSDRYVIAVNLDRSSRGGSKFMHEKVRVGDRLTITAPSNNFPLEESAAHSVFIAGGIGVTPIWSMIQRQVELGGSWEVHYACRAAEYAAFLEDITAADGDAVGKVKLHLDSESGGQVLDIKAIVDKAPDGSIFYCCGPAAMLEAYKQATAAVPSDRVRLEHFGAA--AAPADTGPAGEFTVVLA-KSGGEFLVEEGMTILETLLQNGISQNYSCTQGVCGTCRTPVLEGVPDHRDWVLSDDQKASNDVMLICCSLSKTDRLVLDL</Hsp_hseq>
+      <Hsp_midline>MT  + TID+ V +IT  A  I S+ELRP  G  LP FTAGAHI + L NG+ RSYSLVNPQG+ DRYVI VNLDR+SRGGS+++HE++RVG RL+I  P+NNF L E+A HSV  AGGIG+TPIWSMIQR  ELG +WE+HYACR  ++ A+ +++  A  +A  +  LHLD E+ G+ LD+   V +A   SIFYCCGP AML+AYK ATA +PS+RVR EHFGAA    PAD      FTVVLA +SG EF VE GMTILETLLQNGIS+NYSCTQGVCGTC T VLEG PDHRDWVLSD++KASN  MLICCSLSK+ RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>ref|WP_036523958.1|</Hit_id>
+  <Hit_def>MULTISPECIES: PDR/VanB family oxidoreductase [Novosphingobium] &gt;gb|AGJ94016.1| 2,3,5,6-tetrachlorobenzoquinone reductase [Novosphingobium lentum NBRC 107847] &gt;gb|EZP83978.1| 2,3,5,6-tetrachlorobenzoquinone reductase [Novosphingobium resinovorum]</Hit_def>
+  <Hit_accession>WP_036523958</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>416.772</Hsp_bit-score>
+      <Hsp_score>1070</Hsp_score>
+      <Hsp_evalue>1.64773e-142</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>205</Hsp_identity>
+      <Hsp_positive>243</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MTQSPNMIDVVVKRITSEATGISSFELHPCEGDTLPAFTAGAHIDIRLENGLVRSYSLINSQRETGRYLIAVNLDRNSRGGSRFMHERVRVGDRLAITEPSNNFPLDESASHSVFIAGGIGITPIWAMIQRQIELGGSWEVHYACRAAEYAAFLEQI--TAAGGGDKVKLHLDEESGGRFLDMKAIVDHAPENSIFYCCGPAAMLEAYKQATAGIAAERVRLEHFGVAPADPGTGGEFTVVLA-KSGDEFLVEEGMTILETLLQNGISHNYSCTQGVCGTCLTPVLEGVPDHRDWVLSDERKASNEVMLICCSLSKTERLVLDL</Hsp_hseq>
+      <Hsp_midline>MT   + ID+ V +IT  A  I+S+EL P  G  LP FTAGAHI + L NG+ RSYSL+N Q E  RY+I VNLDRNSRGGSR++HE++RVG RL+I  P+NNF L E+A HSV  AGGIGITPIW+MIQR  ELG +WE+HYACR  ++ A+ +++   AA  G +  LHLDEE+ G+FLD+   V  A ++SIFYCCGP AML+AYK ATA + +ERVR EHFG A         FTVVLA +SG EF VE GMTILETLLQNGIS NYSCTQGVCGTC T VLEG PDHRDWVLSDE+KASN  MLICCSLSK+ RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>tpg|HKY21371.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Vicinamibacterales bacterium]</Hit_def>
+  <Hit_accession>HKY21371</Hit_accession>
+  <Hit_len>319</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>362.073</Hsp_bit-score>
+      <Hsp_score>928</Hsp_score>
+      <Hsp_evalue>6.30799e-121</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>319</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>178</Hsp_identity>
+      <Hsp_positive>220</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>320</Hsp_align-len>
+      <Hsp_qseq>VSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MSVLKVLVRSIRHEAEGIRSIELVPTEGVVLPGFTAGAHIDVSLQNGLVRSYSLINPQGETDRYVIAVNKDRASRGGSKFVHESVAPGDLITVSEPRNNFPLSETREHAVLIAGGIGITPIWAMVQRLSAIGATWELHYACRTRRNAAFLREIEALGSARGCKVNISFDQEPGGKMLDLGDIVRSSPPDSHFYCCGPTPMLEAYQRATEGLPPSKVSMEMFAAPVAAAATSGTFKVVLAKK-GVTLVVEEGTTILETLLQNGIKHNYSCTQGICGTCETVVLEGIPEHRDWVLTGERKTSNKTMMICCSGSRTESLVLDI</Hsp_hseq>
+      <Hsp_midline>+S + + V  I   A+ I S EL P  GV+LP FTAGAHI VSL NG+ RSYSL+NPQGE DRYVI VN DR SRGGS+++HE +  G  +++  P NNF L ET  H+VL AGGIGITPIW+M+QRL  +G+TWELHYACR +   A+ +E+E   +  G + ++  D+E  GK LDL   V  +  DS FYCCGP  ML+AY+ AT  LP  +V  E F A +        F VVLA++ G    VE G TILETLLQNGI  NYSCTQG+CGTCET VLEG P+HRDWVL+ E+K SN TM+ICCS S++  LVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>gb|MID3426875.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Paraburkholderia sp. GW821-FHT02A12]</Hit_def>
+  <Hit_accession>MID3426875</Hit_accession>
+  <Hit_len>323</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>355.525</Hsp_bit-score>
+      <Hsp_score>911</Hsp_score>
+      <Hsp_evalue>2.41037e-118</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>323</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>177</Hsp_identity>
+      <Hsp_positive>221</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>LSNPINAV---IKSIQQEAEGIRSFEFFPADGGFLPSFTAGAHVDIELGNGMVRSYSLVNSQDETHRYVIAVNNDKSGRGGSRYIHEQLKEGERVLISHPLNNFPLAETEVNSVLIAGGIGITPIWSMIQRLAALGRSWDLHYACRTRSCAAFLAPIYELAGCGSGTASVTFDQEPGGEMLDLSSIIDAAPQGSHFYCCGPNGMLDAYDKATESLPRHLVSKEYFAAVSSAVPVSGGYTLVLA-QSGKRLKVERGNTILETLLQNGIRKNYSCTQGICGTCETRVLEGIPDHQDWVLSDEKKASNKSIIICCSGSKTDTLVLDI</Hsp_hseq>
+      <Hsp_midline>++NP++ +   +  I + A+ I S+E  P  G  LP FTAGAH+ + L NG+ RSYSLVN Q E  RYVI VN D++ RGGSRY+HEQL+ G+R+ I  P NNF L ET  +SVL AGGIGITPIWSMIQRL  LG +W+LHYACR +   A+   + + A        +  D+E  G+ LDL+  +  A Q S FYCCGP  ML AY  AT  LP   V  E+F A  +  P    +T+VLA +SG+   VE G TILETLLQNGI +NYSCTQG+CGTCET+VLEG PDH+DWVLSDEKKASN +++ICCS SK+  LVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>tpg|HVL56563.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Burkholderiaceae bacterium]</Hit_def>
+  <Hit_accession>HVL56563</Hit_accession>
+  <Hit_len>318</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>334.724</Hsp_bit-score>
+      <Hsp_score>857</Hsp_score>
+      <Hsp_evalue>3.55517e-110</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>318</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>173</Hsp_identity>
+      <Hsp_positive>212</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>320</Hsp_align-len>
+      <Hsp_qseq>VSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MDSFQVRLKAIRWEAQGINTYELRPLPGQELPPFTAGAHIDVHLPSGLIRSYSLCNPQFERHRYVIGVNKDANSRGGSAFMHESLRVGDVLTIAGPRNNFPLAEDARHSVLIAGGIGITPLWCMVQRLQELGRSWELYYCVRNRQCAAFLDDLRGLGERVHTNLHFNFDQEPGGQLLDLAKVVGAAPPDAHLYCCGPLPMLAAFEQATAGLPSERVHVEYF-AAKEAPDTSGGFTVELA-KSKRVIKVAPGKTILDAVLDEGIDVPYSCMEGVCATCETRVLDGIPDHRDLVLSKEEQAANKTMMICCSGAKSERLVLDL</Hsp_hseq>
+      <Hsp_midline>+ +  + +  I   A+ IN+YELRP PG  LP FTAGAHI V LP+G+ RSYSL NPQ ER RYVI VN D NSRGGS ++HE LRVG  L+I  P NNF L E A HSVL AGGIGITP+W M+QRL+ELG +WEL+Y  R +   A+  +L           H + D+E  G+ LDLA  V  A  D+  YCCGP  ML A++ ATA LPSERV  E+F AA         FTV LA +S +   V PG TIL+ +L  GI   YSC +GVC TCET+VL+G PDHRD VLS E++A+N TM+ICCS +KS RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>gb|MHZ8388002.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Alphaproteobacteria bacterium]</Hit_def>
+  <Hit_accession>MHZ8388002</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>332.798</Hsp_bit-score>
+      <Hsp_score>852</Hsp_score>
+      <Hsp_evalue>2.01964e-109</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>170</Hsp_identity>
+      <Hsp_positive>220</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>321</Hsp_align-len>
+      <Hsp_qseq>STIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTG--EPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TVFDVLVRAVNFEARGVHSFELRRPDGEDLPPFTAGSHIDLHLPNGMIRNYSLVNSQAERHRYVLAVSMDRNSTGGSKYLFEHQLVGETLKISPPRNNFALVEDAEHVVLIAGGIGITPLHSMILRLEEMGASWELHYGARDRESTAFRQEFETIEANQPGRIHFNFDDER-GQMLDVGEVVAAARKDAHLYCCGPLPMLEAFKAATANLPPETVHLEYFTVPATAPSEPQKS-FTVELA-STGQSFEVGPGDSILGVLFENGINPAFSCTEGMCGSCVVEVLEGEPDHKDFVLSDKERASNRLMTICVSGSKSKKLVIDL</Hsp_hseq>
+      <Hsp_midline>+  D+ V  +   A+ ++S+ELR   G  LP FTAG+HI + LPNG+ R+YSLVN Q ER RYV+ V++DRNS GGS+YL E   VG+ L I PP NNFALVE A H VL AGGIGITP+ SMI RL E+G++WELHY  R ++  A+RQE E   A    R H + D+E  G+ LD+   VA A +D+  YCCGP  ML+A+KAATA+LP E V  E+F    T   EP    FTV LA  +GQ F V PG +IL  L +NGI+  +SCT+G+CG+C  +VLEGEPDH+D+VLSD+++ASN  M IC S SKS +LV+D+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>gb|MHZ0588086.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Alphaproteobacteria bacterium]</Hit_def>
+  <Hit_accession>MHZ0588086</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>332.413</Hsp_bit-score>
+      <Hsp_score>851</Hsp_score>
+      <Hsp_evalue>3.09297e-109</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>10</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>172</Hsp_identity>
+      <Hsp_positive>216</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>315</Hsp_align-len>
+      <Hsp_qseq>MTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>LRVHSATWEAEGIHSYELRDPDGGELAPFTAGAHVDLHLPSGLVRSYSLVNPQDERRRYVIAVQKDRASRGGSTWVHDKLRIGEIIPVAGPRNNFPLAEDAAHSLFIAGGIGITPLWCMIQRLLALGRPFELYDCVRTRKEAAFREPIEAASARPGAKIHFNFDGEPGGKMLDVAGVVAAADPATHFYCCGPLPMLAAFEDATKDLPRERVHVEYF-TAKEAPAAEGGFTVVLA-KSGKSFTVAPGKTILETLLDAGLDVASSCLEGVCGTCETKVLEGVPDHRDVVLTEAERKANKTMMICCSGSKSEKLVLDL</Hsp_hseq>
+      <Hsp_midline>+ V   T  A+ I+SYELR   G  L  FTAGAH+ + LP+G+ RSYSLVNPQ ER RYVI V  DR SRGGS ++H++LR+G+ + +  P NNF L E A HS+  AGGIGITP+W MIQRL  LG  +EL+   R +   A+R+ +E A+A  GA+ H + D E  GK LD+AG VA A   + FYCCGP  ML A++ AT DLP ERV  E+F  A     A+  FTVVLA +SG+ FTV PG TILETLL  G+    SC +GVCGTCETKVLEG PDHRD VL++ ++ +N TM+ICCS SKS +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>gb|MCS6920938.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Elioraea sp.]</Hit_def>
+  <Hit_accession>MCS6920938</Hit_accession>
+  <Hit_len>336</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>332.413</Hsp_bit-score>
+      <Hsp_score>851</Hsp_score>
+      <Hsp_evalue>3.92721e-109</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>20</Hsp_hit-from>
+      <Hsp_hit-to>336</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>170</Hsp_identity>
+      <Hsp_positive>215</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>319</Hsp_align-len>
+      <Hsp_qseq>STIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>ATLLVRVKSVTHEAQGVLSYDLRPVLGRELPAFTAGAHIDLHLPNGLVRSYSLVNPQEERHRYVIAVQLDPASRGGSRFIHETLRPGDTLPISPPRNNFPLVEDAWHSLFIAGGIGITPIWCMIQRLEALERSWELHYCTRTRQSAAFLEPLRALGAKVNVDLHFNFDQEPGGRMLDIAAVVARADPETHLYCCGPVSMLEAFERACAERPPAYVHVEYF-SARKAPAAAGGFTVVLA-RSGLSFAVPKGKTILDTLIDHGVDVPYSCMEGVCGTCEARVLEGVPDHRDLVLSKEEKASNRSIILCCSGSRTSRLVLDL</Hsp_hseq>
+      <Hsp_midline>+T+ + V  +T  A+ + SY+LRP  G  LP FTAGAHI + LPNG+ RSYSLVNPQ ER RYVI V LD  SRGGSR++HE LR G  L I PP NNF LVE A HS+  AGGIGITPIW MIQRL  L  +WELHY  R +   A+ + L    A+     H + D+E  G+ LD+A  VA+A  ++  YCCGP +ML+A++ A A+ P   V  E+F +A     A   FTVVLA RSG  F V  G TIL+TL+ +G+   YSC +GVCGTCE +VLEG PDHRD VLS E+KASN ++++CCS S++ RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>ref|WP_143948578.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Verticiella sediminum] &gt;gb|TSH94517.1| oxidoreductase [Verticiella sediminum] &gt;dbj|GAA5231557.1| PDR/VanB family oxidoreductase [Verticiella sediminum]</Hit_def>
+  <Hit_accession>WP_143948578</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>331.257</Hsp_bit-score>
+      <Hsp_score>848</Hsp_score>
+      <Hsp_evalue>7.47652e-109</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>168</Hsp_identity>
+      <Hsp_positive>212</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>319</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPE-PGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>SLNVVVSRIAREAETIISLELRPSSAGALLPAFSAGAHVDLCLPGGMSRSYSLINPCHERDRYVIAVHREPSGRGGSAYVHDQVRTGDSLAVRPPRNLFPLVESAGHSVLIAGGIGITPLWCMIQRLHAIGSPWTLHYASRTPAHAAFLAAIRTVAATGGQRLHAVFDGAPGAARLDIAQAVDSAPAGSHFYCCGPAPMIEAFQAATRTLPPERVHLESFGGAQRADAGG--YTVELA-RSGRSVVVPPGKTILDTLLDQGIAANYSCQEGVCGLCEVPVLAGEPDHRDHVLSDEEKAAQNVMMICCSGAKSTKLVLDL</Hsp_hseq>
+      <Hsp_midline>++++ V++I R A+ I S ELRP   G +LP F+AGAH+ + LP G+ RSYSL+NP  ERDRYVI V+ + + RGGS Y+H+Q+R G  L++ PP N F LVE+A HSVL AGGIGITP+W MIQRL  +GS W LHYA R     A+   +   AA  G R H   D       LD+A  V  A   S FYCCGP  M++A++AAT  LP ERV  E FG A   +     +TV LA RSG+   V PG TIL+TLL  GI+ NYSC +GVCG CE  VL GEPDHRD VLSDE+KA+ + M+ICCS +KS +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>gb|MGD9951988.1|</Hit_id>
+  <Hit_def>2Fe-2S iron-sulfur cluster-binding protein [Burkholderiales bacterium] &gt;gb|MGE3162007.1| 2Fe-2S iron-sulfur cluster-binding protein [Burkholderiales bacterium] &gt;gb|MGE3570779.1| 2Fe-2S iron-sulfur cluster-binding protein [Burkholderiales bacterium]</Hit_def>
+  <Hit_accession>MGD9951988</Hit_accession>
+  <Hit_len>316</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>328.561</Hsp_bit-score>
+      <Hsp_score>841</Hsp_score>
+      <Hsp_evalue>7.60032e-108</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>316</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>171</Hsp_identity>
+      <Hsp_positive>217</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>322</Hsp_align-len>
+      <Hsp_qseq>NPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>NETVSLRLRVKSATWEAPNIISYDLRSPEGAPLPAFTAGAHIDLALPNGLVRSYSLLNAQTERHRYVLAVQKDRASRGGSRWVHENLRAGDVLEVSVPRNNFPLDELAPHSIFIAGGIGITPMLSMIERLGELDRSWELVYCTRTREGTPFREAL---AAKAGVSF--NFDEEPGGRMLDIPALIASAPADAHFYCCGPTPMLDAFEAATLDLPRERVHVEYFSAK-EAPAVEGGFTVVLA-KSGRELPVAPGKTILDTLRDAGLDMRFSCTEGVCGTCETRVIEGVPDHRDRILTDAERAANRKMMICCSGSKSDRLVLDL</Hsp_hseq>
+      <Hsp_midline>N   ++ + V   T  A +I SY+LR   G  LP FTAGAHI ++LPNG+ RSYSL+N Q ER RYV+ V  DR SRGGSR++HE LR G  L +  P NNF L E APHS+  AGGIGITP+ SMI+RL EL  +WEL Y  R ++   +R+ L   AA+AG  F  + DEE  G+ LD+   +A A  D+ FYCCGP  ML A++AAT DLP ERV  E+F A       +  FTVVLA +SG+E  V PG TIL+TL   G+   +SCT+GVCGTCET+V+EG PDHRD +L+D ++A+N  M+ICCS SKS RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>gb|AIO33256.1|</Hit_id>
+  <Hit_def>2Fe-2S iron-sulfur cluster binding domain protein [Burkholderia cenocepacia]</Hit_def>
+  <Hit_accession>AIO33256</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>328.561</Hsp_bit-score>
+      <Hsp_score>841</Hsp_score>
+      <Hsp_evalue>9.59437e-108</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>168</Hsp_identity>
+      <Hsp_positive>213</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>320</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADL--PSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>SIEVVVKSVTHEAKGINAWELCHPDGRELPPFTAGAHIGLHLANGMVRSYSLCNSQDERHRYVVAVNHDPHSRGGSRFIHEALRAGDRLRIWTPRNNFALVENAPHVVFIAGGIGITPLYSMIQRLESIGRSWELHYSARVREACAFRESLKALDTSCPGRVQFNFDQEPGGHLTDIAALIAQAPPDAHLYCCGPNPMLQVFEQTVTLLGRPPSQIHVEYFAAHEEAATAGG-FTVVLA-RSNRSFQVEPGHTILDTLLDNHVDVPFSCRQGVCGACETRVIDGSPDHRDSLLSPEEKASNATIMICCSGCKSEKLVLDI</Hsp_hseq>
+      <Hsp_midline>+I++ V  +T  AK IN++EL    G  LP FTAGAHIG+ L NG+ RSYSL N Q ER RYV+ VN D +SRGGSR++HE LR G RL I  P NNFALVE APH V  AGGIGITP++SMIQRL  +G +WELHY+ R ++  A+R+ L+        R   + D+E  G   D+A  +AQA  D+  YCCGP  MLQ ++     L  P  ++  E+F A      A   FTVVLA RS + F VEPG TIL+TLL N +   +SC QGVCG CET+V++G PDHRD +LS E+KASN+T++ICCS  KS +LVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>tpg|HMN80719.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Burkholderiaceae bacterium]</Hit_def>
+  <Hit_accession>HMN80719</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>327.791</Hsp_bit-score>
+      <Hsp_score>839</Hsp_score>
+      <Hsp_evalue>2.0361e-107</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>174</Hsp_identity>
+      <Hsp_positive>213</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MSRP-ETLTMLVKSVTWEAQGIVSFDLRPTDTGVLPPFTAGAHIDVHLPNGLVRSYSLMNPQEERHRYQVAVNRDAASRGGSSCLHETVRVGQTLTVGLPRNNFPLAEDAAQSVLIAGGIGITPLWCMVQRLAALKQRWTLYYCTRSRAHAAFLPEVLALAARSGGTVVTHFDQEAGGKLLDLAQVVAKAGPQAHLYCCGPLPMLAAFEAATAGHPPRQVHVEYF-AAREAPATQGGFTVVLA-RSGRELQVPEGRSILDVLLDADVDVLYSCTEGVCGACETRVLEGTPDHRDLVLSKDEQAAGRTMMICCSGSKSPRLVLDL</Hsp_hseq>
+      <Hsp_midline>M+ P  T+ M V  +T  A+ I S++LRP    +LP FTAGAHI V LPNG+ RSYSL+NPQ ER RY + VN D  SRGGS  LHE +RVGQ L++  P NNF L E A  SVL AGGIGITP+W M+QRL  L   W L+Y  R +   A+  E+   AA +G     H D+EA GK LDLA  VA+AG  +  YCCGP  ML A++AATA  P  +V  E+F AA         FTVVLA RSG+E  V  G +IL+ LL   +   YSCT+GVCG CET+VLEG PDHRD VLS +++A+  TM+ICCS SKSPRLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>tpg|HWE74520.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Allostellaceae bacterium]</Hit_def>
+  <Hit_accession>HWE74520</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>327.405</Hsp_bit-score>
+      <Hsp_score>838</Hsp_score>
+      <Hsp_evalue>2.92005e-107</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>168</Hsp_identity>
+      <Hsp_positive>218</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MSDVVAPLRVRVHSITWEAEGIFSYELRDPAGAELPPFTAGAHIDLNLPTGMVRSYSLTNPQGERHRYVVAVQKDRVSRGGSTWVHDKLRTGDIITISAPRNNFTLNENAKHTLLIAGGIGVTPLWCMSQRLAALGKSFELIYCARTPKDAAFRETIEAIGAKAGAKVTFNYDGVPGGKMLDLAAVTASVAPDTHIYCCGPLPMLEAFEAATKDLPRDNVHVEYF-TAKDAPAAEGGFTVVLA-KSGKSFLVPPGKTILETLLDAGMNVASSCLEGVCGTCETKVLEGVPDHRDVVLTESERKASKTMMICCSGSKTDKLVLDL</Hsp_hseq>
+      <Hsp_midline>M++ V+ + + V  IT  A+ I SYELR   G  LP FTAGAHI ++LP G+ RSYSL NPQGER RYV+ V  DR SRGGS ++H++LR G  ++I  P NNF L E A H++L AGGIG+TP+W M QRL  LG ++EL Y  R     A+R+ +E   A+AGA+   + D    GK LDLA   A    D+  YCCGP  ML+A++AAT DLP + V  E+F  A     A+  FTVVLA +SG+ F V PG TILETLL  G++   SC +GVCGTCETKVLEG PDHRD VL++ ++ ++ TM+ICCS SK+ +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>gb|MIN2134642.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Burkholderiaceae bacterium]</Hit_def>
+  <Hit_accession>MIN2134642</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>326.635</Hsp_bit-score>
+      <Hsp_score>836</Hsp_score>
+      <Hsp_evalue>4.4161e-107</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>163</Hsp_identity>
+      <Hsp_positive>216</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MVTPVS-LQVRIASFAREAEHILFYDLRAVDDADLPRFTAGAHVDLHLPNGLIRSYSLLNSQKERHRYVIGVNLDPNSRGGSRFVHEHLRAGDVLTISAPRNNFPLIESAPHTVFIAGGIGITPLWSMIQRLASLGRSWELHYCARTRKHAVLTGQILHLSKEQGSQVHFNFDQEPGGKVLDLNEVIDRRPENTHFYCCGPLPMLEAFEKATASRPAQCVHVEYF-AAREPRAADGGFIVELA-HSGKSLAVAPGKTILQTLLDDGVEIGFSCMEGVCGSCEVRVLDGIPDHRDLVLSKAEQASNTSMMVCCSGCKGDKLVLDL</Hsp_hseq>
+      <Hsp_midline>M  PVS + + +    R A+ I  Y+LR      LP FTAGAH+ + LPNG+ RSYSL+N Q ER RYVI VNLD NSRGGSR++HE LR G  L+I  P NNF L+E+APH+V  AGGIGITP+WSMIQRL  LG +WELHY  R +       ++   + E G++ H + D+E  GK LDL   + +  +++ FYCCGP  ML+A++ ATA  P++ V  E+F AA     AD  F V LA  SG+   V PG TIL+TLL +G+   +SC +GVCG+CE +VL+G PDHRD VLS  ++ASN++M++CCS  K  +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>gb|MCB1474511.1|</Hit_id>
+  <Hit_def>oxidoreductase [Rhodobiaceae bacterium] &gt;gb|MCC0054608.1| oxidoreductase [Rhodobiaceae bacterium]</Hit_def>
+  <Hit_accession>MCB1474511</Hit_accession>
+  <Hit_len>320</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>326.635</Hsp_bit-score>
+      <Hsp_score>836</Hsp_score>
+      <Hsp_evalue>5.36996e-107</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>320</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>159</Hsp_identity>
+      <Hsp_positive>219</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TIDVRINQMRYEAATIVSLELVPVDGGDLPAFTAGAHIDLILTDKIRRSYSLLNDQGERDRYVVGIHRDPDSRGGSRIVHERLRVGQVIKISPPVNDFPLDESARHIVLLAGGIGVTPILCMLRRLQAEGKSWELHYGARNSTAAAFLSEIKEIAKDDPSRIHMFFDDENPGKYIDIPAIVAAQPDDAHFYCCGPVPMLDAYEKATKDLPRERVHMEYFSA--KEEVAREGGFDLVLQKSGKHITVPPGKTILDVLIENKVNVSFSCSEGICGTCETAVIEGVPDHRDQFLTDEEKASNKLIMVCCSGAKSAKLVLDL</Hsp_hseq>
+      <Hsp_midline>TID+ + Q+   A  I S EL P  G  LP FTAGAHI + L + I+RSYSL+N QGERDRYV+ ++ D +SRGGSR +HE+LRVGQ + I PP N+F L E+A H VL AGGIG+TPI  M++RL+  G +WELHY  R     A+  E+++ A +  +R H+  D+E  GK++D+   VA    D+ FYCCGP  ML AY+ AT DLP ERV  E+F A    E A +    ++ ++SG+  TV PG TIL+ L++N ++ ++SC++G+CGTCET V+EG PDHRD  L+DE+KASN  +++CCS +KS +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>23</Hit_num>
+  <Hit_id>tpg|HEY1505133.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Allostellaceae bacterium]</Hit_def>
+  <Hit_accession>HEY1505133</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>326.25</Hsp_bit-score>
+      <Hsp_score>835</Hsp_score>
+      <Hsp_evalue>8.04996e-107</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>165</Hsp_identity>
+      <Hsp_positive>218</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MSDVVAPLRVRVHSVTWEAEGIFSFELREPAGAPLPPFTAGAHVDLNLPTGLVRSYSLTNPQDERHRYVVAVQKDRVSRGGSTWVHDKLRTGDIITISAPRNNFPLAENAEHSLLIAGGIGVTPLWCMMQRLVSLGRSFELIYCARTPKDAAFRERMEATNGKSAGKVTFNFDGVPGGKMLDLAAVTAAASPETHIYCCGPLPMLEAFEAATKDLPSERVHVEYF-TAKEAPAAEGGFTVVLA-KSGKSFQIAPGKTILETLLDAGINVASSCLEGVCGTCETRVLEGVPDHRDVVLTDSERKASKTMMICCSGSKSDKLVLDL</Hsp_hseq>
+      <Hsp_midline>M++ V+ + + V  +T  A+ I S+ELR   G  LP FTAGAH+ ++LP G+ RSYSL NPQ ER RYV+ V  DR SRGGS ++H++LR G  ++I  P NNF L E A HS+L AGGIG+TP+W M+QRL  LG ++EL Y  R     A+R+ +E    ++  +   + D    GK LDLA   A A  ++  YCCGP  ML+A++AAT DLPSERV  E+F  A     A+  FTVVLA +SG+ F + PG TILETLL  GI+   SC +GVCGTCET+VLEG PDHRD VL+D ++ ++ TM+ICCS SKS +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>24</Hit_num>
+  <Hit_id>tpg|HEY3916964.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Allostellaceae bacterium]</Hit_def>
+  <Hit_accession>HEY3916964</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>325.479</Hsp_bit-score>
+      <Hsp_score>833</Hsp_score>
+      <Hsp_evalue>1.46634e-106</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>168</Hsp_identity>
+      <Hsp_positive>217</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MSDVATPLRVRVHSVTWEAEGIFSYELRDPTGTALPAFTAGAHIDLNLPSGLVRSYSLVNPQSERHRYVVAVQKDRASRGGSTWVHDKLRTGDILTISAPRNNFPLAEDAKHSLLIAGGIGVTPLWCMMQRLGALGRSAELIYCVRTHKEAAFREAIAALGEKAGVKVMFNFDGEPGGKMLDIAAATAAVAPETHLYCCGPLPMLEAFEAATKDLPRERVHVEYFTAK-DAPAAEGGFTVVLA-RTGRSFQIAPGKTILETLLDAGINVASSCLEGVCGTCETKVLEGIPDHRDVVLTDSERKANKTMMICCSGSKTDKLVLDL</Hsp_hseq>
+      <Hsp_midline>M++  + + + V  +T  A+ I SYELR   G  LP FTAGAHI ++LP+G+ RSYSLVNPQ ER RYV+ V  DR SRGGS ++H++LR G  L+I  P NNF L E A HS+L AGGIG+TP+W M+QRL  LG + EL Y  R     A+R+ +     +AG +   + D E  GK LD+A   A    ++  YCCGP  ML+A++AAT DLP ERV  E+F A      A+  FTVVLA R+G+ F + PG TILETLL  GI+   SC +GVCGTCETKVLEG PDHRD VL+D ++ +N TM+ICCS SK+ +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>25</Hit_num>
+  <Hit_id>tpg|HEX3972735.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Allostellaceae bacterium]</Hit_def>
+  <Hit_accession>HEX3972735</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>323.939</Hsp_bit-score>
+      <Hsp_score>829</Hsp_score>
+      <Hsp_evalue>6.82142e-106</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>166</Hsp_identity>
+      <Hsp_positive>216</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MTDVVAPLRVRVHSVTWEAEGIFSYELRDPSGAELPPFTAGAHIDLNLPTGMVRSYSLTNPQDERHRYVVAVQKDRVSRGGSTWVHDKLRTGDIITISAPRNNFTLNENAKHTLLIAGGIGVTPLWCMSQRLASLGKSFELIYCARTPKDAAFRETIEAIGAKAGAKVTFNYDGVPGGKMLDLAAVAASVAPDTHIYCCGPLPMLEAFEAVTKDLPRDNVHVEYFTAK-DAPAAEGGFTVVLA-KSGKSFLVPPGKTILETLLDAGMNVASSCLEGVCGTCETKVLEGVPDHRDVVLTESERKASKTMMICCSGSKTDKLVLDL</Hsp_hseq>
+      <Hsp_midline>MT+ V+ + + V  +T  A+ I SYELR   G  LP FTAGAHI ++LP G+ RSYSL NPQ ER RYV+ V  DR SRGGS ++H++LR G  ++I  P NNF L E A H++L AGGIG+TP+W M QRL  LG ++EL Y  R     A+R+ +E   A+AGA+   + D    GK LDLA   A    D+  YCCGP  ML+A++A T DLP + V  E+F A      A+  FTVVLA +SG+ F V PG TILETLL  G++   SC +GVCGTCETKVLEG PDHRD VL++ ++ ++ TM+ICCS SK+ +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>26</Hit_num>
+  <Hit_id>tpg|HVA14488.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Allostellaceae bacterium]</Hit_def>
+  <Hit_accession>HVA14488</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>323.553</Hsp_bit-score>
+      <Hsp_score>828</Hsp_score>
+      <Hsp_evalue>7.77486e-106</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>168</Hsp_identity>
+      <Hsp_positive>215</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MSNVATPLRVRVHSVTWEAEGILAYELRDPAGGALPAFTAGSHIDLNLPNGMVRSYSLVNSQDERHRYVVAVQKDRASRGGSSWVHEKLRTGDILVISAPRNNFPLAEDAPHSLLIAGGIGVTPLWCMMQRLTALGRSAELIYCVRTRKEAAFHAAIAALDGKAGAKVTFNFDGEPGGKLLDLAAVTAAASSQTHLYCCGPLPMLQAFEAATKDLPRARVHVEYF-TAKDAPAAEGGFTVVLA-KSGKSFQIAPGKTILETLLDAGMNVASSCLEGVCGTCETRVLEGVPDHRDVVLTDNERKANKTMMICCSGAKTEKLVLDL</Hsp_hseq>
+      <Hsp_midline>M+N  + + + V  +T  A+ I +YELR   G  LP FTAG+HI ++LPNG+ RSYSLVN Q ER RYV+ V  DR SRGGS ++HE+LR G  L I  P NNF L E APHS+L AGGIG+TP+W M+QRL  LG + EL Y  R +   A+   +     +AGA+   + D E  GK LDLA   A A   +  YCCGP  MLQA++AAT DLP  RV  E+F  A     A+  FTVVLA +SG+ F + PG TILETLL  G++   SC +GVCGTCET+VLEG PDHRD VL+D ++ +N TM+ICCS +K+ +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>27</Hit_num>
+  <Hit_id>gb|MEA3074096.1|</Hit_id>
+  <Hit_def>tetrachlorobenzoquinone reductase [Alphaproteobacteria bacterium] &gt;tpg|HEY4861596.1| PDR/VanB family oxidoreductase [Xanthobacteraceae bacterium]</Hit_def>
+  <Hit_accession>MEA3074096</Hit_accession>
+  <Hit_len>332</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>322.783</Hsp_bit-score>
+      <Hsp_score>826</Hsp_score>
+      <Hsp_evalue>2.37574e-105</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>21</Hsp_hit-from>
+      <Hsp_hit-to>332</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>158</Hsp_identity>
+      <Hsp_positive>213</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>319</Hsp_align-len>
+      <Hsp_qseq>STIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>ALIEVRVDAIRYAARDTNIYELTPANGQALPAYAPGAHIDVHLPNGIVRQYSLLAAQPDPARYTIAVKRDPASRGGSRYVHDELRVGKTLRISAPRNNFPLVENAAHVILLAGGIGITPIWCMVQRLAQLGRSWQLYYACRSRADMAFLQALEKMSSS-----QFHFDDESEGKFLDVAAIVAAAPKDTHLYCCGPTPMLKAFEAATANWPREQIHVEYFTP--KEEPAKTGGFVVELARSGQEFVIPEGKSILQVLLDAGVDVDYSCELGICGACEQRVISGTPEHRDAILTEEEQASNTKVMICCAGCKSERLVLDL</Hsp_hseq>
+      <Hsp_midline>+ I++ V  I   A+D N YEL P  G  LP +  GAHI V LPNGI R YSL+  Q +  RY I V  D  SRGGSRY+H++LRVG+ L I  P NNF LVE A H +L AGGIGITPIW M+QRL +LG +W+L+YACR +  +A+ Q LE+ ++        H D+E++GKFLD+A  VA A +D+  YCCGP  ML+A++AATA+ P E++  E+F      EPA     VV   RSGQEF +  G +IL+ LL  G+  +YSC  G+CG CE +V+ G P+HRD +L++E++ASN+ ++ICC+  KS RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>28</Hit_num>
+  <Hit_id>gb|MIU9583177.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Cellvibrionaceae bacterium]</Hit_def>
+  <Hit_accession>MIU9583177</Hit_accession>
+  <Hit_len>326</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>322.398</Hsp_bit-score>
+      <Hsp_score>825</Hsp_score>
+      <Hsp_evalue>3.07751e-105</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>323</Hsp_query-to>
+      <Hsp_hit-from>13</Hsp_hit-from>
+      <Hsp_hit-to>325</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>165</Hsp_identity>
+      <Hsp_positive>205</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>316</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLD</Hsp_qseq>
+      <Hsp_hseq>LDVKVVAIKDIARDTKRYELKSAEGGSLPDSEAGAHIGVHLPNDVVRQYSLLVPQSSPDSYSIAVKLDAESRGGSKYMIEQLQVGDSLQVEIPRNNFALVENAPHSVLFAGGIGITPIWCMLQRLRQLNLSWELYYATRSRADAALMDELQQLQSDQANTVHLHFDDE-QGGFLDIAGIVKQADPASHLYCCGPTPMLESFKQASGDWPPAQVHVEYFTNA-ESSATDGGFTVELA-RSKVEIFVPEGKTILDAIRDAGIDAPSSCEEGICGSCEMRVLSGVPDHRDIILSDSEREANDTMMICCSGSKSPKLVLD</Hsp_hseq>
+      <Hsp_midline>+D+ V  I  +A+D   YEL+   G  LP+  AGAHIGV LPN + R YSL+ PQ   D Y I V LD  SRGGS+Y+ EQL+VG  L +  P NNFALVE APHSVLFAGGIGITPIW M+QRLR+L  +WEL+YA R +   A   EL+Q  ++     HLH D+E  G FLD+AG V QA   S  YCCGP  ML+++K A+ D P  +V  E+F  A      D  FTV LA RS  E  V  G TIL+ +   GI    SC +G+CG+CE +VL G PDHRD +LSD ++ +N TM+ICCS SKSP+LVLD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>29</Hit_num>
+  <Hit_id>gb|MHH8573558.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Allostellaceae bacterium]</Hit_def>
+  <Hit_accession>MHH8573558</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>322.013</Hsp_bit-score>
+      <Hsp_score>824</Hsp_score>
+      <Hsp_evalue>3.81669e-105</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>166</Hsp_identity>
+      <Hsp_positive>210</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>315</Hsp_align-len>
+      <Hsp_qseq>MTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>LRVHSVTWEAEGVHSYDLRDPEGAELPAFTAGAHIDLLLPSGIVRSYSLVNPQEERRRYVIAVQRDRASRGGSTWVHDSLRVGAMIPIAGPRNNFPLAEDAAHSLFIAGGIGITPLWCMIQRLTALGRPFELYDCVRTRQEAAFREPIVALASRPGAKLTFNFDGEPGGKMLDIAAVVGQAGPQTHLYCCGPLPMLAAFEEATKDRPREQVHVEYF-TPKEAPAAEGGFTVVLA-KTGRSFTIAPGKTILETLLDAGLDVPSSCLEGVCGTCETKVLEGTPDHRDVVLTESERKANKTMMICCSGSKTERLVLDL</Hsp_hseq>
+      <Hsp_midline>+ V  +T  A+ ++SY+LR   G  LP FTAGAHI + LP+GI RSYSLVNPQ ER RYVI V  DR SRGGS ++H+ LRVG  + I  P NNF L E A HS+  AGGIGITP+W MIQRL  LG  +EL+   R +   A+R+ +   A+  GA+   + D E  GK LD+A  V QAG  +  YCCGP  ML A++ AT D P E+V  E+F        A+  FTVVLA ++G+ FT+ PG TILETLL  G+    SC +GVCGTCETKVLEG PDHRD VL++ ++ +N TM+ICCS SK+ RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>30</Hit_num>
+  <Hit_id>gb|MIY4154976.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Rhodopila sp.]</Hit_def>
+  <Hit_accession>MIY4154976</Hit_accession>
+  <Hit_len>317</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.857</Hsp_bit-score>
+      <Hsp_score>821</Hsp_score>
+      <Hsp_evalue>7.99048e-105</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>317</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>174</Hsp_identity>
+      <Hsp_positive>211</Hsp_positive>
+      <Hsp_gaps>11</Hsp_gaps>
+      <Hsp_align-len>326</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDV--FTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MTQQAPTIDVRVKSITWEAEDVISLDLRPVGAASLPPFTAGAHIELHLRNGLPRNYSLANAQTESHRYYVTIQNDPASRGGSRFIHEQVRAGDVLTISPPRNNFSLVEDAARSVLIAGGIGITPIWCMVQRLVALGRAWRLFYAVRSRGKAAFLQDL-----LALDQVHAHFDDESDGTFLDLDAIVRDAAPGTHFYCCGPLPMLAAFERATEGVPAERVHVEYFSAK---QPVDASGGFEVVLA-RSGRVVFVPEHSTILDALLAAGIEAGYSCLEGVCGTCETKVLEGVPDHRDVVLTAQERAGNRTMMICCSGSKSGRLVLDL</Hsp_hseq>
+      <Hsp_midline>MT    TID+ V  IT  A+D+ S +LRP     LP FTAGAHI + L NG+ R+YSL N Q E  RY +T+  D  SRGGSR++HEQ+R G  L+I PP NNF+LVE A  SVL AGGIGITPIW M+QRL  LG  W L YA R +   A+ Q+L      A  + H H D+E+DG FLDL   V  A   + FYCCGP  ML A++ AT  +P+ERV  E+F A    +P D    F VVLA RSG+   V    TIL+ LL  GI   YSC +GVCGTCETKVLEG PDHRD VL+ +++A N TM+ICCS SKS RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>31</Hit_num>
+  <Hit_id>gb|ODS75681.1|</Hit_id>
+  <Hit_def>MAG: ferredoxin [Bordetella sp. SCN 67-23] &gt;gb|OJW87725.1| MAG: oxidoreductase [Burkholderiales bacterium 67-32]</Hit_def>
+  <Hit_accession>ODS75681</Hit_accession>
+  <Hit_len>323</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>321.242</Hsp_bit-score>
+      <Hsp_score>822</Hsp_score>
+      <Hsp_evalue>8.37611e-105</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>323</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>162</Hsp_identity>
+      <Hsp_positive>212</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>322</Hsp_align-len>
+      <Hsp_qseq>STIDMTVTQITRVAKDINSYELRPEP---GVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>ASLDVHIRAIRYEAQGILSYELRPPPDQGGAELPPFTAGAHVDVHLRDGMVRSYSLLNDDAERGRYVIAVNKDPAGRGGSRYMHEALKVGDSLAISAPRNHFALDEGARHSIMIAGGIGITPLWSMVQKLERLGRSWELHYSARTRQHAALLDRLEQLPADARRRVHVNFDHEPGARMLDLAAIVSAAAPDAHFYCCGPAGMLRAFEAATACRDAGFVHLEHFGADAAPAPAQGAFTVHLA-KAGRDVAVPAGSSILDALLAAGVDVGHSCLEGVCGSCEVAVLEGVPEHRDLVLTRAEKAGNRSIMVCCSGCKGERLVLDL</Hsp_hseq>
+      <Hsp_midline>+++D+ +  I   A+ I SYELRP P   G  LP FTAGAH+ V L +G+ RSYSL+N   ER RYVI VN D   RGGSRY+HE L+VG  L+I  P N+FAL E A HS++ AGGIGITP+WSM+Q+L  LG +WELHY+ R +   A    LEQ  A+A  R H++ D E   + LDLA  V+ A  D+ FYCCGP  ML+A++AATA   +  V  EHFGA     PA   FTV LA ++G++  V  G +IL+ LL  G+   +SC +GVCG+CE  VLEG P+HRD VL+  +KA N ++++CCS  K  RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>32</Hit_num>
+  <Hit_id>gb|MIV2537142.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Variovorax sp.]</Hit_def>
+  <Hit_accession>MIV2537142</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.857</Hsp_bit-score>
+      <Hsp_score>821</Hsp_score>
+      <Hsp_evalue>9.03534e-105</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>323</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>172</Hsp_identity>
+      <Hsp_positive>214</Hsp_positive>
+      <Hsp_gaps>13</Hsp_gaps>
+      <Hsp_align-len>322</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELR-PEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQ-AAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGA----ALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLD</Hsp_qseq>
+      <Hsp_hseq>LPLQLFAIRREAEGVHSYEFRRPDRGA-LPPFTAGSHIDLHLKNGLVRSYSLCNAQGETHRYVVGVNRDRASRGGSSFVHDNLRVGDLITVGGPRNNFELAEQAPHSVLIAGGIGITPLWCMVQRLARLERPWELHYAARSHASAAFLDELRALKAACADGQLHLHFDDQMHGALLDLAGIVARAPAGSHFYCCGPLPMLDAFEKATAALPPAQVHVEYFAAREAPAVTGG-----FAVELA-RSGLTVEVPPGKSILDALLEAGVDVPYSCLEGVCATCETRVLEGVPDHRDLVLTKDEQASNTVMMICCSGSKTPRLVLD</Hsp_hseq>
+      <Hsp_midline>+ + +  I R A+ ++SYE R P+ G  LP FTAG+HI + L NG+ RSYSL N QGE  RYV+ VN DR SRGGS ++H+ LRVG  +++  P NNF L E APHSVL AGGIGITP+W M+QRL  L   WELHYA R     A+  EL    AA A  + HLH D++  G  LDLAG VA+A   S FYCCGP  ML A++ ATA LP  +V  E+F A    A+TG      F V LA RSG    V PG +IL+ LL+ G+   YSC +GVC TCET+VLEG PDHRD VL+ +++ASN+ M+ICCS SK+PRLVLD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>33</Hit_num>
+  <Hit_id>ref|WP_211954099.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Cupriavidus numazuensis] &gt;gb|MFC4341715.1| PDR/VanB family oxidoreductase [Cupriavidus numazuensis] &gt;emb|CAG2146986.1| Phenoxybenzoate dioxygenase subunit beta [Cupriavidus numazuensis]</Hit_def>
+  <Hit_accession>WP_211954099</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.472</Hsp_bit-score>
+      <Hsp_score>820</Hsp_score>
+      <Hsp_evalue>1.52468e-104</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>169</Hsp_identity>
+      <Hsp_positive>213</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>319</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGV-ILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TLQVRVKSISWEADGILAFELRPEPPLRVLPAFTAGAHIDLHLPNGLIRSYSLLNAQYEPHRYVIGVNRDAQSRGGSRYLHETLRPGDVLTISPPRNNFPLDDSASLAVLVAGGIGITPILGMIHRLRELGRPWCLHYAARTRKQAAFVETLEAMGMEPGGEVRLTFDREAGAERLDVAAIAASLPEGAHIYCCGPVPMLEAFEQATASLPPERVHREYF-AAREAAATDGGFTVELA-RTGRSIEIEPGRTILECLIAEGVEPMYSCQEGVCGTCEVRVLDGEPDHRDLVLNAEERATNNRMMVCCSGAKTRKLVLDL</Hsp_hseq>
+      <Hsp_midline>T+ + V  I+  A  I ++ELRPEP + +LP FTAGAHI + LPNG+ RSYSL+N Q E  RYVI VN D  SRGGSRYLHE LR G  L+I PP NNF L ++A  +VL AGGIGITPI  MI RLRELG  W LHYA R +   A+ + LE    E G    L  D EA  + LD+A   A   + +  YCCGP  ML+A++ ATA LP ERV  E+F AA      D  FTV LA R+G+   +EPG TILE L+  G+   YSC +GVCGTCE +VL+GEPDHRD VL+ E++A+N+ M++CCS +K+ +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>34</Hit_num>
+  <Hit_id>gb|MGE0230755.1|</Hit_id>
+  <Hit_def>2Fe-2S iron-sulfur cluster-binding protein [Flavobacteriaceae bacterium] &gt;gb|MGE0584666.1| 2Fe-2S iron-sulfur cluster-binding protein [Flavobacteriaceae bacterium] &gt;gb|MGE3881628.1| 2Fe-2S iron-sulfur cluster-binding protein [Flavobacteriaceae bacterium]</Hit_def>
+  <Hit_accession>MGE0230755</Hit_accession>
+  <Hit_len>320</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.472</Hsp_bit-score>
+      <Hsp_score>820</Hsp_score>
+      <Hsp_evalue>1.53968e-104</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>320</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>159</Hsp_identity>
+      <Hsp_positive>214</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TISVRINQMRYEAATIVSMELVPVEGGDLPAFTAGGHIDLLLTEKIRRSYSLLNDPKETHRYVVAIHRDPDSRGGSRIVHERLRVGQKIEISPPVNDFPLDETARHSVLLAGGIGITPILCMIRRLAAEGKSWEIHYGARNRTAAAFLAEIEALAGGDSSRVHLFFDDENPGKFIDIPGIVAAQPDDVHFYCCGPVPMLDAYEKATKDLPRERVHMEYFSA--KEEVAREGGFDLVLKKSGKEVSVPPGKTILDVLIENKVNVSFSCSEGICGTCETRVIEGVPDHRDQFLTDKEKASNKLIMVCCSGAKSAKLVLDL</Hsp_hseq>
+      <Hsp_midline>TI + + Q+   A  I S EL P  G  LP FTAG HI + L   I+RSYSL+N   E  RYV+ ++ D +SRGGSR +HE+LRVGQ++ I PP N+F L ETA HSVL AGGIGITPI  MI+RL   G +WE+HY  R +   A+  E+E  A    +R HL  D+E  GKF+D+ G VA    D  FYCCGP  ML AY+ AT DLP ERV  E+F A    E A +    ++ ++SG+E +V PG TIL+ L++N ++ ++SC++G+CGTCET+V+EG PDHRD  L+D++KASN  +++CCS +KS +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>35</Hit_num>
+  <Hit_id>tpg|HMN80760.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Burkholderiaceae bacterium]</Hit_def>
+  <Hit_accession>HMN80760</Hit_accession>
+  <Hit_len>319</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.087</Hsp_bit-score>
+      <Hsp_score>819</Hsp_score>
+      <Hsp_evalue>1.57271e-104</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>319</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>170</Hsp_identity>
+      <Hsp_positive>211</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>322</Hsp_align-len>
+      <Hsp_qseq>VSTIDMTVTQITRVAKDINSYELRPEPG--VILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MSTIEVLVQAIRMEADGILSFELRSASGSGVSLPGFTAGAHIDVHMREGLSRSYSLVNDPEESDRYIIAVNLEANGRGGSRFMHAHVRVGEILRISAPRNNFALFEAARHTVLIAGGIGITPMLSMIDRLSRIGRPWTLHYCGRSRRTMAYLAQLE-ARRRLGADVRSHIDVETGGRFIDLTALVADAPDGAHFYCCGPTGMLAAFEAASGGLPEDRVHVEYF-AAREASALDGGFVVEL-RRDGRELTVLPGKSILDTLLEAGVSIEFSCMEGICGSCEVKVLAGVPDHRDSVLSGTERAANDRMLICCSGSKSSKLVLDL</Hsp_hseq>
+      <Hsp_midline>+STI++ V  I   A  I S+ELR   G  V LP FTAGAHI V +  G+ RSYSLVN   E DRY+I VNL+ N RGGSR++H  +RVG+ L I  P NNFAL E A H+VL AGGIGITP+ SMI RL  +G  W LHY  R +  +AY  +LE A    GA    H+D E  G+F+DL   VA A   + FYCCGP  ML A++AA+  LP +RV  E+F AA      D  F V L RR G+E TV PG +IL+TLL+ G+S  +SC +G+CG+CE KVL G PDHRD VLS  ++A+N  MLICCS SKS +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>36</Hit_num>
+  <Hit_id>gb|MHR4460768.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Alphaproteobacteria bacterium]</Hit_def>
+  <Hit_accession>MHR4460768</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.472</Hsp_bit-score>
+      <Hsp_score>820</Hsp_score>
+      <Hsp_evalue>1.59263e-104</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>10</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>167</Hsp_identity>
+      <Hsp_positive>209</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>315</Hsp_align-len>
+      <Hsp_qseq>MTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>LRVHSATWEAEGVHSYDLRDPDGGELAAFTAGAHIDLHLPSGVVRSYSLVNPQDERNRYVIAVQRDRASRGGSTWVHDKLRVGDMIPIAGPRNNFPLVEDAAHSLFIAGGIGVTPLWCMIQRLAALGRSFELYDCVRTRKEAAFRDALTAAGSRPGAKIVFNFDGEPGGKMLDIASVVTAAAPTTHLYCCGPLPMLAAFEEATKDLPRERVHVEYF-TPKEAPAAAGGFTVVLA-KAGKSFTVAPGKTILETLLDAGLDVPSSCLEGVCGTCETKVLEGVPDHRDVVLTEAERKANKTMMICCSGSKSEKLVLDI</Hsp_hseq>
+      <Hsp_midline>+ V   T  A+ ++SY+LR   G  L  FTAGAHI + LP+G+ RSYSLVNPQ ER+RYVI V  DR SRGGS ++H++LRVG  + I  P NNF LVE A HS+  AGGIG+TP+W MIQRL  LG ++EL+   R +   A+R  L  A +  GA+   + D E  GK LD+A  V  A   +  YCCGP  ML A++ AT DLP ERV  E+F        A   FTVVLA ++G+ FTV PG TILETLL  G+    SC +GVCGTCETKVLEG PDHRD VL++ ++ +N TM+ICCS SKS +LVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>37</Hit_num>
+  <Hit_id>gb|MFN3891070.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Beijerinckiaceae bacterium]</Hit_def>
+  <Hit_accession>MFN3891070</Hit_accession>
+  <Hit_len>311</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>319.316</Hsp_bit-score>
+      <Hsp_score>817</Hsp_score>
+      <Hsp_evalue>2.44635e-104</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>311</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>166</Hsp_identity>
+      <Hsp_positive>213</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TVDMRLTAIRYASQDTNLYEFRRPDGAALPPVEPGAHIDLNLPNGMMRQYSLVTADGDPAAYVVGIKRDRASRGGSIYIHDHLRVGQIIAIGGPRNNFPLKEDAPHTVLIAGGIGITPIWCMAQRLKKLGRSFELHYACRDRVEVAFHDEL-AALPEA----KIHIDAEA-GGFLDVAAIVNGARGDAHFYCCGPVPMLQGFEKATAALPPEQVHVEYF--SPKEEAATGGGYVVELRKSGKEFTIPEGKTILDVLLEGGVDIMYSCQEGVCGACETAVISGTPDHRDGILTEKERAESKTMMICCSGSKSPRLVLDM</Hsp_hseq>
+      <Hsp_midline>T+DM +T I   ++D N YE R   G  LP    GAHI ++LPNG+ R YSLV   G+   YV+ +  DR SRGGS Y+H+ LRVGQ ++I  P NNF L E APH+VL AGGIGITPIW M QRL++LG ++ELHYACR +  VA+  EL  A  EA     +H+D EA G FLD+A  V  A  D+ FYCCGP  MLQ ++ ATA LP E+V  E+F  +   E A     VV  R+SG+EFT+  G TIL+ LL+ G+   YSC +GVCG CET V+ G PDHRD +L+++++A + TM+ICCS SKSPRLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>38</Hit_num>
+  <Hit_id>tpg|HEV7543650.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Reyranella sp.]</Hit_def>
+  <Hit_accession>HEV7543650</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>319.701</Hsp_bit-score>
+      <Hsp_score>818</Hsp_score>
+      <Hsp_evalue>2.46172e-104</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>11</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>162</Hsp_identity>
+      <Hsp_positive>208</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TVAMRLAAITCAAEQVNLYEFRPVSGASVSRFTAGAHVDLHLPNGLVRQYSIMNGEEEGDRYVIAVKREAAGRGGSRFMHDELRVGTVLEVGQPRNNFPLIETAAHSVLIAGGIGVTPIVSMIARLRSLGRSWELHYAVRRRSEAAFLDELRA----GGDCVHLHVDEE-QGGVLDLARLIGAASAEAHLYCCGPTPMLEAFTAAASSWPAPRVHLEHFSAALS--PAVESGFIVELARSKLRVSIPPGQTILEALRARGVAVQASCEQGICGSCETRVLAGEPDHRDMLLSCEEKAANEVMMICCSGSRSPVLVLDL</Hsp_hseq>
+      <Hsp_midline>T+ M +  IT  A+ +N YE RP  G  +  FTAGAH+ + LPNG+ R YS++N + E DRYVI V  +   RGGSR++H++LRVG  L +  P NNF L+ETA HSVL AGGIG+TPI SMI RLR LG +WELHYA R +   A+  EL       G   HLH+DEE  G  LDLA  +  A  ++  YCCGP  ML+A+ AA +  P+ RV  EHF AAL+  PA +   +V   RS    ++ PG TILE L   G++   SC QG+CG+CET+VL GEPDHRD +LS E+KA+N  M+ICCS S+SP LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>39</Hit_num>
+  <Hit_id>tpg|HTG25241.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Reyranella sp.]</Hit_def>
+  <Hit_accession>HTG25241</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>318.931</Hsp_bit-score>
+      <Hsp_score>816</Hsp_score>
+      <Hsp_evalue>5.39606e-104</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>11</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>163</Hsp_identity>
+      <Hsp_positive>207</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TVAMRLAAITCAAEQVNLYEFRPVSGTPVSRFTAGAHVDLHLPNGLVRQYSIMNGEEEGDRYRLGVKREAAGRGGSRFMHDELRVGTVLEVGPPRNNFPLVETAAHSVLIAGGIGVTPIVAMIARLRSLGRSWELHYAVRRRSEAAFLDELRG----RGGPVHLHVDEE-QGGVLDLARLIGTAAEETHLYCCGPTPMLDAFTAAASSWPSARVHLEHFSAAQP--PAVESGFVVELARSKLRVSIPPGQTILEVLRARGVAVQASCEQGICGSCETRVLAGEPDHRDLLLSDEEKAANEVMMICCSGSRSPVLVLDL</Hsp_hseq>
+      <Hsp_midline>T+ M +  IT  A+ +N YE RP  G  +  FTAGAH+ + LPNG+ R YS++N + E DRY + V  +   RGGSR++H++LRVG  L + PP NNF LVETA HSVL AGGIG+TPI +MI RLR LG +WELHYA R +   A+  EL       G   HLH+DEE  G  LDLA  +  A +++  YCCGP  ML A+ AA +  PS RV  EHF AA    PA +   VV   RS    ++ PG TILE L   G++   SC QG+CG+CET+VL GEPDHRD +LSDE+KA+N  M+ICCS S+SP LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>40</Hit_num>
+  <Hit_id>gb|MBN9475761.1|</Hit_id>
+  <Hit_def>oxidoreductase [Burkholderiales bacterium]</Hit_def>
+  <Hit_accession>MBN9475761</Hit_accession>
+  <Hit_len>317</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>318.546</Hsp_bit-score>
+      <Hsp_score>815</Hsp_score>
+      <Hsp_evalue>7.22666e-104</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>317</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>162</Hsp_identity>
+      <Hsp_positive>208</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>MTVTQITRVAKDINSYELRPEP---GVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MHIRAIRYEAQGILSYELRPPPDQGGAELPPFTAGAHVDVHLRDGMVRSYSLLNDDAERGRYVIAVNKDPAGRGGSRYMHEALKVGDSLAISAPRNHFALDEGARHSIMIAGGIGITPLWSMVQKLERLGRSWELHYSARTRQHAALLDRLEQLPADARRRVHVNFDHEPGARMLDLAAIVSAAAPDAHFYCCGPAGMLRAFEAATACRDAGFVHLEHFGADAAPAPAQGAFTVHLA-KAGRDVAVPAGSSILDALLAAGVDVGHSCLEGVCGSCEVAVLEGVPEHRDLVLTRAEKAGNRSIMVCCSGCKGERLVLDL</Hsp_hseq>
+      <Hsp_midline>M +  I   A+ I SYELRP P   G  LP FTAGAH+ V L +G+ RSYSL+N   ER RYVI VN D   RGGSRY+HE L+VG  L+I  P N+FAL E A HS++ AGGIGITP+WSM+Q+L  LG +WELHY+ R +   A    LEQ  A+A  R H++ D E   + LDLA  V+ A  D+ FYCCGP  ML+A++AATA   +  V  EHFGA     PA   FTV LA ++G++  V  G +IL+ LL  G+   +SC +GVCG+CE  VLEG P+HRD VL+  +KA N ++++CCS  K  RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>41</Hit_num>
+  <Hit_id>ref|WP_090705995.1|</Hit_id>
+  <Hit_def>MULTISPECIES: PDR/VanB family oxidoreductase [unclassified Beijerinckia] &gt;gb|MDH7797857.1| ferredoxin-NADP reductase [Beijerinckia sp. GAS462] &gt;emb|SED00850.1| Ferredoxin-NADP reductase [Beijerinckia sp. 28-YEA-48]</Hit_def>
+  <Hit_accession>WP_090705995</Hit_accession>
+  <Hit_len>317</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>318.161</Hsp_bit-score>
+      <Hsp_score>814</Hsp_score>
+      <Hsp_evalue>1.05836e-103</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>317</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>161</Hsp_identity>
+      <Hsp_positive>211</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MTEQSAPFDVRLTAIRFAALDTNLYEFRRLDGAPMPPIAPGAHIDIHLPNGMMRQYSLTTAEGDPNAYVVGIKKDRASRGGSKFIHDQLKVGTVLQLGGPRNNFPLNETAPHTVLVAGGIGITPIWCMAQRLQKLGASWEMHYSCRERPEVAFIDELTKL-----PNVKLHIDAESNGKFLDIPGIVAAAPAGSHFYCCGPVPMLNAYEAATKDLPEGQMHIEYF-TAKEAAALDGGYKVRL-ERSGQEFTVPPGKTLLHVLRDAGIDVSYSCEEGVCGSCETVVISGTPDHRDNILTESERKASKTMMICCSGSKSDLLVLDL</Hsp_hseq>
+      <Hsp_midline>MT   +  D+ +T I   A D N YE R   G  +P    GAHI + LPNG+ R YSL   +G+ + YV+ +  DR SRGGS+++H+QL+VG  L +  P NNF L ETAPH+VL AGGIGITPIW M QRL++LG++WE+HY+CR +  VA+  EL +          LH+D E++GKFLD+ G VA A   S FYCCGP  ML AY+AAT DLP  ++  E+F  A      D  + V L  RSGQEFTV PG T+L  L   GI  +YSC +GVCG+CET V+ G PDHRD +L++ ++ ++ TM+ICCS SKS  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>42</Hit_num>
+  <Hit_id>ref|WP_483711673.1|</Hit_id>
+  <Hit_def>MULTISPECIES: PDR/VanB family oxidoreductase [unclassified Cupriavidus] &gt;gb|MHV5524084.1| PDR/VanB family oxidoreductase [Cupriavidus sp. 22TCCZM04-2] &gt;gb|YEJ96609.1| PDR/VanB family oxidoreductase [Cupriavidus sp. C3SS-1]</Hit_def>
+  <Hit_accession>WP_483711673</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>317.775</Hsp_bit-score>
+      <Hsp_score>813</Hsp_score>
+      <Hsp_evalue>1.39351e-103</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>168</Hsp_identity>
+      <Hsp_positive>210</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>319</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGV-ILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TLQVRVKSISWEADGILAFDLRPEPPLRTLPAFTAGAHIDLHLPNGLIRSYSLLNPQSEPHRYVIGVNRDTQSRGGSRYLHETLRPGDVLTIGAPRNNFPLDDSASIAVLVAGGIGITPILGMIHRLRELGRPWRLHYAARTRKQAAFIETLEAMGAEPGGEVRLTFDREAGADRLDVAAIAASLPAGAHIYCCGPVPMLEAFEQATASLPPERVHREYF-AAREAAATDGGFTVELA-RSGRSLEIQPGQTILECLIAEGVEPMYSCQEGVCGTCEVRVLDGEPDHRDLVLNAAERAANNRMMVCCSGAKTRKLVLDL</Hsp_hseq>
+      <Hsp_midline>T+ + V  I+  A  I +++LRPEP +  LP FTAGAHI + LPNG+ RSYSL+NPQ E  RYVI VN D  SRGGSRYLHE LR G  L+I  P NNF L ++A  +VL AGGIGITPI  MI RLRELG  W LHYA R +   A+ + LE   AE G    L  D EA    LD+A   A     +  YCCGP  ML+A++ ATA LP ERV  E+F AA      D  FTV LA RSG+   ++PG TILE L+  G+   YSC +GVCGTCE +VL+GEPDHRD VL+  ++A+N+ M++CCS +K+ +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>43</Hit_num>
+  <Hit_id>gb|MEA2814548.1|</Hit_id>
+  <Hit_def>tetrachlorobenzoquinone reductase [Rhodospirillaceae bacterium] &gt;gb|MEA2853554.1| tetrachlorobenzoquinone reductase [Rhodospirillaceae bacterium]</Hit_def>
+  <Hit_accession>MEA2814548</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>317.775</Hsp_bit-score>
+      <Hsp_score>813</Hsp_score>
+      <Hsp_evalue>1.62244e-103</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>11</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>162</Hsp_identity>
+      <Hsp_positive>208</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TVAMRLAAITCAAEQVNLYEFRPVSGAPVSRFTAGAHVDLHLPNGLVRQYSIMNGEEEGDRYVIAVKREAAGRGGSRFMHDELRVGTVLEVGQPRNNFPLIETAAHSVLIAGGIGVTPIVSMIARLRSLGRSWELHYAVRRRSEAAFLDELRA----GGDCVHLHVDEE-QGGVLDLARLIGAAPAEAHLYCCGPTPMLEAFTAAASSWPAPRVHLEHFSAALS--PAVESGFIVELARSKLRVSIPPGQTILEALRARGVAVQASCEQGICGSCETRVLAGEPDHRDMLLSCEEKAANEVMMICCSGSRSPVLVLDL</Hsp_hseq>
+      <Hsp_midline>T+ M +  IT  A+ +N YE RP  G  +  FTAGAH+ + LPNG+ R YS++N + E DRYVI V  +   RGGSR++H++LRVG  L +  P NNF L+ETA HSVL AGGIG+TPI SMI RLR LG +WELHYA R +   A+  EL       G   HLH+DEE  G  LDLA  +  A  ++  YCCGP  ML+A+ AA +  P+ RV  EHF AAL+  PA +   +V   RS    ++ PG TILE L   G++   SC QG+CG+CET+VL GEPDHRD +LS E+KA+N  M+ICCS S+SP LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>44</Hit_num>
+  <Hit_id>gb|MHR6358110.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Alphaproteobacteria bacterium] &gt;tpg|HKT19598.1| PDR/VanB family oxidoreductase [Allostellaceae bacterium]</Hit_def>
+  <Hit_accession>MHR6358110</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>317.775</Hsp_bit-score>
+      <Hsp_score>813</Hsp_score>
+      <Hsp_evalue>1.67717e-103</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>10</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>166</Hsp_identity>
+      <Hsp_positive>211</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>316</Hsp_align-len>
+      <Hsp_qseq>MTVTQITRVAKDINSYELR-PEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>LRVHSVTWEAEGIHSYELRDPEGGELAP-FTAGAHIDLHLPSGVVRSYSLVNPQGERRRYVIAVQRDRASRGGSTWVHDNLRVGAMIPVASPRNNFPLAEDGAHSLFIAGGIGITPLWCMMQRLAALGRPFELYDCVRTRKEAAFREPIAALAEKAGAKLVFNFDGEPGGKMLDIAAVVGQADAQAHLYCCGPLPMLAAFEEATKDRPREHVHVEYF-TPKEAPAAEGGFTVVLA-KTGRSFTIAPGKTILETLLDAGLDVASSCLEGVCGTCETKVLEGIPDHRDVVLTESERKANKTMMICCSGSKTERLVLDL</Hsp_hseq>
+      <Hsp_midline>+ V  +T  A+ I+SYELR PE G + P FTAGAHI + LP+G+ RSYSLVNPQGER RYVI V  DR SRGGS ++H+ LRVG  + +  P NNF L E   HS+  AGGIGITP+W M+QRL  LG  +EL+   R +   A+R+ +   A +AGA+   + D E  GK LD+A  V QA   +  YCCGP  ML A++ AT D P E V  E+F        A+  FTVVLA ++G+ FT+ PG TILETLL  G+    SC +GVCGTCETKVLEG PDHRD VL++ ++ +N TM+ICCS SK+ RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>45</Hit_num>
+  <Hit_id>ref|WP_244544276.1|</Hit_id>
+  <Hit_def>MULTISPECIES: PDR/VanB family oxidoreductase [unclassified Beijerinckia] &gt;gb|MDH7797053.1| ferredoxin-NADP reductase [Beijerinckia sp. GAS462] &gt;emb|SEC70313.1| Ferredoxin-NADP reductase [Beijerinckia sp. 28-YEA-48]</Hit_def>
+  <Hit_accession>WP_244544276</Hit_accession>
+  <Hit_len>319</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>317.39</Hsp_bit-score>
+      <Hsp_score>812</Hsp_score>
+      <Hsp_evalue>2.10541e-103</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>319</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>160</Hsp_identity>
+      <Hsp_positive>210</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>320</Hsp_align-len>
+      <Hsp_qseq>VSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>VCSFDVRLTAIRFAALDTNLYEFRRLDGAPMPPIAPGAHIDIHLPNGMMRQYSLTTAEGDPNAYVVGIKKDRASRGGSKFIHDQLKVGTVLQLGGPRNNFPLNETAPHTVLVAGGIGITPIWCMAQRLQKLGASWEMHYSCRERPEVAFIDELTKL-----PNVKLHIDAESNGKFLDIPGIVAAAPAGSHFYCCGPVPMLNAYEAATKDLPEGQMHIEYF-TAKEAAALDGGYKVRL-ERSGQEFTVPPGKTLLHVLRDAGIDVSYSCEEGVCGSCETVVISGTPDHRDNILTESERKASKTMMICCSGSKSDLLVLDL</Hsp_hseq>
+      <Hsp_midline>V + D+ +T I   A D N YE R   G  +P    GAHI + LPNG+ R YSL   +G+ + YV+ +  DR SRGGS+++H+QL+VG  L +  P NNF L ETAPH+VL AGGIGITPIW M QRL++LG++WE+HY+CR +  VA+  EL +          LH+D E++GKFLD+ G VA A   S FYCCGP  ML AY+AAT DLP  ++  E+F  A      D  + V L  RSGQEFTV PG T+L  L   GI  +YSC +GVCG+CET V+ G PDHRD +L++ ++ ++ TM+ICCS SKS  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>46</Hit_num>
+  <Hit_id>tpg|HXS41298.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Allostellaceae bacterium]</Hit_def>
+  <Hit_accession>HXS41298</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>317.39</Hsp_bit-score>
+      <Hsp_score>812</Hsp_score>
+      <Hsp_evalue>2.50902e-103</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>162</Hsp_identity>
+      <Hsp_positive>210</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>315</Hsp_align-len>
+      <Hsp_qseq>MTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>LRVHAVTWEAEGVHSYELRDPEGAELPPFTAGAHIDLLLPSGVVRSYSLVNPQTERHRYLIAVQRDRASRGGSTWVHDSLRVGAMIPVAGPRNNFPLAEDAAHSLFIAGGIGITPLWCMIQRLIALGRPFELYDCVRTRKEAAFREPIAAVAAHPGAKLTFNFDGEPGGKMLDIAAVVAKADPRAHIYCCGPLPMLAAFEEATKDRPRDQIHVEYFTPK-EAPAAEGGFTVVLA-KTGRSFTIAPGKTILETLLDAGLDVPSSCLEGVCGTCETKVLEGVPDHRDVVLTESERKANKTMMICCSGSKTERLVLDL</Hsp_hseq>
+      <Hsp_midline>+ V  +T  A+ ++SYELR   G  LP FTAGAHI + LP+G+ RSYSLVNPQ ER RY+I V  DR SRGGS ++H+ LRVG  + +  P NNF L E A HS+  AGGIGITP+W MIQRL  LG  +EL+   R +   A+R+ +   AA  GA+   + D E  GK LD+A  VA+A   +  YCCGP  ML A++ AT D P +++  E+F        A+  FTVVLA ++G+ FT+ PG TILETLL  G+    SC +GVCGTCETKVLEG PDHRD VL++ ++ +N TM+ICCS SK+ RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>47</Hit_num>
+  <Hit_id>gb|MHQ2374447.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Azospirillaceae bacterium]</Hit_def>
+  <Hit_accession>MHQ2374447</Hit_accession>
+  <Hit_len>324</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>317.39</Hsp_bit-score>
+      <Hsp_score>812</Hsp_score>
+      <Hsp_evalue>2.68219e-103</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>15</Hsp_hit-from>
+      <Hsp_hit-to>324</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>163</Hsp_identity>
+      <Hsp_positive>204</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>315</Hsp_align-len>
+      <Hsp_qseq>MTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>LRLTAIRFGADDINFYEFRHPGRATLPGFTAGAHIDLSLPNGMSRPYSLVNAPDETDRYVIGVKRDPASRGGSVFIHDHLRVGTMVKVGRPRNNFPLAEDAAHSIFFAGGIGVTPIRCMVARLQRLGRPWQLHYGVRRRSEAVFLEEFRAAGA---SHLDLHVDEEHPGRLIDIAGIVAAAPPDAHFYCCGPTPMLKVFEAGTASRPPSHVHVEYFSAALPATQTTD-FTVRLA-RSGRDVAVRPGETILDALRTQGIHVPFSCTQGVCGACETRVLDGVPDHRDLILSPQEKAANKTMMICCSGARTPFLVLDI</Hsp_hseq>
+      <Hsp_midline>+ +T I   A DIN YE R      LP FTAGAHI +SLPNG+ R YSLVN   E DRYVI V  D  SRGGS ++H+ LRVG  + +  P NNF L E A HS+ FAGGIG+TPI  M+ RL+ LG  W+LHY  R +    + +E   A A   +   LH+DEE  G+ +D+AG VA A  D+ FYCCGP  ML+ ++A TA  P   V  E+F AAL      D FTV LA RSG++  V PG TIL+ L   GI   +SCTQGVCG CET+VL+G PDHRD +LS ++KA+N TM+ICCS +++P LVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>48</Hit_num>
+  <Hit_id>tpg|HEX7205496.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Xanthobacteraceae bacterium]</Hit_def>
+  <Hit_accession>HEX7205496</Hit_accession>
+  <Hit_len>331</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>317.39</Hsp_bit-score>
+      <Hsp_score>812</Hsp_score>
+      <Hsp_evalue>3.38032e-103</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>17</Hsp_hit-from>
+      <Hsp_hit-to>331</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>158</Hsp_identity>
+      <Hsp_positive>212</Hsp_positive>
+      <Hsp_gaps>6</Hsp_gaps>
+      <Hsp_align-len>321</Hsp_align-len>
+      <Hsp_qseq>PVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>PDGLIEVRVTAIRYAARDTHLYEFTRPDGKPLPAYEPGAHIDLHLPNGLTRQYSLINAEPDPATYTVGIKRDPASRGGSRYVHDELRVGKTLKISAPRNNFALVESAKHVVLFAGGIGITPIWCMVQRLERLGRSWALYYACRSRSDMAFLQSLE---AMAPAQF--HFDDETAGKFLDVASIIAKTPKDAHLYCCGPTPMLKAFEAATADWPREQIHVEYFTPKPQETDKKGGFVVELA-RSGQEFVIPEGKTILQVLLDAGVDVDYSCELGICGACEQRVISGTPEHRDAILTEEEQASNTKVMICCAGCKSDRLVLDL</Hsp_hseq>
+      <Hsp_midline>P   I++ VT I   A+D + YE     G  LP +  GAHI + LPNG+ R YSL+N + +   Y + +  D  SRGGSRY+H++LRVG+ L I  P NNFALVE+A H VLFAGGIGITPIW M+QRL  LG +W L+YACR +  +A+ Q LE   A A A+F  H D+E  GKFLD+A  +A+  +D+  YCCGP  ML+A++AATAD P E++  E+F            F V LA RSGQEF +  G TIL+ LL  G+  +YSC  G+CG CE +V+ G P+HRD +L++E++ASN+ ++ICC+  KS RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>49</Hit_num>
+  <Hit_id>gb|MDB5571541.1|</Hit_id>
+  <Hit_def>putative oxidoreductase [Hyphomicrobiales bacterium]</Hit_def>
+  <Hit_accession>MDB5571541</Hit_accession>
+  <Hit_len>317</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>316.62</Hsp_bit-score>
+      <Hsp_score>810</Hsp_score>
+      <Hsp_evalue>4.08915e-103</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>317</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>163</Hsp_identity>
+      <Hsp_positive>208</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>323</Hsp_align-len>
+      <Hsp_qseq>TNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TTPQTPVDMRLTAIRFAAQDTNLYEFRLPDGAALPPVEPGAHIDIHLPNGMMRQYSLVTADGDPTAYVVGIKRDRTSRGGSIFIHDNLRVGQMLKIGGPRNNFPLKEDAAHTVLIAGGIGVTPIWCMAQRLQKLGRPYELHYACRDRSEAAFMEEMQRL-----TQAKLHFDAEA-GSFLDLRPIVANAPAGSHFYCCGPLPMLEGYEAATKALPPEQVHVEYFTA--REEAATEGGYVVELRRSGQEFAIPEGRTILQVLREGGVDVPYSCEEGVCGACETAVVSGQPDHRDNILTESERKASKTMMICCSGSKSPRLVLDL</Hsp_hseq>
+      <Hsp_midline>T P + +DM +T I   A+D N YE R   G  LP    GAHI + LPNG+ R YSLV   G+   YV+ +  DR SRGGS ++H+ LRVGQ L I  P NNF L E A H+VL AGGIG+TPIW M QRL++LG  +ELHYACR +   A+ +E+++       +  LH D EA G FLDL   VA A   S FYCCGP  ML+ Y+AAT  LP E+V  E+F A    E A +   VV  RRSGQEF +  G TIL+ L + G+   YSC +GVCG CET V+ G+PDHRD +L++ ++ ++ TM+ICCS SKSPRLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>50</Hit_num>
+  <Hit_id>ref|WP_124692487.1|</Hit_id>
+  <Hit_def>MULTISPECIES: PDR/VanB family oxidoreductase [unclassified Pigmentiphaga] &gt;gb|AZG11849.1| oxidoreductase [Pigmentiphaga sp. H8]</Hit_def>
+  <Hit_accession>WP_124692487</Hit_accession>
+  <Hit_len>324</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>316.62</Hsp_bit-score>
+      <Hsp_score>810</Hsp_score>
+      <Hsp_evalue>4.14766e-103</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>324</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>162</Hsp_identity>
+      <Hsp_positive>212</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>322</Hsp_align-len>
+      <Hsp_qseq>STIDMTVTQITRVAKDINSYELRPEP---GVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>ASLHVHIRAIRYEARGILSYELRPLPHEGGAELPPFTAGAHVDVHLRDGMVRSYSLLNDDAERGRYVIAVNKDPAGRGGSRYMHEALKVGDSLAISAPRNHFALDEGARHSVMIAGGIGITPLWSMVQKLERLGRSWELHYSARTRQHAALLDRLEQLPPQARRRVHVNFDQEPGARMLDLAAIVSAAAPDAHFYCCGPAGMLRAFEAATACRDAGCVHLEHFGADAAPAPARGGFTVHLA-KAGRDVAVPAGSSILDALLGAGVDVGHSCLEGVCGSCEVAVLEGVPEHRDLVLTRAEKASNRSIMVCCSGCKGERLVLDL</Hsp_hseq>
+      <Hsp_midline>+++ + +  I   A+ I SYELRP P   G  LP FTAGAH+ V L +G+ RSYSL+N   ER RYVI VN D   RGGSRY+HE L+VG  L+I  P N+FAL E A HSV+ AGGIGITP+WSM+Q+L  LG +WELHY+ R +   A    LEQ   +A  R H++ D+E   + LDLA  V+ A  D+ FYCCGP  ML+A++AATA   +  V  EHFGA     PA   FTV LA ++G++  V  G +IL+ LL  G+   +SC +GVCG+CE  VLEG P+HRD VL+  +KASN ++++CCS  K  RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>51</Hit_num>
+  <Hit_id>tpg|HWL03678.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Xanthobacteraceae bacterium]</Hit_def>
+  <Hit_accession>HWL03678</Hit_accession>
+  <Hit_len>329</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>316.62</Hsp_bit-score>
+      <Hsp_score>810</Hsp_score>
+      <Hsp_evalue>6.56666e-103</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>17</Hsp_hit-from>
+      <Hsp_hit-to>329</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>217</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>322</Hsp_align-len>
+      <Hsp_qseq>NPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>NPL--IEVRLTAIRYAARDTHLFEFQRPDGGKLPTAEPGAHVDIHLPNGLMRQYSLVVPAVDADRYVLGIKKDPTSRGGSKYIFEQLQVGRLLKISPPRNNFPLDTDAEHTVLVAGGIGITPIWAMTQRLQELGKSWELHYSCRSRADTAFLETLEKM---SGAKF--HFDDENPGKFLDLAGIVANAPKNAHFYCCGPVPMLGAFEEATKPLPSGQVHLEYFTAKEEAN-LEGGYTVELA-RSGQSFSIPEGKSILEVLRDAGLNVPYSCEEGICGACETTVISGIPDHRDSVLTDNERAANKTMMICCSGSKSDKLVLDI</Hsp_hseq>
+      <Hsp_midline>NP+  I++ +T I   A+D + +E +   G  LP    GAH+ + LPNG+ R YSLV P  + DRYV+ +  D  SRGGS+Y+ EQL+VG+ L I PP NNF L   A H+VL AGGIGITPIW+M QRL+ELG +WELHY+CR +   A+ + LE+    +GA+F  H D+E  GKFLDLAG VA A +++ FYCCGP  ML A++ AT  LPS +V  E+F A       +  +TV LA RSGQ F++  G +ILE L   G++  YSC +G+CG CET V+ G PDHRD VL+D ++A+N TM+ICCS SKS +LVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>52</Hit_num>
+  <Hit_id>ref|WP_071039897.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Cupriavidus sp. USMAA2-4] &gt;gb|AOY96302.1| oxidoreductase [Cupriavidus sp. USMAA2-4]</Hit_def>
+  <Hit_accession>WP_071039897</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>316.235</Hsp_bit-score>
+      <Hsp_score>809</Hsp_score>
+      <Hsp_evalue>6.91639e-103</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>169</Hsp_identity>
+      <Hsp_positive>205</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>323</Hsp_align-len>
+      <Hsp_qseq>NPVSTIDMTVTQITRVAKDINSYELRPEPGVI-LPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>NHTETLQLRVKSITWEADGILSYELHPEPPLKDLPAFGAGAHIDLHLPNGLIRSYSLLNAPGERRRYVIGVNKDARSRGGSRYLHEILRPGDTITVAPPRNNFPLDENAPLSVFIAGGIGITPIFGMIQRLRALGRPWHLHYAARTRRQAAFVDALEAMHGLDGAEVHMTFDREAGARMLDIPAIAATLPDGAHIYCCGPVQMLEAFETATAALPPDRVHREYF-AAREAAATEGGFVVQLA-RTGRSLEVPSGKTILDCLLSEGIEPPYSCQEGVCGTCEVRVLEGVPDHRDLVLSEAERATNKRMMICCSGAKSRKLILDL</Hsp_hseq>
+      <Hsp_midline>N   T+ + V  IT  A  I SYEL PEP +  LP F AGAHI + LPNG+ RSYSL+N  GER RYVI VN D  SRGGSRYLHE LR G  +++ PP NNF L E AP SV  AGGIGITPI+ MIQRLR LG  W LHYA R +   A+   LE      GA  H+  D EA  + LD+    A     +  YCCGP  ML+A++ ATA LP +RV  E+F AA      +  F V LA R+G+   V  G TIL+ LL  GI   YSC +GVCGTCE +VLEG PDHRD VLS+ ++A+N  M+ICCS +KS +L+LD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>53</Hit_num>
+  <Hit_id>tpg|HWL18132.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Bradyrhizobium sp.]</Hit_def>
+  <Hit_accession>HWL18132</Hit_accession>
+  <Hit_len>316</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.849</Hsp_bit-score>
+      <Hsp_score>808</Hsp_score>
+      <Hsp_evalue>7.77476e-103</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>316</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>166</Hsp_identity>
+      <Hsp_positive>209</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>317</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MQVRVKRIGYEAENINSYELVAPAGGDLVPFTAGSHLDLHLSNGMIRSYSLVNDQSERSRYVVAVNNDAASRGGSRFIHETLRAGDVITISHPRNNFALQENARHSVLIAGGIGITPLVSMIRRLEALGRSWELFYAARTRLTAAFLDELAALRPDVDSRLHVNFDHEPPSRMFDLSMIVKDAPRDAHLYCCGPGPMLEAFEAATHDRPAEQVHIEYFKAK-EKPAAEGGFAVRLA-RSNQTIMVEAGKTILNALLDAGITVNYACTEGVCGTCETRVLEGMPDHRDLFLGKEEHAANNTMMICCSGSKSSTLVLDL</Hsp_hseq>
+      <Hsp_midline>+ + V +I   A++INSYEL    G  L  FTAG+H+ + L NG+ RSYSLVN Q ER RYV+ VN D  SRGGSR++HE LR G  ++I  P NNFAL E A HSVL AGGIGITP+ SMI+RL  LG +WEL YA R +   A+  EL     +  +R H++ D E   +  DL+  V  A +D+  YCCGP  ML+A++AAT D P+E+V  E+F A      A+  F V LA RS Q   VE G TIL  LL  GI+ NY+CT+GVCGTCET+VLEG PDHRD  L  E+ A+N+TM+ICCS SKS  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>54</Hit_num>
+  <Hit_id>gb|MGA6964665.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Xanthobacteraceae bacterium]</Hit_def>
+  <Hit_accession>MGA6964665</Hit_accession>
+  <Hit_len>332</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>316.235</Hsp_bit-score>
+      <Hsp_score>809</Hsp_score>
+      <Hsp_evalue>7.90949e-103</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>21</Hsp_hit-from>
+      <Hsp_hit-to>332</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>157</Hsp_identity>
+      <Hsp_positive>210</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>319</Hsp_align-len>
+      <Hsp_qseq>STIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>ALIEVRVDAIRYAARDTNIYELTPADGQALLPYAPGAHIDVHLPNGIVRQYSLLAAQPDPTRYTIAVKRDPASRGGSRYVHDELRVGKTLRISAPRNNFPLVENAPHVILLAGGIGITPIWCMVQRLAQLGRSWQLYYACRSRADMAFLQALEKMSSS-----QFHFDDESGGKFLDVAALVAVAPKDTHLYCCGPTPMLKAFEAATASWPRAQIHVEYFTP--KEEPAKTGGFVVELARSGQEFVIPEGKSILQVLLDAGVDVDYSCELGICGACEQRVISGIPEHRDAILTEEEQASNTKVMICCAGCKSERLVLDL</Hsp_hseq>
+      <Hsp_midline>+ I++ V  I   A+D N YEL P  G  L  +  GAHI V LPNGI R YSL+  Q +  RY I V  D  SRGGSRY+H++LRVG+ L I  P NNF LVE APH +L AGGIGITPIW M+QRL +LG +W+L+YACR +  +A+ Q LE+ ++        H D+E+ GKFLD+A  VA A +D+  YCCGP  ML+A++AATA  P  ++  E+F      EPA     VV   RSGQEF +  G +IL+ LL  G+  +YSC  G+CG CE +V+ G P+HRD +L++E++ASN+ ++ICC+  KS RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>55</Hit_num>
+  <Hit_id>ref|WP_071020475.1|</Hit_id>
+  <Hit_def>MULTISPECIES: PDR/VanB family oxidoreductase [Cupriavidus] &gt;gb|AOZ03296.1| oxidoreductase [Cupriavidus sp. USMAHM13] &gt;gb|AOZ09342.1| oxidoreductase [Cupriavidus malaysiensis]</Hit_def>
+  <Hit_accession>WP_071020475</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.849</Hsp_bit-score>
+      <Hsp_score>808</Hsp_score>
+      <Hsp_evalue>9.38424e-103</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>169</Hsp_identity>
+      <Hsp_positive>205</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>323</Hsp_align-len>
+      <Hsp_qseq>NPVSTIDMTVTQITRVAKDINSYELRPEPGVI-LPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>NHTETLQLRVKSITWEADGILSYELHPEPPLKDLPAFGAGAHIDLHLPNGLIRSYSLLNAPGERRRYVIGVNKDARSRGGSRYLHEILRPGDTVTVAPPRNNFPLDENAPLSVFIAGGIGITPIFGMIQRLRALGRPWHLHYAARTRRQAAFVDALEAMHGLDGAEVHMTFDREAGARMLDIPAIAATLPDGAHIYCCGPVQMLEAFETATAALPPDRVHREYF-AAREAAATEGGFVVQLA-RTGRSLEVPSGKTILDCLLSEGIEPPYSCQEGVCGTCEVRVLEGVPDHRDLVLSEAERATNKRMMICCSGAKSRKLILDL</Hsp_hseq>
+      <Hsp_midline>N   T+ + V  IT  A  I SYEL PEP +  LP F AGAHI + LPNG+ RSYSL+N  GER RYVI VN D  SRGGSRYLHE LR G  +++ PP NNF L E AP SV  AGGIGITPI+ MIQRLR LG  W LHYA R +   A+   LE      GA  H+  D EA  + LD+    A     +  YCCGP  ML+A++ ATA LP +RV  E+F AA      +  F V LA R+G+   V  G TIL+ LL  GI   YSC +GVCGTCE +VLEG PDHRD VLS+ ++A+N  M+ICCS +KS +L+LD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>56</Hit_num>
+  <Hit_id>gb|MHT7027404.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Micropepsaceae bacterium]</Hit_def>
+  <Hit_accession>MHT7027404</Hit_accession>
+  <Hit_len>320</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.849</Hsp_bit-score>
+      <Hsp_score>808</Hsp_score>
+      <Hsp_evalue>9.79373e-103</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>320</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>159</Hsp_identity>
+      <Hsp_positive>213</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>322</Hsp_align-len>
+      <Hsp_qseq>PVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADD-VFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>PADKLEVVLTAIRLAARDTNLYSFERPDGGVLPTVTPGAHISLMLPSGVERQYSLVNYGSDLTEYIVGVKLDPNSRGGSLFMHNQLRVGTKIKIVSPTNNFPLVEDAEHVVLLAGGIGITPIYCMAKRLIELGRSWELHYSTRSRGDAAFLKELEQH-----EQVRFHFDDENDGKFLDVPGIVNKAPQNAHLYCCGPKPMLDAFEKASAGRPPENVHVEYFTPKF--EAADEGGYTVVLA-RSNKEVIVPEGKTILQVVREAGVDVPFSCEEGICGACETRVVEGIPDHRDSILTESERAENATMMICCSGSKSPRLVLDI</Hsp_hseq>
+      <Hsp_midline>P   +++ +T I   A+D N Y      G +LP  T GAHI + LP+G++R YSLVN   +   Y++ V LD NSRGGS ++H QLRVG ++ IV P NNF LVE A H VL AGGIGITPI+ M +RL ELG +WELHY+ R +   A+ +ELEQ       +   H D+E DGKFLD+ G V +A Q++  YCCGP+ ML A++ A+A  P E V  E+F      E AD+  +TVVLA RS +E  V  G TIL+ + + G+   +SC +G+CG CET+V+EG PDHRD +L++ ++A N+TM+ICCS SKSPRLVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>57</Hit_num>
+  <Hit_id>ref|WP_039014309.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Cupriavidus sp. IDO] &gt;gb|KWR87569.1| ferredoxin [Cupriavidus sp. IDO]</Hit_def>
+  <Hit_accession>WP_039014309</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.849</Hsp_bit-score>
+      <Hsp_score>808</Hsp_score>
+      <Hsp_evalue>1.00183e-102</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>173</Hsp_identity>
+      <Hsp_positive>204</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>323</Hsp_align-len>
+      <Hsp_qseq>NPVSTIDMTVTQITRVAKDINSYELRPEPGVI-LPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>NPTETLQLRVRSITWEADGILSYELRAEPPLKELPVFDAGAHIDLHLPNGLIRSYSLLNRSDERHRYVIGVNKDPQSRGGSRYLHETLRPGDILTVSPPRNNFPLEEGAPLSVFIAGGIGITPIFGMIQRLRTLGRPWRLHYAARTRKQAAFIDALEAMDGRDGAEVHVAYDREAGGKMLDIPAIAADLPGNAHIYCCGPVPMLDAFEAATQALPPARVHREYF-AAREAAATEGGFVVELA-RSKRSLEVPSGKTILDCLLSEGIEPPYSCQEGVCGTCEVRVLEGVPDHRDLVLSEAERATNQRMMICCSGAKSRKLVLDL</Hsp_hseq>
+      <Hsp_midline>NP  T+ + V  IT  A  I SYELR EP +  LP F AGAHI + LPNG+ RSYSL+N   ER RYVI VN D  SRGGSRYLHE LR G  L++ PP NNF L E AP SV  AGGIGITPI+ MIQRLR LG  W LHYA R +   A+   LE      GA  H+  D EA GK LD+    A    ++  YCCGP  ML A++AAT  LP  RV  E+F AA      +  F V LA RS +   V  G TIL+ LL  GI   YSC +GVCGTCE +VLEG PDHRD VLS+ ++A+N  M+ICCS +KS +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>58</Hit_num>
+  <Hit_id>gb|MDP2354568.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Beijerinckiaceae bacterium]</Hit_def>
+  <Hit_accession>MDP2354568</Hit_accession>
+  <Hit_len>316</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.464</Hsp_bit-score>
+      <Hsp_score>807</Hsp_score>
+      <Hsp_evalue>1.00993e-102</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>316</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>214</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MTADNMTVDMRLTAIRYAAQDTNLYEFRRLDGAALAPVEPGSHIDLNLPNGMMRQYSLVTADGDTAAYVVGIKRDRASRGGSIFIHDQLRVGEIVAIGGPRNNFPLKEDAAHSVLIAGGIGITPIWCMAQRLKKLGRSFELHYACRDRSEVAFQDEL-----MALPQAHVHIDAEA-GGFLNVAEIVNGARKDSHFYCCGPVPMLEGYEKATAGVAPDQVHIEYFSA--REEAATDGGYVVELRKSGLEFTVPEGKTLLDVLLEGGVDIMYSCQEGVCGACETAVISGTPDHRDGILTDKEREESKTMMICCSGSKSPRLVLDL</Hsp_hseq>
+      <Hsp_midline>MT    T+DM +T I   A+D N YE R   G  L     G+HI ++LPNG+ R YSLV   G+   YV+ +  DR SRGGS ++H+QLRVG+ ++I  P NNF L E A HSVL AGGIGITPIW M QRL++LG ++ELHYACR +  VA++ EL      A  + H+H+D EA G FL++A  V  A +DS FYCCGP  ML+ Y+ ATA +  ++V  E+F A    E A D   VV  R+SG EFTV  G T+L+ LL+ G+   YSC +GVCG CET V+ G PDHRD +L+D+++  + TM+ICCS SKSPRLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>59</Hit_num>
+  <Hit_id>tpg|HWI35679.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Burkholderiales bacterium]</Hit_def>
+  <Hit_accession>HWI35679</Hit_accession>
+  <Hit_len>313</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.079</Hsp_bit-score>
+      <Hsp_score>806</Hsp_score>
+      <Hsp_evalue>1.17449e-102</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>313</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>175</Hsp_identity>
+      <Hsp_positive>210</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>319</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPAD-DVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TLRVRVKAAAWEAPQIVSYELRPPDGGELPPFTAGAHIDLRLGNGLARSYSLTNSQDERHRYVIGVQKDRASRGGSQWVHENLRVGDILSLDGPRNHFALDESAAQSILVAGGIGITPILCMVRRLASLGREWRLLYCARRRADAAFVDEL----AAFGPRVMFNFDEEPGGRMLDIAAVVRDASPDAHLYCCGPTPMLAAFEAATAQLPRERVHVEYFGA--KEAPAEVGGLTVVLA-RSGREFVVPQGKTILETLLDAGLDVAHSCTQGVCGACETKVLEGVPDHRDLVLTEAEQASGATMMICCSGAKTERLVLDL</Hsp_hseq>
+      <Hsp_midline>T+ + V      A  I SYELRP  G  LP FTAGAHI + L NG+ RSYSL N Q ER RYVI V  DR SRGGS+++HE LRVG  LS+  P N+FAL E+A  S+L AGGIGITPI  M++RL  LG  W L Y  R +   A+  EL    A  G R   + DEE  G+ LD+A  V  A  D+  YCCGP  ML A++AATA LP ERV  E+FGA     PA+    TVVLA RSG+EF V  G TILETLL  G+   +SCTQGVCG CETKVLEG PDHRD VL++ ++AS +TM+ICCS +K+ RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>60</Hit_num>
+  <Hit_id>ref|WP_488674673.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Cupriavidus sp. 21MJTG02-4] &gt;gb|MHV5483284.1| PDR/VanB family oxidoreductase [Cupriavidus sp. 21MJTG02-4]</Hit_def>
+  <Hit_accession>WP_488674673</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.464</Hsp_bit-score>
+      <Hsp_score>807</Hsp_score>
+      <Hsp_evalue>1.24528e-102</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>170</Hsp_identity>
+      <Hsp_positive>212</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>323</Hsp_align-len>
+      <Hsp_qseq>NPVSTIDMTVTQITRVAKDINSYELRPEPGV-ILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>NPTDTLQVRVKSISWEAEGILAYDLRPEPPLRTLPAFAAGAHIDVHLPNGLIRSYSLLNAQSEPHRYVIGVNRDAQSRGGSRYLHETLRCGDVLTISPPRNNFPLDESASLAVLVAGGIGITPILGMIHRLRELGRPWRLHYAARTRKQAAFVETLEGMATE-GGEVHLTFDREAGAERLDVAAIAASLPEGAHIYCCGPVPMLEAFEQATASLAPKRVHREYFAAREAAATAGG-FTVELA-RSGRSIEIQPGRTILECLIAEGVEPMYSCQEGVCGTCEVRVLDGEPDHRDLVLNAAERAANDRMMVCCSGAKTRKLVLDL</Hsp_hseq>
+      <Hsp_midline>NP  T+ + V  I+  A+ I +Y+LRPEP +  LP F AGAHI V LPNG+ RSYSL+N Q E  RYVI VN D  SRGGSRYLHE LR G  L+I PP NNF L E+A  +VL AGGIGITPI  MI RLRELG  W LHYA R +   A+ + LE  A E G   HL  D EA  + LD+A   A   + +  YCCGP  ML+A++ ATA L  +RV  E+F A      A   FTV LA RSG+   ++PG TILE L+  G+   YSC +GVCGTCE +VL+GEPDHRD VL+  ++A+N  M++CCS +K+ +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>61</Hit_num>
+  <Hit_id>gb|MBV8630039.1|</Hit_id>
+  <Hit_def>oxidoreductase [Silvibacterium sp.]</Hit_def>
+  <Hit_accession>MBV8630039</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.464</Hsp_bit-score>
+      <Hsp_score>807</Hsp_score>
+      <Hsp_evalue>1.35872e-102</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>211</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>322</Hsp_align-len>
+      <Hsp_qseq>VSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYK--AATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>LDTIEVLVTRVIAEAQGVKSWELAREDGSPLPSFTAGAHIDLKLANGLVRSYSLCNSQDEANRYLIAVNNDPQSRGGSKFIHDMLGLGDLVSISAPRNHFPLVEDAGHVVFVAGGIGITPIYSMIQRLEALGRSWELHYSARTKEMCAFRSQFEVLEQRRPGRVHFNFDHEPGGRMIDLKDVLAKSDANAHFYCCGPAPMLQAFEDAAKALGLPSPQIHVEYF-TAMQEAATDGGFTVELA-RSKRSFFVSAGKTILETLLDNDVDVPSSCTQGFCGTCETAVIEGIPDHRDSVLSSEDQATNRTMMICCSGSKSEKLVLDL</Hsp_hseq>
+      <Hsp_midline>+ TI++ VT++   A+ + S+EL  E G  LP FTAGAHI + L NG+ RSYSL N Q E +RY+I VN D  SRGGS+++H+ L +G  +SI  P N+F LVE A H V  AGGIGITPI+SMIQRL  LG +WELHY+ R K+  A+R + E        R H + D E  G+ +DL   +A++  ++ FYCCGP  MLQA++  A    LPS ++  E+F  A+     D  FTV LA RS + F V  G TILETLL N +    SCTQG CGTCET V+EG PDHRD VLS E +A+N TM+ICCS SKS +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>62</Hit_num>
+  <Hit_id>ref|WP_056899244.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Pseudorhodoferax sp. Leaf274] &gt;gb|KQP45089.1| ferredoxin [Pseudorhodoferax sp. Leaf274]</Hit_def>
+  <Hit_accession>WP_056899244</Hit_accession>
+  <Hit_len>313</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.079</Hsp_bit-score>
+      <Hsp_score>806</Hsp_score>
+      <Hsp_evalue>1.42908e-102</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>313</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>166</Hsp_identity>
+      <Hsp_positive>211</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>320</Hsp_align-len>
+      <Hsp_qseq>VSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MQTIAVRVEAVRREAQHVHAYELRRPDGAALPPFEAGAHIDLHLPGGLVRSYSLTNVQTERQRYVVAVALDAGGRGGSRCVHERLHVGALLRIGPPRNHFPLHEAAGHSVLIAGGIGITPLRAMQARLAQLGRPWELHYGSRTRAGAAFADELQ----ALGAQVHLYFSDAASGR-MDLARTVQAAPAGAHFYCCGPQAMLQAFEAATAALPAERVHLERF-AAQQAPALDGGFVVELA-RSGRRLPVAPGATILDTLLAHGVDAPYSCMQGICGACETRVLDGLPEHRDSVLSEAERAGNQTMMVCCSGARSPVLRLDL</Hsp_hseq>
+      <Hsp_midline>+ TI + V  + R A+ +++YELR   G  LP F AGAHI + LP G+ RSYSL N Q ER RYV+ V LD   RGGSR +HE+L VG  L I PP N+F L E A HSVL AGGIGITP+ +M  RL +LG  WELHY  R +   A+  EL+      GA+ HL+  + A G+ +DLA  V  A   + FYCCGP+AMLQA++AATA LP+ERV  E F AA      D  F V LA RSG+   V PG TIL+TLL +G+   YSC QG+CG CET+VL+G P+HRD VLS+ ++A N TM++CCS ++SP L LD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>63</Hit_num>
+  <Hit_id>gb|MID7710593.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Bauldia sp.]</Hit_def>
+  <Hit_accession>MID7710593</Hit_accession>
+  <Hit_len>341</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.849</Hsp_bit-score>
+      <Hsp_score>808</Hsp_score>
+      <Hsp_evalue>1.5227e-102</Hsp_evalue>
+      <Hsp_query-from>9</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>30</Hsp_hit-from>
+      <Hsp_hit-to>341</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>165</Hsp_identity>
+      <Hsp_positive>208</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>316</Hsp_align-len>
+      <Hsp_qseq>DMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>ELRVHAIGWVAEDIRSFELRAPDGGRLPPFTAGAHVDLALPGDLTRSYSLINPEEPGDRYLIAVNRDRNSRGGSAFMCETLRVGDRLRVGAPRNNFPLAESAPRSLFVAGGIGITPVLGMIARLEALGRAWTLHYAVRDRAHAAFVDRLMAHERASSGRLHLHVDAEA-GRILDVAGVVAGAPPGTELYCCGPAAMIDAFVAAAAGRDPDRIHIERF--AGTGEKPTGTFTVVLA-RSKREFVVPAGETIMEVLMQAGIRVAHSCREGVCGTCETRVIEGVPDHKDNVLSARERASNRLIMICCSGAKTDRLVLDL</Hsp_hseq>
+      <Hsp_midline>++ V  I  VA+DI S+ELR   G  LP FTAGAH+ ++LP  + RSYSL+NP+   DRY+I VN DRNSRGGS ++ E LRVG RL +  P NNF L E+AP S+  AGGIGITP+  MI RL  LG  W LHYA R +   A+   L      +  R HLH+D EA G+ LD+AG VA A   +  YCCGP AM+ A+ AA A    +R+  E F  A TGE     FTVVLA RS +EF V  G TI+E L+Q GI   +SC +GVCGTCET+V+EG PDH+D VLS  ++ASN  ++ICCS +K+ RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>64</Hit_num>
+  <Hit_id>ref|WP_309182824.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Bradyrhizobium sp. Ash2021] &gt;gb|WMT76969.1| PDR/VanB family oxidoreductase [Bradyrhizobium sp. Ash2021]</Hit_def>
+  <Hit_accession>WP_309182824</Hit_accession>
+  <Hit_len>320</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.079</Hsp_bit-score>
+      <Hsp_score>806</Hsp_score>
+      <Hsp_evalue>1.63455e-102</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>320</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>166</Hsp_identity>
+      <Hsp_positive>213</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>322</Hsp_align-len>
+      <Hsp_qseq>PVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADD-VFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>PDSVVPVRVKRISLEAENINSYELISPNGGDLAPFTAGSHIDLHLPNGMIRSYSLVNEQNERNRYIIAVNNDAASRGGSKLIHETMRVGDVITISHPRNNFALQEDADHSILIAGGIGITPLLSMIRRLEALGRSWELFYTARTRLTAAFLDDLENLRPDVHPNLHLNFDGEPPAQMLDLSAIVKAARPDAHLYCCGPVPMLEAFEAATADRPPGHVHVEYFKA--REKPVTEGGFEVKLA-RSERAIAVRAGQTILDALLEAGISVNYACAEGVCGTCETRVVEGVPDHRDLFLSKEEQEANKTIMICCSGSKSPRLILDI</Hsp_hseq>
+      <Hsp_midline>P S + + V +I+  A++INSYEL    G  L  FTAG+HI + LPNG+ RSYSLVN Q ER+RY+I VN D  SRGGS+ +HE +RVG  ++I  P NNFAL E A HS+L AGGIGITP+ SMI+RL  LG +WEL Y  R +   A+  +LE    +     HL+ D E   + LDL+  V  A  D+  YCCGP  ML+A++AATAD P   V  E+F A    +P  +  F V LA RS +   V  G TIL+ LL+ GIS NY+C +GVCGTCET+V+EG PDHRD  LS E++ +N T++ICCS SKSPRL+LDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>65</Hit_num>
+  <Hit_id>gb|MIZ8097553.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Caballeronia insecticola]</Hit_def>
+  <Hit_accession>MIZ8097553</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.079</Hsp_bit-score>
+      <Hsp_score>806</Hsp_score>
+      <Hsp_evalue>1.84352e-102</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>167</Hsp_identity>
+      <Hsp_positive>206</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MNASDAPINMRVTAIRYAADDINVYEIRRPDNAALPRAEPGAHIDVHMPSGLMRQYSLVTADGDERAYLIGIKRDRASRGGSRFMHEQLRVGQLLDIGGPRNNFPLCETAPHTVLIAGGIGITPIWCMSQRLMRLNRSFELHYACRERREAAF---LDTLTALPQAR--LHFDAEQDGRVIDIAAIVAGAPSGSHFYCCGPQPMLAGYEAATASVDPERVHIEYF-APRAAAACEGGFVVQL-HRTGQQFEVPPGKTILQVLREGGVSAPYSCEEGICGACQVDVIEGTPDHRDSVLSEREQAAGDTMLICCSGSKSGRLVIDF</Hsp_hseq>
+      <Hsp_midline>M    + I+M VT I   A DIN YE+R      LP    GAHI V +P+G+ R YSLV   G+   Y+I +  DR SRGGSR++HEQLRVGQ L I  P NNF L ETAPH+VL AGGIGITPIW M QRL  L  ++ELHYACR +   A+   L+   A   AR  LH D E DG+ +D+A  VA A   S FYCCGP+ ML  Y+AATA +  ERV  E+F A       +  F V L  R+GQ+F V PG TIL+ L + G+S  YSC +G+CG C+  V+EG PDHRD VLS+ ++A+  TMLICCS SKS RLV+D </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>66</Hit_num>
+  <Hit_id>dbj|GAB4193569.1|</Hit_id>
+  <Hit_def>MAG: PDR/VanB family oxidoreductase [Thalassobaculales bacterium]</Hit_def>
+  <Hit_accession>GAB4193569</Hit_accession>
+  <Hit_len>315</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>314.309</Hsp_bit-score>
+      <Hsp_score>804</Hsp_score>
+      <Hsp_evalue>2.54925e-102</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>315</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>210</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPA-DDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>LTLRIRSITYEAAGIISLDLRPVDGGSLPGFTAGAHIDLSLPGGLSRSYSLVNPEGERHRYVVAVNRDRASRGGSRAVHEVLKAGDLIRVTAPRNNFALAASAAHSVLIAGGIGITPLWCMVQTLVAQGRSWELHYAVRDRASAAFLEALQQWP----ERLHLHVDAEA-GRVLDVGAIVARAPAGAHLYACGPGPLLDAFTAATAGLPAEQVHLERFSS--DAAPATGGGFTVVLA-RSGREIAVPPGKTILEAVREAGINAPSSCEEGICGTCEVRVIAGIPDHRDMVLSKAEQAANTVMMICCSGAKSPTLTIDL</Hsp_hseq>
+      <Hsp_midline>+ + +  IT  A  I S +LRP  G  LP FTAGAHI +SLP G+ RSYSLVNP+GER RYV+ VN DR SRGGSR +HE L+ G  + +  P NNFAL  +A HSVL AGGIGITP+W M+Q L   G +WELHYA R +   A+ + L+Q       R HLH+D EA G+ LD+   VA+A   +  Y CGP  +L A+ AATA LP+E+V  E F +     PA    FTVVLA RSG+E  V PG TILE + + GI+   SC +G+CGTCE +V+ G PDHRD VLS  ++A+N+ M+ICCS +KSP L +D+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>67</Hit_num>
+  <Hit_id>gb|MBX9760140.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Beijerinckiaceae bacterium]</Hit_def>
+  <Hit_accession>MBX9760140</Hit_accession>
+  <Hit_len>308</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.923</Hsp_bit-score>
+      <Hsp_score>803</Hsp_score>
+      <Hsp_evalue>2.95755e-102</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>308</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>158</Hsp_identity>
+      <Hsp_positive>212</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>315</Hsp_align-len>
+      <Hsp_qseq>MTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MRLTSIRYAAHDTNLYEFRRTDGAALAPVEPGAHIDLNLPNGMMRQYSLVTADGDPAAYVVGIKRDRASRGGSIFIHDQLRVGQVIAIGGPRNNFPLKEDAAHTVLVAGGIGITPIWCMAQRLKKLRRSFELHYACRDRAEVAFHDEL-KAMPEA----NIHIDAEAGGKFMDVAAIIAGARKDAHFYCCGPIPMLEGFEKATASLPPDQVHVEYFSS--KEEAATGGGYVVELRKSGKEYSIPEGKTILEVLVEDGVDIMYSCQEGVCGACETAVISGTPDHRDGILTDAERVASKTMMICCSGSKSPRLVLDL</Hsp_hseq>
+      <Hsp_midline>M +T I   A D N YE R   G  L     GAHI ++LPNG+ R YSLV   G+   YV+ +  DR SRGGS ++H+QLRVGQ ++I  P NNF L E A H+VL AGGIGITPIW M QRL++L  ++ELHYACR +  VA+  EL +A  EA    ++H+D EA GKF+D+A  +A A +D+ FYCCGP  ML+ ++ ATA LP ++V  E+F +    E A     VV  R+SG+E+++  G TILE L+++G+   YSC +GVCG CET V+ G PDHRD +L+D ++ ++ TM+ICCS SKSPRLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>68</Hit_num>
+  <Hit_id>gb|MIA1169423.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Micropepsaceae bacterium]</Hit_def>
+  <Hit_accession>MIA1169423</Hit_accession>
+  <Hit_len>320</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>314.309</Hsp_bit-score>
+      <Hsp_score>804</Hsp_score>
+      <Hsp_evalue>3.14316e-102</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>320</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>157</Hsp_identity>
+      <Hsp_positive>213</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>323</Hsp_align-len>
+      <Hsp_qseq>TNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>SSPADKLEVVLTAIRLAARDTNLYSFERPDGGVLPTVTPGAHISLMLPSGVERQYSLVDYGSDLTEYVVGVKLDPNSRGGSLFMHNQLRVGTKITIEGPTNNFPLVEDAEHVVLIAGGIGITPIYCMAKRLIELGRSWELHYSTRSRVDAAFVKELEQH-----EQVHFHFDDENDGKFLDVPGIVGKAPQNAHLYCCGPKPMLDAFEKASAGRPPENIHVEYFTPKYEAADAGG-FTVVLA-RSNKEITVPEGKTILQVVREAGVDVPFSCEEGICGACETRVIEGIPDHRDSILTESERAENATMMICCSGSKSQRLVLDI</Hsp_hseq>
+      <Hsp_midline>++P   +++ +T I   A+D N Y      G +LP  T GAHI + LP+G++R YSLV+   +   YV+ V LD NSRGGS ++H QLRVG +++I  P NNF LVE A H VL AGGIGITPI+ M +RL ELG +WELHY+ R +   A+ +ELEQ       + H H D+E DGKFLD+ G V +A Q++  YCCGP+ ML A++ A+A  P E +  E+F        A   FTVVLA RS +E TV  G TIL+ + + G+   +SC +G+CG CET+V+EG PDHRD +L++ ++A N+TM+ICCS SKS RLVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>69</Hit_num>
+  <Hit_id>gb|MHH9001931.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Burkholderiales bacterium]</Hit_def>
+  <Hit_accession>MHH9001931</Hit_accession>
+  <Hit_len>318</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.923</Hsp_bit-score>
+      <Hsp_score>803</Hsp_score>
+      <Hsp_evalue>3.90517e-102</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>318</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>172</Hsp_identity>
+      <Hsp_positive>215</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>321</Hsp_align-len>
+      <Hsp_qseq>PVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>PQEKLEVRIRAVSWEAPDILSYELRPLAGGELPPFTAGAHIDLALPNRLVRSYSLVNPQQERHRYVIAVQKDRASRGGSRWVHDNLRAGDVLTIAPPANNFALDEGAERSLFIAGGIGITPIMSMVARLSEIGRPWELVYCARTRAGAAFVEAL-----EGKARF--NFDEEPGGRMLDIAAAVAAAPANAHLYCCGPTPMLTAFEAATAGLPRHRVHVEYF-TAKEAPATEGGFKVILA-RSGREFQVPEGKSILQTLLDAGLDIAHSCTEGVCGTCETKVLAGIPDHRDIILTEDERAGNQTMMICCSGSKSAELVLDL</Hsp_hseq>
+      <Hsp_midline>P   +++ +  ++  A DI SYELRP  G  LP FTAGAHI ++LPN + RSYSLVNPQ ER RYVI V  DR SRGGSR++H+ LR G  L+I PPANNFAL E A  S+  AGGIGITPI SM+ RL E+G  WEL Y  R +   A+ + L     E  ARF  + DEE  G+ LD+A  VA A  ++  YCCGP  ML A++AATA LP  RV  E+F  A      +  F V+LA RSG+EF V  G +IL+TLL  G+   +SCT+GVCGTCETKVL G PDHRD +L+++++A N TM+ICCS SKS  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>70</Hit_num>
+  <Hit_id>gb|MCA1454265.1|</Hit_id>
+  <Hit_def>oxidoreductase [Bradyrhizobium sp. BRP22]</Hit_def>
+  <Hit_accession>MCA1454265</Hit_accession>
+  <Hit_len>320</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.923</Hsp_bit-score>
+      <Hsp_score>803</Hsp_score>
+      <Hsp_evalue>4.65309e-102</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>320</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>207</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>319</Hsp_align-len>
+      <Hsp_qseq>STIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>STTQVRVKRISYEAESINSYELVAPGGGDLAPFTAGCHIDLHLPNGMIRSYSLVNDQSERKRYVIAVNRDAEGRGGSRLIHDTVRVGDIMTISHPRNNFVLQENAAHSVLIAGGIGITPLLAMVRRLEGLGRSWELFYATRTRFAAAFLDELHALRRDVHQNLHVTFDHAPLGRKLDLAAIVEGASAEAHLYCCGPVSMLEAFEAATTGRPTDQVHVEYFKAK-EKQATDGGFEVRLA-RSARTIAVEPGKTILSALLDAGITANYACAEGVCGTCETRVIEGVPDHRDQFLSKEERAANKTVMICCSGSKSPTLVLDI</Hsp_hseq>
+      <Hsp_midline>ST  + V +I+  A+ INSYEL    G  L  FTAG HI + LPNG+ RSYSLVN Q ER RYVI VN D   RGGSR +H+ +RVG  ++I  P NNF L E A HSVL AGGIGITP+ +M++RL  LG +WEL YA R +   A+  EL     +     H+  D    G+ LDLA  V  A  ++  YCCGP +ML+A++AAT   P+++V  E+F A    +  D  F V LA RS +   VEPG TIL  LL  GI+ NY+C +GVCGTCET+V+EG PDHRD  LS E++A+N T++ICCS SKSP LVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>71</Hit_num>
+  <Hit_id>ref|WP_011300911.1|</Hit_id>
+  <Hit_def>MULTISPECIES: PDR/VanB family oxidoreductase [Cupriavidus] &gt;gb|QYY28171.1| PDR/VanB family oxidoreductase [Cupriavidus pinatubonensis] &gt;gb|YEJ85923.1| PDR/VanB family oxidoreductase [Cupriavidus sp. E1SS-2] &gt;gb|YEJ90548.1| PDR/VanB family oxidoreductase [Cupriavidus sp. C1SS-2L]</Hit_def>
+  <Hit_accession>WP_011300911</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.923</Hsp_bit-score>
+      <Hsp_score>803</Hsp_score>
+      <Hsp_evalue>4.81152e-102</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>168</Hsp_identity>
+      <Hsp_positive>211</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>325</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGV-ILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MSN-TDTLQVRVKSISWEADGILAFELRPEPPLRALPAFAAGAHIDLHLPNGLIRSYSLLNAQCEPHRYVIGVNRDAQSRGGSRYLHETLRPGDVLTISPPRNNFPLDDSASLAVLVAGGIGITPILGMIHRLRELGRPWRLHYAARTRKQAAFVETLEAMGMEPGGEVRLTFDREAGADRLDVTAIAASLPEGAHIYCCGPVPMLEAFEQATASLPPGRVHREYF-AARESAATDGGFTVELA-RSGRSIEIQPGRTILECLIAEGVEPMYSCQEGVCGTCEVRVLDGEPDHRDLVLNAEERAANNRMMVCCSGAKTRKLVLDL</Hsp_hseq>
+      <Hsp_midline>M+N   T+ + V  I+  A  I ++ELRPEP +  LP F AGAHI + LPNG+ RSYSL+N Q E  RYVI VN D  SRGGSRYLHE LR G  L+I PP NNF L ++A  +VL AGGIGITPI  MI RLRELG  W LHYA R +   A+ + LE    E G    L  D EA    LD+    A   + +  YCCGP  ML+A++ ATA LP  RV  E+F AA      D  FTV LA RSG+   ++PG TILE L+  G+   YSC +GVCGTCE +VL+GEPDHRD VL+ E++A+N+ M++CCS +K+ +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>72</Hit_num>
+  <Hit_id>gb|MDB5944838.1|</Hit_id>
+  <Hit_def>oxidoreductase [Ramlibacter sp.]</Hit_def>
+  <Hit_accession>MDB5944838</Hit_accession>
+  <Hit_len>318</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.923</Hsp_bit-score>
+      <Hsp_score>803</Hsp_score>
+      <Hsp_evalue>4.85621e-102</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>318</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>203</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TFQVLVRSITLEAAGVLSFELRPLDSQLLPAFTAGAHIDLHLPGGLVRSYSLLNSQDERHRYVVAVQLDPNGRGGSRAAHE-LRVGQTMGIAGPRNNFQLAEAAPHTVLVAGGIGITPLWSMAQRLQALGRSWELHYCARTRQQAALLDRFEALAPTARARVHLNFDHEPGGSALDLAGLQSRHAGETHFYCCGPTGMIQAFQAATAQRRRECVHVEYFASPIEAAVAGG-FAVQLARRK-TRLLVAPGRSILQTLLDAGVEVPYSCMEGICGSCEVPVLAGEPEHRDLVLSPEEHARNTRIMVCCSGSRSDTLVLDL</Hsp_hseq>
+      <Hsp_midline>T  + V  IT  A  + S+ELRP    +LP FTAGAHI + LP G+ RSYSL+N Q ER RYV+ V LD N RGGSR  HE LRVGQ + I  P NNF L E APH+VL AGGIGITP+WSM QRL+ LG +WELHY  R +   A     E  A  A AR HL+ D E  G  LDLAG  ++   ++ FYCCGP  M+QA++AATA    E V  E+F + +    A   F V LARR      V PG +IL+TLL  G+   YSC +G+CG+CE  VL GEP+HRD VLS E+ A N+ +++CCS S+S  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>73</Hit_num>
+  <Hit_id>tpg|HVD72709.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Xanthobacteraceae bacterium]</Hit_def>
+  <Hit_accession>HVD72709</Hit_accession>
+  <Hit_len>331</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>314.309</Hsp_bit-score>
+      <Hsp_score>804</Hsp_score>
+      <Hsp_evalue>4.93067e-102</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>17</Hsp_hit-from>
+      <Hsp_hit-to>331</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>156</Hsp_identity>
+      <Hsp_positive>210</Hsp_positive>
+      <Hsp_gaps>6</Hsp_gaps>
+      <Hsp_align-len>321</Hsp_align-len>
+      <Hsp_qseq>PVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>PDGLIEVRVTAIRYAARDTHLYEFTRPDGKPLPAYEPGAHIDLHLPNGLTRQYSLINAEPDPATYTVGIKRDPASRGGSRYVHDELRVGKTLKISAPRNNFALVESAKHVVLFAGGIGITPIWCMVQRLERLGRSWALYYACRSRSDMAFLQSLE---AMAPAQF--HFDDETAGKFLDVTSIIAKTPKDAHLYCCGPTPMLKAFEAATTDWPREQIHVEYFTPKQQETDKKGGFVVELA-RSGQEFVIPEGKTILQVLLDAGVDVDYSCELGICGACEQRVISGTPEHRDAILTEEEQASNTKVMICCAGCKSDRLVLDL</Hsp_hseq>
+      <Hsp_midline>P   I++ VT I   A+D + YE     G  LP +  GAHI + LPNG+ R YSL+N + +   Y + +  D  SRGGSRY+H++LRVG+ L I  P NNFALVE+A H VLFAGGIGITPIW M+QRL  LG +W L+YACR +  +A+ Q LE   A A A+F  H D+E  GKFLD+   +A+  +D+  YCCGP  ML+A++AAT D P E++  E+F            F V LA RSGQEF +  G TIL+ LL  G+  +YSC  G+CG CE +V+ G P+HRD +L++E++ASN+ ++ICC+  KS RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>74</Hit_num>
+  <Hit_id>gb|MHT8452004.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Pseudorhodoferax sp.]</Hit_def>
+  <Hit_accession>MHT8452004</Hit_accession>
+  <Hit_len>313</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.538</Hsp_bit-score>
+      <Hsp_score>802</Hsp_score>
+      <Hsp_evalue>5.00529e-102</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>313</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>165</Hsp_identity>
+      <Hsp_positive>209</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>320</Hsp_align-len>
+      <Hsp_qseq>VSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>METIAVRVEAVRREAQDVHSYELRRPDGAALPPFGAGAHIDLHLPGGLVRSYSLANAQAERQRYVVAVGRAAEGRGGSRCVHERLHVGTQLSIGPPRNHFPLHEQAGHSVLIAGGIGITPLRAMRARLAQLGRPWELHYGCRTRAGAAFADELQ----ALGAQVRLYFSDTAGGR-MDIARTVQSAPAGAHFYCCGPQSMLQAFEEATAALPAERVHLERF-AAQEAPAVQGGFVVELA-RSGRRLPVAPGATILDTLLANGIDAPYSCMQGICGACETRVLDGLPEHRDSVLSASERAGNQTMMVCCSGARSPMLRLDL</Hsp_hseq>
+      <Hsp_midline>+ TI + V  + R A+D++SYELR   G  LP F AGAHI + LP G+ RSYSL N Q ER RYV+ V      RGGSR +HE+L VG +LSI PP N+F L E A HSVL AGGIGITP+ +M  RL +LG  WELHY CR +   A+  EL+      GA+  L+  + A G+ +D+A  V  A   + FYCCGP++MLQA++ ATA LP+ERV  E F AA         F V LA RSG+   V PG TIL+TLL NGI   YSC QG+CG CET+VL+G P+HRD VLS  ++A N TM++CCS ++SP L LD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>75</Hit_num>
+  <Hit_id>gb|TPQ34352.1|</Hit_id>
+  <Hit_def>oxidoreductase [Cupriavidus pinatubonensis]</Hit_def>
+  <Hit_accession>TPQ34352</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.923</Hsp_bit-score>
+      <Hsp_score>803</Hsp_score>
+      <Hsp_evalue>6.18194e-102</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>168</Hsp_identity>
+      <Hsp_positive>211</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>325</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGV-ILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MSN-TDTLQVRVKSISWEADGILAFELRPEPPLRALPAFAAGAHIELHLPNGLIRSYSLLNAQCEPHRYVIGVNRDAQSRGGSRYLHETLRPGDVLTISPPRNNFPLDDSASLAVLVAGGIGITPILGMIHRLRELGRPWRLHYAARTRKQAAFVETLEAMGMEPGGEVRLTFDREAGADRLDVTAIAASLPEGAHIYCCGPVPMLEAFEQATASLPPGRVHREYF-AARESAATDGGFTVELA-RSGRSIEIQPGRTILECLIAEGVEPMYSCQEGVCGTCEVRVLDGEPDHRDLVLNAEERAANNRMMVCCSGAKTRKLVLDL</Hsp_hseq>
+      <Hsp_midline>M+N   T+ + V  I+  A  I ++ELRPEP +  LP F AGAHI + LPNG+ RSYSL+N Q E  RYVI VN D  SRGGSRYLHE LR G  L+I PP NNF L ++A  +VL AGGIGITPI  MI RLRELG  W LHYA R +   A+ + LE    E G    L  D EA    LD+    A   + +  YCCGP  ML+A++ ATA LP  RV  E+F AA      D  FTV LA RSG+   ++PG TILE L+  G+   YSC +GVCGTCE +VL+GEPDHRD VL+ E++A+N+ M++CCS +K+ +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>76</Hit_num>
+  <Hit_id>gb|MHH8954797.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Allostellaceae bacterium] &gt;tpg|HXR85353.1| PDR/VanB family oxidoreductase [Allostellaceae bacterium]</Hit_def>
+  <Hit_accession>MHH8954797</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.923</Hsp_bit-score>
+      <Hsp_score>803</Hsp_score>
+      <Hsp_evalue>6.24967e-102</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>160</Hsp_identity>
+      <Hsp_positive>214</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MSDVAAPLRVRVHSVTWEAEGIFSYELRDPSAAPLPPFTAGAHIDLNLPTGMVRSYSLTNPQDERHRYVIAVQKDRVSRGGSTWVHDKLKTGDIVTISAPRNNFPLAEDAKHSLLIAGGIGVTPLWCMMQRLVSIGRSFELIYCARTPKDAAFRELMEAANGKSSGKVTFNFDGVPGGKMLDLAAVTRAVPPETHIYCCGPLPMLEAFEAATKDLPPERVHVEYFTAK-DAPAAEGGFTVVLA-KSGKSFQIAPGKTILETLLDAGMNVASSCLEGVCGTCETRVLEGVPDHRDVVLTDSERKASKTMMICCSGSKTDKLVLDL</Hsp_hseq>
+      <Hsp_midline>M++  + + + V  +T  A+ I SYELR      LP FTAGAHI ++LP G+ RSYSL NPQ ER RYVI V  DR SRGGS ++H++L+ G  ++I  P NNF L E A HS+L AGGIG+TP+W M+QRL  +G ++EL Y  R     A+R+ +E A  ++  +   + D    GK LDLA        ++  YCCGP  ML+A++AAT DLP ERV  E+F A      A+  FTVVLA +SG+ F + PG TILETLL  G++   SC +GVCGTCET+VLEG PDHRD VL+D ++ ++ TM+ICCS SK+ +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>77</Hit_num>
+  <Hit_id>tpg|HET7254531.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Xanthobacteraceae bacterium]</Hit_def>
+  <Hit_accession>HET7254531</Hit_accession>
+  <Hit_len>328</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.923</Hsp_bit-score>
+      <Hsp_score>803</Hsp_score>
+      <Hsp_evalue>6.61211e-102</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>19</Hsp_hit-from>
+      <Hsp_hit-to>328</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>158</Hsp_identity>
+      <Hsp_positive>211</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>317</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>IEVRVTAIRYAARDTHLYEFTRLDGKALPTYEPGAHIDLHLPNGLIRQYSLINAEPDPATYTVGIKRDPASRGGSRYVHDELRVGKTLKISAPRNNFALVENAKHVVLFAGGIGITPIWCMVQRLERLGRSWTLYYACRSRSDMAFLQSLE---AMAPAQF--HFDDEAAGKFLDVKSIIAETPKDAHLYCCGPTPMLKAFEAATADWPREQIHVEYFTPKQEVEKKGG-FVVELA-RSGQEFVIPEGKTILQVLLDAGVDVDYSCELGICGACEQRVISGTPEHRDAILTEEEQASNTKVMICCAGCKSERLVLDL</Hsp_hseq>
+      <Hsp_midline>I++ VT I   A+D + YE     G  LP +  GAHI + LPNG+ R YSL+N + +   Y + +  D  SRGGSRY+H++LRVG+ L I  P NNFALVE A H VLFAGGIGITPIW M+QRL  LG +W L+YACR +  +A+ Q LE   A A A+F  H D+EA GKFLD+   +A+  +D+  YCCGP  ML+A++AATAD P E++  E+F      E     F V LA RSGQEF +  G TIL+ LL  G+  +YSC  G+CG CE +V+ G P+HRD +L++E++ASN+ ++ICC+  KS RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>78</Hit_num>
+  <Hit_id>gb|MIQ9875633.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Paraburkholderia sp. AP1-9]</Hit_def>
+  <Hit_accession>MIQ9875633</Hit_accession>
+  <Hit_len>318</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.538</Hsp_bit-score>
+      <Hsp_score>802</Hsp_score>
+      <Hsp_evalue>6.95792e-102</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>318</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>160</Hsp_identity>
+      <Hsp_positive>205</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TIETLVTAMRLEARGVVSVELRRTDGEPLPPFTAGAHIDIELPDDLLRSYSLVNAPHETHRYVIAIHRAPVSRGGSNYIHDTLRVGHLVRIGAPRNDFALAESAPLSVLLAGGIGITPLWCMIQRLEALEKPWQLYYATRSRDDAAYRGELELLEARRPGRVHFHFDDEHAHAVLDLNGAVERTPSDAHLYCCGPAPMLRAFEEATRGRPRQQVHLEYFSNQVTHDATDNGFTVVLA-RSGKRVQVTPGVTILDALLEAKVDVSYSCREGVCGTCEVRVLSGHPDHRDLLLGDEEKTANQSIMICCSRSLDDELVLDL</Hsp_hseq>
+      <Hsp_midline>TI+  VT +   A+ + S ELR   G  LP FTAGAHI + LP+ + RSYSLVN   E  RYVI ++    SRGGS Y+H+ LRVG  + I  P N+FAL E+AP SVL AGGIGITP+W MIQRL  L   W+L+YA R +D  AYR ELE   A    R H H D+E     LDL G V +   D+  YCCGP  ML+A++ AT   P ++V  E+F   +T +  D+ FTVVLA RSG+   V PG+TIL+ LL+  +  +YSC +GVCGTCE +VL G PDHRD +L DE+K +N +++ICCS S    LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>79</Hit_num>
+  <Hit_id>ref|WP_461333334.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Bradyrhizobium embrapense]</Hit_def>
+  <Hit_accession>WP_461333334</Hit_accession>
+  <Hit_len>317</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.153</Hsp_bit-score>
+      <Hsp_score>801</Hsp_score>
+      <Hsp_evalue>8.18989e-102</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>317</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>169</Hsp_identity>
+      <Hsp_positive>216</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TQEVLVKRISYEAERINSYELVARTGGELAPFTAGSHIDLHLPNGMVRSYSLVNDQRERHRYVIAVNRDAESRGGSRFVHDTVKVGEIMTISLPRNNFALCEQAEHSVLIAGGIGITPLLSMIRRLVALGRCWELFYAARTRAAAAFLDELGTFRSDAG--LHVDFDDERAGRVFDLAAIVRAAPARAHLYCCGPLRMLAAFEAATADRPADRVHIEYFKA--REAPATEGGFVVRLARSNRTITVEPGRTILDALLDAGIAANYACTEGVCGTCETRVLEGMPDHRDQFLSEEEQATNRSVMICCSGAKSRMLVLDL</Hsp_hseq>
+      <Hsp_midline>T ++ V +I+  A+ INSYEL    G  L  FTAG+HI + LPNG+ RSYSLVN Q ER RYVI VN D  SRGGSR++H+ ++VG+ ++I  P NNFAL E A HSVL AGGIGITP+ SMI+RL  LG  WEL YA R +   A+  EL    ++AG   H+  D+E  G+  DLA  V  A   +  YCCGP  ML A++AATAD P++RV  E+F A     PA +   VV   RS +  TVEPG TIL+ LL  GI+ NY+CT+GVCGTCET+VLEG PDHRD  LS+E++A+N +++ICCS +KS  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>80</Hit_num>
+  <Hit_id>ref|WP_439590650.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Hydrogenophaga sp.]</Hit_def>
+  <Hit_accession>WP_439590650</Hit_accession>
+  <Hit_len>318</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.153</Hsp_bit-score>
+      <Hsp_score>801</Hsp_score>
+      <Hsp_evalue>8.84299e-102</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>318</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>166</Hsp_identity>
+      <Hsp_positive>206</Hsp_positive>
+      <Hsp_gaps>11</Hsp_gaps>
+      <Hsp_align-len>322</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFG----AALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TFHVLVRSITLEAAGVLSFELRPLDGQLLPAFTAGAHIDLHLPGGLVRSYSLLNSQDERHRYVVAVQLDANGRGGSRAAHE-LRVGQTMGIAGPRNNFQLAEAAPHTVLVAGGIGITPLWCMVQRLQTLGRSWELHYCARTRQQAALLDRVEALAPTARARVHLNFDHEPGASALDLAGLQSRHASETHFYCCGPTGMIQAFQAATAQRRRECVHVEYFANPNEAAVAGG-----FAVQLARRK-VRLLVAPGRSILQTLLDAGVEVPYSCMEGVCGSCEVPVLAGEPEHRDLVLSPEEQARNTRIMVCCSGSRSDTLVLDL</Hsp_hseq>
+      <Hsp_midline>T  + V  IT  A  + S+ELRP  G +LP FTAGAHI + LP G+ RSYSL+N Q ER RYV+ V LD N RGGSR  HE LRVGQ + I  P NNF L E APH+VL AGGIGITP+W M+QRL+ LG +WELHY  R +   A    +E  A  A AR HL+ D E     LDLAG  ++   ++ FYCCGP  M+QA++AATA    E V  E+F     AA+ G      F V LARR      V PG +IL+TLL  G+   YSC +GVCG+CE  VL GEP+HRD VLS E++A N+ +++CCS S+S  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>81</Hit_num>
+  <Hit_id>gb|MFZ1088413.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Xanthobacteraceae bacterium] &gt;gb|MFZ2144686.1| PDR/VanB family oxidoreductase [Xanthobacteraceae bacterium]</Hit_def>
+  <Hit_accession>MFZ1088413</Hit_accession>
+  <Hit_len>332</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.538</Hsp_bit-score>
+      <Hsp_score>802</Hsp_score>
+      <Hsp_evalue>9.37813e-102</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>21</Hsp_hit-from>
+      <Hsp_hit-to>332</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>156</Hsp_identity>
+      <Hsp_positive>209</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>319</Hsp_align-len>
+      <Hsp_qseq>STIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>ALIEVRVDAIRYAARDTNIYELTPADGQALLPYAPGAHIDVHLPNGIVRQYSLLAAQPDSTRYTIAVKRDPASRGGSRYVHDELRVGKTLRISAPRNNFPLVENATHVILLAGGIGITPIWCMVQRLAQLGRSWQLYYACRSRADMAFLQALEKMSSS-----QFHFDDESGGKFLDVAALVAVAPKDTHLYCCGPTPMLKAFEAATASWPRAQIHVEYFTP--KEEPAKTGGFVVELARSGQEFVIPEGKSILQVLLDAGVDVDYSCELGICGACEQRVISGIPEHRDAILTEEEQASNTKVMICCAGCKSERLVLDL</Hsp_hseq>
+      <Hsp_midline>+ I++ V  I   A+D N YEL P  G  L  +  GAHI V LPNGI R YSL+  Q +  RY I V  D  SRGGSRY+H++LRVG+ L I  P NNF LVE A H +L AGGIGITPIW M+QRL +LG +W+L+YACR +  +A+ Q LE+ ++        H D+E+ GKFLD+A  VA A +D+  YCCGP  ML+A++AATA  P  ++  E+F      EPA     VV   RSGQEF +  G +IL+ LL  G+  +YSC  G+CG CE +V+ G P+HRD +L++E++ASN+ ++ICC+  KS RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>82</Hit_num>
+  <Hit_id>ref|WP_244522206.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Bradyrhizobium embrapense]</Hit_def>
+  <Hit_accession>WP_244522206</Hit_accession>
+  <Hit_len>323</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.153</Hsp_bit-score>
+      <Hsp_score>801</Hsp_score>
+      <Hsp_evalue>1.06631e-101</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>10</Hsp_hit-from>
+      <Hsp_hit-to>323</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>169</Hsp_identity>
+      <Hsp_positive>216</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TQQVLVKRISYEAERINSYELVARTGGELAPFTAGSHIDLHLPNGMVRSYSLVNDQRERHRYVIAVNRDAESRGGSRFVHDTVKVGEIMTISLPRNNFALCEQAEHSVLIAGGIGITPLLSMIRRLVALGRCWELFYAARTRAAAAFLDELGTFRSDAG--LHVDFDDERAGRVFDLAAIVRAAPARAHLYCCGPLPMLAAFEAATADRPADRVHVEYFKA--REAPATEGGFVVRLARSNRTITVEPGRTILDALLDAGIAANYACTEGVCGTCETRVLEGKPDHRDQFLSEEEQATNRSVMICCSGAKSRMLVLDL</Hsp_hseq>
+      <Hsp_midline>T  + V +I+  A+ INSYEL    G  L  FTAG+HI + LPNG+ RSYSLVN Q ER RYVI VN D  SRGGSR++H+ ++VG+ ++I  P NNFAL E A HSVL AGGIGITP+ SMI+RL  LG  WEL YA R +   A+  EL    ++AG   H+  D+E  G+  DLA  V  A   +  YCCGP  ML A++AATAD P++RV  E+F A     PA +   VV   RS +  TVEPG TIL+ LL  GI+ NY+CT+GVCGTCET+VLEG+PDHRD  LS+E++A+N +++ICCS +KS  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>83</Hit_num>
+  <Hit_id>ref|WP_276102184.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Cupriavidus sp. WKF15] &gt;gb|WER49122.1| PDR/VanB family oxidoreductase [Cupriavidus sp. WKF15]</Hit_def>
+  <Hit_accession>WP_276102184</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>312.768</Hsp_bit-score>
+      <Hsp_score>800</Hsp_score>
+      <Hsp_evalue>1.28286e-101</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>172</Hsp_identity>
+      <Hsp_positive>203</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>323</Hsp_align-len>
+      <Hsp_qseq>NPVSTIDMTVTQITRVAKDINSYELRPEPGVI-LPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>NPTETLQLRVRSITWEADGILSYELRAEPPLKELPVFDAGAHIDLHLPNGLIRSYSLLNRPDERHRYVIGVNKDPQSRGGSRYLHETLRPGDILTVSPPRNNFPLEEGAPLSVFIAGGIGITPIFGMIQRLRTLGRPWRLHYAARTRKQAAFIDALEAMNGRDCANVHVAFDREAGGKMLDIPSIAADLPGNAHIYCCGPVPMLDAFEAATQALPPARVHREYF-AAREAAATEGGFVVELA-RSKRSLEVPSGKTILDCLLSEGIEPPYSCQEGVCGTCEVRVLEGVPDHRDLVLSEAERATNQRMMICCSGAKSRKLVLDL</Hsp_hseq>
+      <Hsp_midline>NP  T+ + V  IT  A  I SYELR EP +  LP F AGAHI + LPNG+ RSYSL+N   ER RYVI VN D  SRGGSRYLHE LR G  L++ PP NNF L E AP SV  AGGIGITPI+ MIQRLR LG  W LHYA R +   A+   LE       A  H+  D EA GK LD+    A    ++  YCCGP  ML A++AAT  LP  RV  E+F AA      +  F V LA RS +   V  G TIL+ LL  GI   YSC +GVCGTCE +VLEG PDHRD VLS+ ++A+N  M+ICCS +KS +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>84</Hit_num>
+  <Hit_id>ref|WP_018004010.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Cupriavidus neocaledonicus] &gt;emb|SOZ39195.1| Phenoxybenzoate dioxygenase subunit beta [Cupriavidus neocaledonicus] &gt;emb|SPD59133.1| Phenoxybenzoate dioxygenase subunit beta [Cupriavidus neocaledonicus]</Hit_def>
+  <Hit_accession>WP_018004010</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>312.768</Hsp_bit-score>
+      <Hsp_score>800</Hsp_score>
+      <Hsp_evalue>1.31112e-101</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>166</Hsp_identity>
+      <Hsp_positive>209</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>319</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGV-ILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TLQVRVKSISWEAEGILAFELRPEPPLRTLPAFTAGAHIDLHLTNGLIRSYSLLNPQRETHRYVIGVNRDAQSRGGSRYLHETLRPGDVLTISAPRNNFPLDDSASLAVLVAGGIGITPILGMIHRLRELGRPWRLHYAARTRKQAAFAETLEAMGMEPGGEVHLSFDREAGAERLDVAAIAASLPEGAHIYCCGPVQMLEAFEQATASLAPGRVHREYFAAREDAATAGG-FTVELA-RTGRSIEIQPGRTILECLIAEGVEPMYSCQEGVCGTCEVRVLDGEPDHRDLVLNAAERAANNRMMVCCSGSKSHKLVLDL</Hsp_hseq>
+      <Hsp_midline>T+ + V  I+  A+ I ++ELRPEP +  LP FTAGAHI + L NG+ RSYSL+NPQ E  RYVI VN D  SRGGSRYLHE LR G  L+I  P NNF L ++A  +VL AGGIGITPI  MI RLRELG  W LHYA R +   A+ + LE    E G   HL  D EA  + LD+A   A   + +  YCCGP  ML+A++ ATA L   RV  E+F A      A   FTV LA R+G+   ++PG TILE L+  G+   YSC +GVCGTCE +VL+GEPDHRD VL+  ++A+N+ M++CCS SKS +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>85</Hit_num>
+  <Hit_id>ref|WP_245965908.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Pseudorhodoferax soli]</Hit_def>
+  <Hit_accession>WP_245965908</Hit_accession>
+  <Hit_len>318</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>312.768</Hsp_bit-score>
+      <Hsp_score>800</Hsp_score>
+      <Hsp_evalue>1.41287e-101</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>318</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>166</Hsp_identity>
+      <Hsp_positive>213</Hsp_positive>
+      <Hsp_gaps>6</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MDRPMDRLVVRVEAVRREAQDVHSYELRRPDGAALPPFEAGAHIDLHLAEGLVRSYSLTNAQTERQRYVVAVGRQADGRGGSRFVHERLQVGTVLPIGLPRNHFALREDAAHSVLIAGGIGITPLRAMHARLAQLGRTWELHYACRRSDRAAFARELQ---ALAPHRVHLHFGDAAGGR-LDIARTVQAAPAGAHFYCCGPQAMLQAFEQATAGLPAERVHLERF-APLQPAAAQGSFVVELV-RSGRRLTVAAGTTILDTLLAHGVDAPYSCMQGICGACETRVLGGVPEHRDSVLGEAECSANQSMMVCCSGARSPVLWLDL</Hsp_hseq>
+      <Hsp_midline>M  P+  + + V  + R A+D++SYELR   G  LP F AGAHI + L  G+ RSYSL N Q ER RYV+ V    + RGGSR++HE+L+VG  L I  P N+FAL E A HSVL AGGIGITP+ +M  RL +LG TWELHYACR  D  A+ +EL+   A A  R HLH  + A G+ LD+A  V  A   + FYCCGP+AMLQA++ ATA LP+ERV  E F A L    A   F V L  RSG+  TV  G TIL+TLL +G+   YSC QG+CG CET+VL G P+HRD VL + + ++N +M++CCS ++SP L LD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>86</Hit_num>
+  <Hit_id>ref|WP_025597319.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Burkholderia sp. WSM2230]</Hit_def>
+  <Hit_accession>WP_025597319</Hit_accession>
+  <Hit_len>320</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>312.383</Hsp_bit-score>
+      <Hsp_score>799</Hsp_score>
+      <Hsp_evalue>1.9822e-101</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>320</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>156</Hsp_identity>
+      <Hsp_positive>209</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>322</Hsp_align-len>
+      <Hsp_qseq>NPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>NSNDMIEVEITAIINEARDINSYELRPVAGGVLPAFTAGAHIDLHLSNGLVRSYSLSNNQDERDRYVVSIAKDVASRGGSSFIHETFAVGQKLMIGPLRNHFPLNESAPHTLLIAGGIGITPMWCMAQRLESLGRSWELIYCARTQPQAAFLEVLRNLQPRSG-KVRFNFDGEPGGSILDIAAVVNEAAPGTHFYCCGPTPMIEAFERATDNYPAEQVHVEYFSAK-EAPAANEEYTVVLA-KSGKDFAIAPGMTILDALLDNNINVSYSCMEGTCGECVVRVISGTPDHRDVFLSKADHAANDKMTVCCSGSKCDRLVIDL</Hsp_hseq>
+      <Hsp_midline>N    I++ +T I   A+DINSYELRP  G +LP FTAGAHI + L NG+ RSYSL N Q ERDRYV+++  D  SRGGS ++HE   VGQ+L I P  N+F L E+APH++L AGGIGITP+W M QRL  LG +WEL Y  R +   A+ + L      +G +   + D E  G  LD+A  V +A   + FYCCGP  M++A++ AT + P+E+V  E+F A      A++ +TVVLA +SG++F + PGMTIL+ LL N I+ +YSC +G CG C  +V+ G PDHRD  LS    A+N  M +CCS SK  RLV+D+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>87</Hit_num>
+  <Hit_id>ref|WP_479947198.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Cupriavidus necator] &gt;gb|MHP9201118.1| PDR/VanB family oxidoreductase [Cupriavidus necator]</Hit_def>
+  <Hit_accession>WP_479947198</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>312.383</Hsp_bit-score>
+      <Hsp_score>799</Hsp_score>
+      <Hsp_evalue>2.00534e-101</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>172</Hsp_identity>
+      <Hsp_positive>203</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>323</Hsp_align-len>
+      <Hsp_qseq>NPVSTIDMTVTQITRVAKDINSYELRPEPGVI-LPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>NPTETLQLRVRSITWEADGILSYELRAEPPLKELPVFDAGAHIDLHLPNGLIRSYSLLNRSDERHRYVIGVNNDPQSRGGSRYLHEALRPGDILTVSAPRNNFPLEEGAPLSVFIAGGIGITPIFGMIQRLRTLGRPWRLHYAARTRKQAAFIDALEAMDGHDGAEVHVAYDREAGGKMLDIPAIAADLPGNAHIYCCGPVPMLDAFEAATQALPPARVHREYF-AAREAAATEGGFVVELA-RSKRSLEVPSGKTILDCLLSEGIEPPYSCQEGVCGTCEVRVLEGVPDHRDLVLSEAERATNQRMMICCSGAKSRKLVLDL</Hsp_hseq>
+      <Hsp_midline>NP  T+ + V  IT  A  I SYELR EP +  LP F AGAHI + LPNG+ RSYSL+N   ER RYVI VN D  SRGGSRYLHE LR G  L++  P NNF L E AP SV  AGGIGITPI+ MIQRLR LG  W LHYA R +   A+   LE      GA  H+  D EA GK LD+    A    ++  YCCGP  ML A++AAT  LP  RV  E+F AA      +  F V LA RS +   V  G TIL+ LL  GI   YSC +GVCGTCE +VLEG PDHRD VLS+ ++A+N  M+ICCS +KS +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>88</Hit_num>
+  <Hit_id>ref|WP_016347984.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Caballeronia insecticola] &gt;dbj|BAN27275.1| putative oxidoreductase [Caballeronia insecticola]</Hit_def>
+  <Hit_accession>WP_016347984</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>312.383</Hsp_bit-score>
+      <Hsp_score>799</Hsp_score>
+      <Hsp_evalue>2.07126e-101</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>166</Hsp_identity>
+      <Hsp_positive>206</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MNASDAPINMRVTAIRYAADDINVYEIRRPDNAALPRAEPGAHIDVHMPSGLMRQYSLVTADGDERAYLIGIKRDRASRGGSRFMHEQLRVGQLLDIGGPRNNFPLCETAPHTVLIAGGIGITPIWCMAQRLMRLNRSFELHYACRERREAAF---LDTLTALPQAR--LHFDAEHEGRVIDIAGIVADAPSGSHFYCCGPQPMLAGYEAATASVDPECVHIEYF-APRAAAACEGGFVVQL-HRTGQQFEVPPGKTILQVLREGGVSAPYSCEEGICGACQVDVIEGTPDHRDSVLSEREQAAGDTMLICCSGSKSGRLVIDF</Hsp_hseq>
+      <Hsp_midline>M    + I+M VT I   A DIN YE+R      LP    GAHI V +P+G+ R YSLV   G+   Y+I +  DR SRGGSR++HEQLRVGQ L I  P NNF L ETAPH+VL AGGIGITPIW M QRL  L  ++ELHYACR +   A+   L+   A   AR  LH D E +G+ +D+AG VA A   S FYCCGP+ ML  Y+AATA +  E V  E+F A       +  F V L  R+GQ+F V PG TIL+ L + G+S  YSC +G+CG C+  V+EG PDHRD VLS+ ++A+  TMLICCS SKS RLV+D </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>89</Hit_num>
+  <Hit_id>ref|WP_456708940.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Bradyrhizobium sp. USDA 4452] &gt;gb|MGY3532797.1| ferredoxin-NADP reductase [Bradyrhizobium sp. USDA 4452]</Hit_def>
+  <Hit_accession>WP_456708940</Hit_accession>
+  <Hit_len>323</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>312.383</Hsp_bit-score>
+      <Hsp_score>799</Hsp_score>
+      <Hsp_evalue>2.16498e-101</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>10</Hsp_hit-from>
+      <Hsp_hit-to>323</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>169</Hsp_identity>
+      <Hsp_positive>215</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TQQVLVKRISYEAERINSYELVARTGGELAPFTAGSHIDLHLPNGMVRSYSLVNDQRERHRYVIAVNRDAESRGGSRFVHDTVKVGEIMTISLPRNNFALCEQAEHSVLIAGGIGITPLLSMIRRLVALGRCWELFYAARTRAAAAFLDELGTFRSDAG--LHVDFDDERAGRVFDLAAIVRAAPARAHLYCCGPLPMLAAFEAATADRPADRVHIEYFKA--REAPATEGGFVVRLARSNRTITVEPGRTILDALLDAGIAANYACTEGVCGTCETRVLEGMPDHRDQFLSEEEQATNRSVMICCSGAKSRMLVLDL</Hsp_hseq>
+      <Hsp_midline>T  + V +I+  A+ INSYEL    G  L  FTAG+HI + LPNG+ RSYSLVN Q ER RYVI VN D  SRGGSR++H+ ++VG+ ++I  P NNFAL E A HSVL AGGIGITP+ SMI+RL  LG  WEL YA R +   A+  EL    ++AG   H+  D+E  G+  DLA  V  A   +  YCCGP  ML A++AATAD P++RV  E+F A     PA +   VV   RS +  TVEPG TIL+ LL  GI+ NY+CT+GVCGTCET+VLEG PDHRD  LS+E++A+N +++ICCS +KS  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>90</Hit_num>
+  <Hit_id>gb|MET0923140.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Xanthobacteraceae bacterium]</Hit_def>
+  <Hit_accession>MET0923140</Hit_accession>
+  <Hit_len>331</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>312.768</Hsp_bit-score>
+      <Hsp_score>800</Hsp_score>
+      <Hsp_evalue>2.16922e-101</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>23</Hsp_hit-from>
+      <Hsp_hit-to>331</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>156</Hsp_identity>
+      <Hsp_positive>209</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>317</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>IDVRLTAIRYAARDTNLYELARADGKPLPGYEPGAHVDLHLPNGLVRQYSLINP-GQTESYTLGIKRDPASRGGSRCVHDELRVGKTLKISAPRNNFALKEDAAHVILLAGGIGITPIWCMVQRLAELGRSWQLYYACRSRADTAFLESLERLAES-----KFHFDDEREGKFLDVAGIVAAAPKDAHLYCCGPTPMLSAFEAATANWPRAQVHVEYFTA--KQEPDKKGGFVVELARSGQEFVIPEGKSILEVLLDAGVDVDYSCKLGICGACEQRVISGEPEHRDAILTEEEHAANTKVMICCAGCKSERLVLDL</Hsp_hseq>
+      <Hsp_midline>ID+ +T I   A+D N YEL    G  LP +  GAH+ + LPNG+ R YSL+NP G+ + Y + +  D  SRGGSR +H++LRVG+ L I  P NNFAL E A H +L AGGIGITPIW M+QRL ELG +W+L+YACR +   A+ + LE+ A         H D+E +GKFLD+AG VA A +D+  YCCGP  ML A++AATA+ P  +V  E+F A    EP      VV   RSGQEF +  G +ILE LL  G+  +YSC  G+CG CE +V+ GEP+HRD +L++E+ A+N+ ++ICC+  KS RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>91</Hit_num>
+  <Hit_id>ref|WP_289654728.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Bradyrhizobium sp. NP1] &gt;gb|WJR76858.1| PDR/VanB family oxidoreductase [Bradyrhizobium sp. NP1]</Hit_def>
+  <Hit_accession>WP_289654728</Hit_accession>
+  <Hit_len>353</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.153</Hsp_bit-score>
+      <Hsp_score>801</Hsp_score>
+      <Hsp_evalue>2.63681e-101</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>44</Hsp_hit-from>
+      <Hsp_hit-to>353</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>211</Hsp_positive>
+      <Hsp_gaps>11</Hsp_gaps>
+      <Hsp_align-len>319</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDV--FTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>LDLRVKSTTWEAPNIISYELRSTDGSSLPEFTAGAHIDLKLPTGVMRSYSLLNPQGERDRYIIAVQKDRMSRGGSKWIHQNLRAGEVLSTSGPRNNFRLLEEADKSVLIAGGIGITPMLSMVERLKFLKKDWELFFCARTRNSTPFVEKL-----QSDARVRFNFDRERGGSMLDMATLISSYDLHTHFYCCGPLSMLEAFETATAHLPREQVHVEYFTAA---EPPATAGGFKVVLA-KSGREIDVPPGKTILDALNDAGIVTPYSCAEGVCGTCETFVLEGIPDHRDRILTEAEKTSNKKMMICCSGSKSERLVLNL</Hsp_hseq>
+      <Hsp_midline>+D+ V   T  A +I SYELR   G  LPEFTAGAHI + LP G+ RSYSL+NPQGERDRY+I V  DR SRGGS+++H+ LR G+ LS   P NNF L+E A  SVL AGGIGITP+ SM++RL+ L   WEL +  R ++   + ++L     ++ AR   + D E  G  LD+A  ++     + FYCCGP +ML+A++ ATA LP E+V  E+F AA   EP      F VVLA +SG+E  V PG TIL+ L   GI   YSC +GVCGTCET VLEG PDHRD +L++ +K SN  M+ICCS SKS RLVL++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>92</Hit_num>
+  <Hit_id>emb|CAN7748939.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Cupriavidus necator]</Hit_def>
+  <Hit_accession>CAN7748939</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>311.997</Hsp_bit-score>
+      <Hsp_score>798</Hsp_score>
+      <Hsp_evalue>2.66205e-101</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>172</Hsp_identity>
+      <Hsp_positive>203</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>323</Hsp_align-len>
+      <Hsp_qseq>NPVSTIDMTVTQITRVAKDINSYELRPEPGVI-LPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>NPTETLQLRVRSITWEADGILSYELRAEPPLKELPVFDAGAHIDLHLPNGLIRSYSLLNRSDERHRYVIGVNNDPQSRGGSRYLHETLRPGDILTVSAPRNNFPLEEGAPLSVFIAGGIGITPIFGMIQRLRTLGRPWRLHYAARTRKQAAFIDALEAMDGHDGAEVHVAYDREAGGKMLDIPAIAADLPGNAHIYCCGPVPMLDAFEAATQALPPARVHREYF-AAREAAATEGGFVVELA-RSKRSLEVPSGKTILDCLLSEGIEPPYSCQEGVCGTCEVRVLEGVPDHRDLVLSEAERATNQRMMICCSGAKSRKLVLDL</Hsp_hseq>
+      <Hsp_midline>NP  T+ + V  IT  A  I SYELR EP +  LP F AGAHI + LPNG+ RSYSL+N   ER RYVI VN D  SRGGSRYLHE LR G  L++  P NNF L E AP SV  AGGIGITPI+ MIQRLR LG  W LHYA R +   A+   LE      GA  H+  D EA GK LD+    A    ++  YCCGP  ML A++AAT  LP  RV  E+F AA      +  F V LA RS +   V  G TIL+ LL  GI   YSC +GVCGTCE +VLEG PDHRD VLS+ ++A+N  M+ICCS +KS +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>93</Hit_num>
+  <Hit_id>ref|WP_429022095.1|</Hit_id>
+  <Hit_def>MULTISPECIES: PDR/VanB family oxidoreductase [unclassified Bradyrhizobium] &gt;gb|MGF6308897.1| ferredoxin-NADP reductase [Bradyrhizobium sp. i1.12.3] &gt;gb|MGF6335330.1| ferredoxin-NADP reductase [Bradyrhizobium sp. i1.8.4] &gt;gb|MGF6497314.1| ferredoxin-NADP reductase [Bradyrhizobium sp. I1.14.4] &gt;gb|MGF6716414.1| ferredoxin-NADP reductase [Bradyrhizobium sp. i1.14.1]</Hit_def>
+  <Hit_accession>WP_429022095</Hit_accession>
+  <Hit_len>324</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>312.383</Hsp_bit-score>
+      <Hsp_score>799</Hsp_score>
+      <Hsp_evalue>2.66371e-101</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>324</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>166</Hsp_identity>
+      <Hsp_positive>214</Hsp_positive>
+      <Hsp_gaps>6</Hsp_gaps>
+      <Hsp_align-len>322</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYEL--RP--EPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TQEVLVKRIGYEAERINSYELIARPGGETGGELAPFTAGSHIDLHLPNGMIRSYSLINDERERHRYVIAVNKDAESRGGSSFVHDSMKVGDIVTISEPRNNFALHEAAEHSVLIAGGIGITPLLSMIRRLEALGRDWELFYAARTRTGAAFLDELDAFRSDLHSRIHLDFDDERSGRLFDLPAIVGNAPAHAHLYCCGPVPLLAAFEAATTDRPSDRVHVEYF-QARQAPSTEGGFDVKLA-RSNRTIAVEPGKTILDALLDAGITANYACTEGVCGTCETRVLEGTPDHRDQFLSKEEQAANNSVMICCSGAKSRTLVLDL</Hsp_hseq>
+      <Hsp_midline>T ++ V +I   A+ INSYEL  RP  E G  L  FTAG+HI + LPNG+ RSYSL+N + ER RYVI VN D  SRGGS ++H+ ++VG  ++I  P NNFAL E A HSVL AGGIGITP+ SMI+RL  LG  WEL YA R +   A+  EL+   ++  +R HL  D+E  G+  DL   V  A   +  YCCGP  +L A++AAT D PS+RV  E+F  A      +  F V LA RS +   VEPG TIL+ LL  GI+ NY+CT+GVCGTCET+VLEG PDHRD  LS E++A+N++++ICCS +KS  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>94</Hit_num>
+  <Hit_id>gb|MIQ7135216.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Paraburkholderia sp. PFN29]</Hit_def>
+  <Hit_accession>MIQ7135216</Hit_accession>
+  <Hit_len>323</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>311.997</Hsp_bit-score>
+      <Hsp_score>798</Hsp_score>
+      <Hsp_evalue>2.69207e-101</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>323</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>159</Hsp_identity>
+      <Hsp_positive>206</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MSGARMTIETCVTAMRLEARGVVSVELRRADGQPLPPFAAGAHIDIELPDDLSRSYSLANAPHETHRYVIAIHRAPASRGGSHYIHDTLRVGHLVRIGSPRNDFALAESAPLSVLLAGGIGITPLWCMIQRLEALEKPWQLYYATRSRGDAAYRRELELLEARRPGRVHFHFDDEHAHAVLDLNGAVERTPYDAHLYCCGPAPMLRAFEEATRERPRQQVHLEYFSNQVTHNATDNGFTVVLA-RSGKRVRVMPGITILDALLEEKVDVSYSCREGVCGTCEARVLSGHPDHRDVLLSDEEKMANRSIMICCSRSLDDELVLDL</Hsp_hseq>
+      <Hsp_midline>M+    TI+  VT +   A+ + S ELR   G  LP F AGAHI + LP+ + RSYSL N   E  RYVI ++    SRGGS Y+H+ LRVG  + I  P N+FAL E+AP SVL AGGIGITP+W MIQRL  L   W+L+YA R +   AYR+ELE   A    R H H D+E     LDL G V +   D+  YCCGP  ML+A++ AT + P ++V  E+F   +T    D+ FTVVLA RSG+   V PG+TIL+ LL+  +  +YSC +GVCGTCE +VL G PDHRD +LSDE+K +N +++ICCS S    LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>95</Hit_num>
+  <Hit_id>ref|WP_416569787.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Niveispirillum sp. KHB5.9] &gt;gb|MFV3126166.1| PDR/VanB family oxidoreductase [Niveispirillum sp. KHB5.9]</Hit_def>
+  <Hit_accession>WP_416569787</Hit_accession>
+  <Hit_len>320</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>311.997</Hsp_bit-score>
+      <Hsp_score>798</Hsp_score>
+      <Hsp_evalue>2.80915e-101</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>320</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>168</Hsp_identity>
+      <Hsp_positive>209</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MSN-VPTLDIRVMSMSYEADGVLSLDLRPLNGDPLPSFAAGAHIDLHLPNGLIRSYSLSNDQRERHRYVIGVGLDVASRGGSRYVHAEMRPGQVLSISPPRNNFPLEEGAGRSVLFAGGIGVTPMLAMVRRLATLGRDWTLYYCVRQRRNAGFLAELAQLAADKPDALVLNFDGEPGGKLLDIAAAVRNAG-DAHFYCCGPTPMIKAFEAATTHLPEGRTHVEYF--AGVEAPATGGGYVVELARSGKSIPVPEGKTILDVCLDAGVDVPYSCMEGVCGSCETKVLSGEPDHRDLILSPKERASNKTMMICCSGAKSGRLVLDL</Hsp_hseq>
+      <Hsp_midline>M+N V T+D+ V  ++  A  + S +LRP  G  LP F AGAHI + LPNG+ RSYSL N Q ER RYVI V LD  SRGGSRY+H ++R GQ LSI PP NNF L E A  SVLFAGGIG+TP+ +M++RL  LG  W L+Y  R +    +  EL Q AA+      L+ D E  GK LD+A  V  AG D+ FYCCGP  M++A++AAT  LP  R   E+F  A    PA     VV   RSG+   V  G TIL+  L  G+   YSC +GVCG+CETKVL GEPDHRD +LS +++ASN TM+ICCS +KS RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>96</Hit_num>
+  <Hit_id>gb|MET0631263.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Xanthobacteraceae bacterium]</Hit_def>
+  <Hit_accession>MET0631263</Hit_accession>
+  <Hit_len>331</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>312.383</Hsp_bit-score>
+      <Hsp_score>799</Hsp_score>
+      <Hsp_evalue>2.84819e-101</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>23</Hsp_hit-from>
+      <Hsp_hit-to>331</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>156</Hsp_identity>
+      <Hsp_positive>209</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>317</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>IDVRLTAIRYAARDTNLYELARADGKPLPGYEPGAHVDLHLPNGLVRQYSLINP-GQTESYTLGIKRDPASRGGSRCVHDELRVGKTLKISAPRNNFALKEDAAHVILLAGGIGITPIWCMVQRLAELGRSWQLYYACRSRADTAFLESLERLAES-----KFHFDDEREGKFLDVAGIVAAAPKDAHLYCCGPTPMLSAFEAATANWPRAQVHVEYFTA--KQEPDKKGGFVVELARSGQEFVIPEGKSILEVLLDAGVDVDYSCELGICGACEQRVISGEPEHRDAILTEEEHAANTKVMICCAGCKSERLVLDL</Hsp_hseq>
+      <Hsp_midline>ID+ +T I   A+D N YEL    G  LP +  GAH+ + LPNG+ R YSL+NP G+ + Y + +  D  SRGGSR +H++LRVG+ L I  P NNFAL E A H +L AGGIGITPIW M+QRL ELG +W+L+YACR +   A+ + LE+ A         H D+E +GKFLD+AG VA A +D+  YCCGP  ML A++AATA+ P  +V  E+F A    EP      VV   RSGQEF +  G +ILE LL  G+  +YSC  G+CG CE +V+ GEP+HRD +L++E+ A+N+ ++ICC+  KS RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>97</Hit_num>
+  <Hit_id>gb|MIW1592671.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Bordetella sp.]</Hit_def>
+  <Hit_accession>MIW1592671</Hit_accession>
+  <Hit_len>319</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>311.997</Hsp_bit-score>
+      <Hsp_score>798</Hsp_score>
+      <Hsp_evalue>3.09744e-101</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>323</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>318</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>209</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAG--ARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLD</Hsp_qseq>
+      <Hsp_hseq>ISLRLAAIRWEAEGIHSFELAPPAGGLLPPFTAGAHIDVHLAPGLVRSYSLCNSQDERHRYVIGVNNDRASRGGSRHMHEQLRVGQMLDVSPPRNNFALCEDAPRSVLVAGGIGITPLLAMVRRLTSLQRPWDIHVCARTHSAAAFLGELQKLKTQAGELGRLHLHFDDTAKG-LLDLRELVSKAPPDTHFYCCGPLPMLAAFEQACAGLPAAQMHVEYFSA--REAPATAGGVTVECRQSRVTVQVAEGQTILDALLEAGIDVPYSCNEGVCGTCETRVLEGVPDHRDLVLTAQEQASNTVMMVCCSGAKTPKLVLD</Hsp_hseq>
+      <Hsp_midline>I + +  I   A+ I+S+EL P  G +LP FTAGAHI V L  G+ RSYSL N Q ER RYVI VN DR SRGGSR++HEQLRVGQ L + PP NNFAL E AP SVL AGGIGITP+ +M++RL  L   W++H   R     A+  EL++   +AG   R HLH D+ A G  LDL   V++A  D+ FYCCGP  ML A++ A A LP+ ++  E+F A     PA      V  R+S     V  G TIL+ LL+ GI   YSC +GVCGTCET+VLEG PDHRD VL+ +++ASN+ M++CCS +K+P+LVLD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>98</Hit_num>
+  <Hit_id>gb|MGD9944306.1|</Hit_id>
+  <Hit_def>2Fe-2S iron-sulfur cluster-binding protein [Burkholderiaceae bacterium] &gt;gb|MGE0804547.1| 2Fe-2S iron-sulfur cluster-binding protein [Burkholderiaceae bacterium] &gt;gb|MGE3860540.1| 2Fe-2S iron-sulfur cluster-binding protein [Burkholderiaceae bacterium]</Hit_def>
+  <Hit_accession>MGD9944306</Hit_accession>
+  <Hit_len>319</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>311.997</Hsp_bit-score>
+      <Hsp_score>798</Hsp_score>
+      <Hsp_evalue>3.23542e-101</Hsp_evalue>
+      <Hsp_query-from>19</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>15</Hsp_hit-from>
+      <Hsp_hit-to>319</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>160</Hsp_identity>
+      <Hsp_positive>202</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>308</Hsp_align-len>
+      <Hsp_qseq>AKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELE--QAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>ADGVNTFEFRTTDGRPLPPFKAGAHIDLHLATGLVRSYSLCNSQDENDRYVVGVNRDRNSRGGSRLMHDTLKVGTVLQISAPRNNFPLNEAAPHSVLIGGGIGITPMLCMLRRLESLGQPWTLHYCARNRASAAFVDELTALQANSKVGT-LQLHFDDQANGQFLSLEKVVAESPEGAHFYCCGPLPMLAAYEAATAGLPSERVHVEYFTA--KEAPSTSGGFVVELARSGKTVEVPEGKTILDVLLDAGVDVPYSCMEGVCASCETRVIEGVPDHRDLVLTKEEQASNKVMMVCCSGSKTPKLVLDL</Hsp_hseq>
+      <Hsp_midline>A  +N++E R   G  LP F AGAHI + L  G+ RSYSL N Q E DRYV+ VN DRNSRGGSR +H+ L+VG  L I  P NNF L E APHSVL  GGIGITP+  M++RL  LG  W LHY  R +   A+  EL   QA ++ G    LH D++A+G+FL L   VA++ + + FYCCGP  ML AY+AATA LPSERV  E+F A     P+     VV   RSG+   V  G TIL+ LL  G+   YSC +GVC +CET+V+EG PDHRD VL+ E++ASN  M++CCS SK+P+LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>99</Hit_num>
+  <Hit_id>gb|MIV8317173.1|</Hit_id>
+  <Hit_def>PDR/VanB family oxidoreductase [Beijerinckiaceae bacterium]</Hit_def>
+  <Hit_accession>MIV8317173</Hit_accession>
+  <Hit_len>317</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>311.612</Hsp_bit-score>
+      <Hsp_score>797</Hsp_score>
+      <Hsp_evalue>3.3041e-101</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>317</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>165</Hsp_identity>
+      <Hsp_positive>207</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>323</Hsp_align-len>
+      <Hsp_qseq>TNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TTATTPVDMRLTAIRYAAQDTHLYEFRRPDGAALPAVEPGAHIDINLPNGMLRQYSLVTADGDPTAYVVGVKRDRASRGGSIFIHDKLRVGQVLPIGGPRNNFPLKEDAGHTVLIAGGIGVTPIWCMAQRLEKLGRSYELHYACRDRSEAAFLAELQRL-----SQAKLHFDSEAGG-FLDLKPIVAAAPAGSHFYCCGPLPMLEGYEAATSGLPPEQVHVEYFSA--KEEAATGGGYVVELRRSKQEFPIPEGMTILQVLRDAGVDIPYSCEEGVCGACETAVVSGEPDHRDNILTETERKANKTMMICCSGSKSARLVLDI</Hsp_hseq>
+      <Hsp_midline>T   + +DM +T I   A+D + YE R   G  LP    GAHI ++LPNG+ R YSLV   G+   YV+ V  DR SRGGS ++H++LRVGQ L I  P NNF L E A H+VL AGGIG+TPIW M QRL +LG ++ELHYACR +   A+  EL++      ++  LH D EA G FLDL   VA A   S FYCCGP  ML+ Y+AAT+ LP E+V  E+F A    E A     VV  RRS QEF +  GMTIL+ L   G+   YSC +GVCG CET V+ GEPDHRD +L++ ++ +N TM+ICCS SKS RLVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>100</Hit_num>
+  <Hit_id>gb|TMJ33780.1|</Hit_id>
+  <Hit_def>MAG: oxidoreductase [Alphaproteobacteria bacterium]</Hit_def>
+  <Hit_accession>TMJ33780</Hit_accession>
+  <Hit_len>317</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>311.612</Hsp_bit-score>
+      <Hsp_score>797</Hsp_score>
+      <Hsp_evalue>3.37689e-101</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>317</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>154</Hsp_identity>
+      <Hsp_positive>212</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MHTADALIEVRLTAIRYAARDTNLYEFTSLDGKPLPAYQPGAHIDVHLPNGVVRQYSLLEPEPQPHRYMIGVKRDPASRGGSRYVHDELRVGRALKISAPRNNFPLAEDARHVILFAGGIGITPIWCMVQRLEKLGRSWKLYYACRSRSDMAFLRALEGMASST-----FHFDDEAGGKFLDVIGIVATAPKDAHLYCCGPTPMLNAFEAATANWPRDQIHIEYFTP--KQEPAKTGGFVVELARSGREFVIPEGKSILQVLLDAGVDVDYSCELGICGACEQRVISGTPEHRDAILTEEEQAANTKVMICCAGCKSERLVLDL</Hsp_hseq>
+      <Hsp_midline>M    + I++ +T I   A+D N YE     G  LP +  GAHI V LPNG+ R YSL+ P+ +  RY+I V  D  SRGGSRY+H++LRVG+ L I  P NNF L E A H +LFAGGIGITPIW M+QRL +LG +W+L+YACR +  +A+ + LE  A+        H D+EA GKFLD+ G VA A +D+  YCCGP  ML A++AATA+ P +++  E+F      EPA     VV   RSG+EF +  G +IL+ LL  G+  +YSC  G+CG CE +V+ G P+HRD +L++E++A+N+ ++ICC+  KS RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>1212227759</Statistics_db-num>
+      <Statistics_db-len>285550756</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>

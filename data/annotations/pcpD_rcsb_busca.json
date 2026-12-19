@@ -1,0 +1,51 @@
+{
+  "query_id" : "5d2370d3-2306-407c-aa43-291cae3c9510",
+  "result_type" : "polymer_entity",
+  "total_count" : 46,
+  "result_set" : [ {
+    "identifier" : "7YLR_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "6LAA_1",
+    "score" : 0.9939393939393939
+  }, {
+    "identifier" : "2PIA_1",
+    "score" : 0.9757575757575757
+  }, {
+    "identifier" : "6KBH_1",
+    "score" : 0.9212121212121213
+  }, {
+    "identifier" : "6ICM_2",
+    "score" : 0.20606060606060606
+  }, {
+    "identifier" : "4EH1_1",
+    "score" : 0.17575757575757575
+  }, {
+    "identifier" : "1KRH_1",
+    "score" : 0.09090909090909091
+  }, {
+    "identifier" : "5OGX_1",
+    "score" : 0.08484848484848485
+  }, {
+    "identifier" : "1CQX_1",
+    "score" : 0.07272727272727272
+  }, {
+    "identifier" : "1TVC_1",
+    "score" : 0.07272727272727272
+  }, {
+    "identifier" : "3OZU_1",
+    "score" : 0.07272727272727272
+  }, {
+    "identifier" : "3OZV_1",
+    "score" : 0.07272727272727272
+  }, {
+    "identifier" : "3OZW_1",
+    "score" : 0.07272727272727272
+  }, {
+    "identifier" : "1ROE_1",
+    "score" : 0.04242424242424243
+  }, {
+    "identifier" : "2CJN_1",
+    "score" : 0.04242424242424243
+  } ]
+}

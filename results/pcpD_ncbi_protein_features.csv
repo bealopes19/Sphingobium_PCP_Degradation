@@ -1,9 +1,9 @@
-tipo,posição (1-based),nome/nota,nota,db_xref
-Protein,1..324,PcpD,,
-Region,13..226,PDR_like,Phthalate dioxygenase reductase (PDR) is an FMN-dependent reductase that mediates electron transfer from NADH to FMN to an iron sulfur cluster. PDR has an an N-terminal ferrredoxin reductase (FNR)-like NAD(H) binding domain and a C-terminal iron-sulfur; cd06185,CDD:99782
-Site,54..225,other,FMN-binding pocket [chemical binding],CDD:99782
-Site,54..57,active,flavin binding motif [active],CDD:99782
-Site,79..92,other,phosphate binding motif [ion binding],CDD:99782
-Site,115..124,other,beta-alpha-beta structure motif,CDD:99782
-Site,120..201,other,NAD binding pocket [chemical binding],CDD:99782
-Region,246..324,Fdx,Ferredoxin [Energy production and conversion]; COG0633,CDD:440398
+tipo,posição,nome,db_xref
+Protein,1..324,PcpD,
+Region,13..226,PDR_like,CDD:99782
+Site,54..225,other,CDD:99782
+Site,54..57,active,CDD:99782
+Site,79..92,other,CDD:99782
+Site,115..124,other,CDD:99782
+Site,120..201,other,CDD:99782
+Region,246..324,Fdx,CDD:440398

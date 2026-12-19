@@ -1,0 +1,1189 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.18.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>swissprot</BlastOutput_db>
+  <BlastOutput_query-ID>Query_5333663</BlastOutput_query-ID>
+  <BlastOutput_query-def>unnamed protein product</BlastOutput_query-def>
+  <BlastOutput_query-len>324</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>0.001</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_5333663</Iteration_query-ID>
+  <Iteration_query-def>unnamed protein product</Iteration_query-def>
+  <Iteration_query-len>324</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>sp|Q47914.2|</Hit_id>
+  <Hit_def>RecName: Full=Tetrachlorobenzoquinone reductase; Short=TCBQ reductase [Sphingobium chlorophenolicum]</Hit_def>
+  <Hit_accession>Q47914</Hit_accession>
+  <Hit_len>324</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>674.47</Hsp_bit-score>
+      <Hsp_score>1739</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>324</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>324</Hsp_identity>
+      <Hsp_positive>324</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>324</Hsp_align-len>
+      <Hsp_qseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_hseq>
+      <Hsp_midline>MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>sp|Q52186.1|</Hit_id>
+  <Hit_def>RecName: Full=Phenoxybenzoate dioxygenase subunit beta; AltName: Full=4-carboxydiphenyl ether;phenoxybenzoate dioxygenase subunit beta [Ectopseudomonas oleovorans]</Hit_def>
+  <Hit_accession>Q52186</Hit_accession>
+  <Hit_len>319</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>274.248</Hsp_bit-score>
+      <Hsp_score>700</Hsp_score>
+      <Hsp_evalue>6.33256e-90</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>319</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>150</Hsp_identity>
+      <Hsp_positive>192</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>320</Hsp_align-len>
+      <Hsp_qseq>VSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MAPVSLRIHAIAYGADDVLLFDLRAPARDGLAPFDAGAHIDLRLPRGITRSYSLLNDPAERHRYVIGVKREPESRGGSAWLHADARVGALIEVDGPSNHFALDESAPHAVFIAGGIGITPLWSMVQRLEHLGTPWTLHYRARSRRGAALLDEL----AGHGDRVHLSFSDEG-APSLDLAAIVAAAPEGAHFYCCGPVPMLEAFEAACVGLDPARVHLEYFAA--KEAPATEGGFVVHLARSGRTIPIAAGCTILDALQAGGVAVPSSCQQGVCGICETAVLAGVPDHRDLVLSDQERAAGRTMMICCSGSKTAELTLDL</Hsp_hseq>
+      <Hsp_midline>++ + + +  I   A D+  ++LR      L  F AGAHI + LP GI RSYSL+N   ER RYVI V  +  SRGGS +LH   RVG  + +  P+N+FAL E+APH+V  AGGIGITP+WSM+QRL  LG+ W LHY  R +   A   EL    A  G R HL   +E     LDLA  VA A + + FYCCGP  ML+A++AA   L   RV  E+F A     PA +   VV   RSG+   +  G TIL+ L   G++   SC QGVCG CET VL G PDHRD VLSD+++A+  TM+ICCS SK+  L LD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>sp|P76254.1|</Hit_id>
+  <Hit_def>RecName: Full=Carnitine monooxygenase reductase subunit; AltName: Full=Carnitine monooxygenase beta subunit [Escherichia coli K-12]</Hit_def>
+  <Hit_accession>P76254</Hit_accession>
+  <Hit_len>321</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>234.187</Hsp_bit-score>
+      <Hsp_score>596</Hsp_score>
+      <Hsp_evalue>3.44198e-74</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>132</Hsp_identity>
+      <Hsp_positive>189</Hsp_positive>
+      <Hsp_gaps>14</Hsp_gaps>
+      <Hsp_align-len>323</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNG---IQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYK--AATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISR-NYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>FEVQVSQVEPLTEQVKRFTLVATDGKPLPAFTGGSHVIVQMSDGDNQYSNAYSLLSSPHDTSCYQIAVRLEENSRGGSRFLHQQVKVGDRLTISTPNNLFALIPSARKHLFIAGGIGITPFLSHMAELQHSDVDWQLHYCSRNPESCAFRDELVQHP--QAEKVHLH--HSSTGTRLELARLLADIEPGTHVYTCGPEALIEAVRSEAARLDIAADTLHFEQFAIE---DKTGDAFTLVLA-RSGKEFVVPEEMTILQVIENNKAAKVECLCREGVCGTCETAILEGEADHRDQYFSDEERASQQSMLICCSRAKGKRLVLDL</Hsp_hseq>
+      <Hsp_midline> ++ V+Q+  + + +  + L    G  LP FT G+H+ V + +G      +YSL++   +   Y I V L+ NSRGGSR+LH+Q++VG RL+I  P N FAL+ +A   +  AGGIGITP  S +  L+     W+LHY  R  +  A+R EL Q       + HLH    + G  L+LA  +A     +  Y CGPEA+++A +  AA  D+ ++ + FE F      +   D FT+VLA RSG+EF V   MTIL+ +  N  ++    C +GVCGTCET +LEGE DHRD   SDE++AS  +MLICCS +K  RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>sp|A7KS55.1|</Hit_id>
+  <Hit_def>RecName: Full=Probable ortho-benzoquinone reductase; Short=o-benzoquinone reductase [Alcaligenes sp. NyZ215]</Hit_def>
+  <Hit_accession>A7KS55</Hit_accession>
+  <Hit_len>330</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>231.106</Hsp_bit-score>
+      <Hsp_score>588</Hsp_score>
+      <Hsp_evalue>9.10868e-73</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>15</Hsp_hit-from>
+      <Hsp_hit-to>330</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>124</Hsp_identity>
+      <Hsp_positive>179</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>321</Hsp_align-len>
+      <Hsp_qseq>STIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATAD--LPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>SWMDVRVASLNVEADDIVSLELMPSDGEPLPSFSAGSHIDLKLPNGLIRQYSLCNDSSEKNRYQIAVLLDPATRGGSASVHRDIKVNQIINISKPRQNFPLID-ARYSILIAGGIGVTPLLSMAKRLDRTDASFEMHYCTRSSSRTAFTQHIRTAS--FADRVHFHYDDGDQTQKFDIDSVFVERNSDAHIYVCGPSGFMDFVINSAKDRGWPNEQIHFEYFSREVIANDHTQ-FKVEVA-SSGQRFDIPADRSIVSVLEENGIEIPVSCEQGICGTCVTRVLEGVPDHRDTFFSDAEKEKNDQITPCCSRARTPLLILDL</Hsp_hseq>
+      <Hsp_midline>S +D+ V  +   A DI S EL P  G  LP F+AG+HI + LPNG+ R YSL N   E++RY I V LD  +RGGS  +H  ++V Q ++I  P  NF L++ A +S+L AGGIG+TP+ SM +RL    +++E+HY  R     A+ Q +  A+     R H H D+    +  D+     +   D+  Y CGP   +     +  D   P+E++ FE+F   +        F V +A  SGQ F +    +I+  L +NGI    SC QG+CGTC T+VLEG PDHRD   SD +K  N  +  CCS +++P L+LD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>sp|P12580.1|</Hit_id>
+  <Hit_def>RecName: Full=Vanillate O-demethylase oxidoreductase; AltName: Full=Vanillate degradation ferredoxin-like protein [Pseudomonas sp. ATCC19151]</Hit_def>
+  <Hit_accession>P12580</Hit_accession>
+  <Hit_len>314</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>213.386</Hsp_bit-score>
+      <Hsp_score>542</Hsp_score>
+      <Hsp_evalue>4.35563e-66</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>314</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>134</Hsp_identity>
+      <Hsp_positive>175</Hsp_positive>
+      <Hsp_gaps>12</Hsp_gaps>
+      <Hsp_align-len>321</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYK--AATADLPSERVRFEHFGAALTGEPADD--VFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>LDLMIRGLRLEAPGILGLELVATDGSPLPTFEAGAHLDLHLPGGLVRPYSLCNAPGETHRYCLAVLLDPASRGGSRAVHEQLRVGQHLTTSAPRNLFPLVAESSRSLLFAGGIGITPILAMAQVLAARGDTFELHYCVRSRRLAAFIDWLE--ASTFAAHVHLHAD---DGPTPFDATALLRDAGDAHLYVCGPGGFMEHVLGCARTAGWDETRLHREYFAAPV--QPAGDARAFEGRLA-RSGLTLQVPAERSVAQVLDDAGVCIPLACEQGICGTCLTRVLDGEPEHRDSFLTDAERARNDQFTPCCSRARSACLVLDL</Hsp_hseq>
+      <Hsp_midline>+D+ +  +   A  I   EL    G  LP F AGAH+ + LP G+ R YSL N  GE  RY + V LD  SRGGSR +HEQLRVGQ L+   P N F LV  +  S+LFAGGIGITPI +M Q L   G T+ELHY  R +   A+   LE  A+   A  HLH D   DG     A  + +   D+  Y CGP   ++     A TA     R+  E+F A +  +PA D   F   LA RSG    V    ++ + L   G+    +C QG+CGTC T+VL+GEP+HRD  L+D ++A N     CCS ++S  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>sp|O24840.1|</Hit_id>
+  <Hit_def>RecName: Full=Vanillate O-demethylase oxidoreductase; AltName: Full=Vanillate degradation ferredoxin-like protein [Acinetobacter baylyi ADP1]</Hit_def>
+  <Hit_accession>O24840</Hit_accession>
+  <Hit_len>318</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>211.846</Hsp_bit-score>
+      <Hsp_score>538</Hsp_score>
+      <Hsp_evalue>1.60294e-65</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>317</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>121</Hsp_identity>
+      <Hsp_positive>175</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>321</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAY--KAATADLPSERVRFEHFGAALTGEPADDVFTV-VLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>NMDVIIHKIHQLTPSIRAFELISANGSDLPAFDAGSHIDVHLKNGLTRQYSLSNCCSEQHRYVIGVLHDENSRGGSRCIHQDYREGDHLNIGTPRNLFEIHSKTQKAVLFAGGIGITPILSMAYRLKHQQIPFELHYFVRSHEMIAFYGNLTEHFPE---QIHFHIQNQSETQ-CEMSKVLEEVAPDRHLYVCGPAGFMQFVMDSAQQAGWSDEQLHQEHFVAPQIDQSQNEAFTIEVLG--SDRKIEVSAHQTATQALLEHGFDVPVSCEQGICGTCITRVVSGTPDHRDVFMTDEEHALNDQFTPCCSRAKSKILVIDL</Hsp_hseq>
+      <Hsp_midline> +D+ + +I ++   I ++EL    G  LP F AG+HI V L NG+ R YSL N   E+ RYVI V  D NSRGGSR +H+  R G  L+I  P N F +      +VLFAGGIGITPI SM  RL+     +ELHY  R  + +A+   L +   E   + H H+  +++ +  +++  + +   D   Y CGP   +Q     A  A    E++  EHF A    +  ++ FT+ VL   S ++  V    T  + LL++G     SC QG+CGTC T+V+ G PDHRD  ++DE+ A N     CCS +KS  LV+D+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>sp|Q9AHG2.1|</Hit_id>
+  <Hit_def>PUTATIVE PSEUDOGENE: RecName: Full=Putative toluene-4-sulfonate monooxygenase system reductase subunit TsaB2; AltName: Full=Toluenesulfonate methyl-monooxygenase reductase component TsaB2 [Comamonas testosteroni]</Hit_def>
+  <Hit_accession>Q9AHG2</Hit_accession>
+  <Hit_len>317</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>210.69</Hsp_bit-score>
+      <Hsp_score>535</Hsp_score>
+      <Hsp_evalue>4.06482e-65</Hsp_evalue>
+      <Hsp_query-from>24</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>21</Hsp_hit-from>
+      <Hsp_hit-to>317</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>127</Hsp_identity>
+      <Hsp_positive>173</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>303</Hsp_align-len>
+      <Hsp_qseq>SYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGE--RDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>ALELRHANGQPLPGASAGAHIDLALPNGLVRQYSLVNATGQATMDCYQVAVGWDANSRGGSVWIHEKLKVGQALRVSAPRNLFEMAPEHRRVLLLAGGIGVTPIYAMAQACAQQGVDVELWASARSAPRLAYLEELK---ALLGQRLHLHADDEQGGP-MNLTERLATQRWDAV-YACGPAPMLDALTAATAHWAPGSVRMERFKGAEQPASERQPFELVL-QRAGLSTTVDAHESVLDAMERVGVDFPWSCREGICGTCEAPVLEGEVQHLDYVLSPEERAEQRRMMVCVSRCGGGRLVLDI</Hsp_hseq>
+      <Hsp_midline>+ ELR   G  LP  +AGAHI ++LPNG+ R YSLVN  G+   D Y + V  D NSRGGS ++HE+L+VGQ L +  P N F +       +L AGGIG+TPI++M Q   + G   EL  + R    +AY +EL+   A  G R HLH D+E  G  ++L   +A    D++ Y CGP  ML A  AATA      VR E F  A         F +VL +R+G   TV+   ++L+ + + G+   +SC +G+CGTCE  VLEGE  H D+VLS E++A    M++C S     RLVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>sp|H9N291.1|</Hit_id>
+  <Hit_def>RecName: Full=Oxidoreductase NdmD [Pseudomonas putida]</Hit_def>
+  <Hit_accession>H9N291</Hit_accession>
+  <Hit_len>588</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>217.238</Hsp_bit-score>
+      <Hsp_score>552</Hsp_score>
+      <Hsp_evalue>1.14374e-64</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>272</Hsp_hit-from>
+      <Hsp_hit-to>588</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>128</Hsp_identity>
+      <Hsp_positive>181</Hsp_positive>
+      <Hsp_gaps>14</Hsp_gaps>
+      <Hsp_align-len>326</Hsp_align-len>
+      <Hsp_qseq>PVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLD---EEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATA--DLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>PTHYICEVVTR-TQETGDINSYWLKP-IGYPLPAFSPGMHISITTPEGSIRQYSLVNGPDERESFIIGVKKEIQSRGGSRSMHEDVKVGTQLKVTLPRNGFPLVQTRKHPILVAGGIGITPILCMAQALDQQGSSYEIHYFARAFEHVPFQDRL----TALGDRLNVHLGLGPDETRAKLPDIME--IHNAQDVDVYTCGPQPMIETVSAVALAHGIAEESIRFEFFSKKNDVPVSDEEYEVEL-KKTGQIFTVSPGSTLLQACLDNDVRIEASCEQGVCGTCITPVVSGDLEHHDTYLSKKERESGKWIMPCVSRCKSKKIVLDL</Hsp_hseq>
+      <Hsp_midline>P   I   VT+ T+   DINSY L+P  G  LP F+ G HI ++ P G  R YSLVN   ER+ ++I V  +  SRGGSR +HE ++VG +L +  P N F LV+T  H +L AGGIGITPI  M Q L + GS++E+HY  R  + V ++  L       G R ++HL    +E   K  D+        QD   Y CGP+ M++   A      +  E +RFE F        +D+ + V L +++GQ FTV PG T+L+  L N +    SC QGVCGTC T V+ G+ +H D  LS +++ S   ++ C S  KS ++VLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>sp|G8FRC6.1|</Hit_id>
+  <Hit_def>RecName: Full=Tert-butanol monooxygenase / tert-amyl alcohol desaturase reductase subunit [Aquincola tertiaricarbonis]</Hit_def>
+  <Hit_accession>G8FRC6</Hit_accession>
+  <Hit_len>337</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>208.379</Hsp_bit-score>
+      <Hsp_score>529</Hsp_score>
+      <Hsp_evalue>6.62225e-64</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>11</Hsp_hit-from>
+      <Hsp_hit-to>337</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>127</Hsp_identity>
+      <Hsp_positive>179</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>332</Hsp_align-len>
+      <Hsp_qseq>PVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALT----GEPAD---DV----FTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>PKTALNLRVRQITYQGIGINAYEFVREDGGELEEFTAGAHVDLYFRDGRVRQYSLCNDPAERRRYLIAVLRDDNGRGGSIAIHERVHTQRLVAVGHPRNNFPLIEGAPHQVLLAGGIGITPLKAMVHRLERMGADYTLHYCAKSSAHAAFQEELAPMAAK--GRVIMHFDGGNPAKGLDIAALLRRYEPGWQLYYCGPPGFMEACTRACTHWPAEAVHFEYFVGAPVLPDDGVPQDIGSDALALGFQIKIA-STGTVLTVPNDKSIAQVLGEHGIEVPTSCQSGLCGTCKVRYLAGDVEHRDYLLSAE--ARTQFLTTCVSRSKGATLVLDL</Hsp_hseq>
+      <Hsp_midline>P + +++ V QIT     IN+YE   E G  L EFTAGAH+ +   +G  R YSL N   ER RY+I V  D N RGGS  +HE++   + +++  P NNF L+E APH VL AGGIGITP+ +M+ RL  +G+ + LHY  +     A+++EL   AA+   R  +H D     K LD+A  + +       Y CGP   ++A   A    P+E V FE+F  A      G P D   D     F + +A  +G   TV    +I + L ++GI    SC  G+CGTC+ + L G+ +HRD++LS E  A    +  C S SK   LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>sp|O54037.1|</Hit_id>
+  <Hit_def>RecName: Full=Vanillate O-demethylase oxidoreductase; AltName: Full=Vanillate degradation ferredoxin-like protein [Pseudomonas putida]</Hit_def>
+  <Hit_accession>O54037</Hit_accession>
+  <Hit_len>315</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>205.682</Hsp_bit-score>
+      <Hsp_score>522</Hsp_score>
+      <Hsp_evalue>4.64006e-63</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>315</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>134</Hsp_identity>
+      <Hsp_positive>177</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>320</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQ-AYKAATADLPSER-VRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPD-HRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>IDAVVVSRNDEAQDICSFELAAVDGSLL-RFSAGAHIDVHLPEGQVRQYSLCNHPEERHRYLIGVLKDPASRGGSRSLHEQIHNGARLRISAPRNLFPLAQGARRSLLFAGGIGITPILCMAEQL-AASADFELHYCARSSERAAFIERMRGAA--FADRLFVHFDEQPETA-LDIAQVLANPQADVHLYVCGPGGFMQHVLESAKAQGWQEACLHREYFAAAPVDTQGDGSFSVQL-NSTGQVFEVPADQSVVHVLEQHGIAIAMSCEQGICGTCLTRVLSGTPEASRPVFLTEQEQALNDQFTPCCSRSKTPLLVLDL</Hsp_hseq>
+      <Hsp_midline>ID  V      A+DI S+EL    G +L  F+AGAHI V LP G  R YSL N   ER RY+I V  D  SRGGSR LHEQ+  G RL I  P N F L + A  S+LFAGGIGITPI  M ++L    + +ELHY  R  +  A+ + +  AA     R  +H DE+ +   LD+A  +A    D   Y CGP   +Q   ++A A    E  +  E+F AA      D  F+V L   +GQ F V    +++  L Q+GI+   SC QG+CGTC T+VL G P+  R   L+++++A N     CCS SK+P LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>sp|O05617.1|</Hit_id>
+  <Hit_def>RecName: Full=Vanillate O-demethylase oxidoreductase; AltName: Full=Vanillate degradation ferredoxin-like protein [Pseudomonas sp. HR199]</Hit_def>
+  <Hit_accession>O05617</Hit_accession>
+  <Hit_len>317</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>205.297</Hsp_bit-score>
+      <Hsp_score>521</Hsp_score>
+      <Hsp_evalue>6.93634e-63</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>317</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>128</Hsp_identity>
+      <Hsp_positive>167</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>319</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAY--KAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>IEVIISAMRLVAQDIISLEFVRADGGLLPPVEAGAHVDVHLPGGLIRQYSLWNQPGAQSHYCIGVLKDPASRGGSKAVHENLRVGMRVQISEPRNLFPLEEGVERSLLFAGGIGITPILCMAQELAAREQDFELHYCARSTDRAAFVEWLKVCDFADHVRF--HFDNGPDQQKLNAAALLAAEAEGTHLYVCGPGGFMGHVLDTAKEQGWADNRLHREYFAAAPNVSADDGSFEVRI-HSTGQVLQVPADQTVSQVLDAAGIIVPVSCEQGICGTCITRVVDGEPDHRDFFLTDAEKAKNDQFTPCCSRAKSACLVLDL</Hsp_hseq>
+      <Hsp_midline>I++ ++ +  VA+DI S E     G +LP   AGAH+ V LP G+ R YSL N  G +  Y I V  D  SRGGS+ +HE LRVG R+ I  P N F L E    S+LFAGGIGITPI  M Q L      +ELHY  R  D  A+ + L+        RF  H D   D + L+ A  +A   + +  Y CGP   +      A        R+  E+F AA      D  F V +   +GQ   V    T+ + L   GI    SC QG+CGTC T+V++GEPDHRD+ L+D +KA N     CCS +KS  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>sp|P33164.3|</Hit_id>
+  <Hit_def>RecName: Full=Phthalate dioxygenase reductase; Short=PDR [Burkholderia cepacia]</Hit_def>
+  <Hit_accession>P33164</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>204.912</Hsp_bit-score>
+      <Hsp_score>520</Hsp_score>
+      <Hsp_evalue>9.40368e-63</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>322</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>122</Hsp_identity>
+      <Hsp_positive>174</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>327</Hsp_align-len>
+      <Hsp_qseq>MTNPVST--IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELG-STWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>MTTPQEDGFLRLKIASKEKIARDIWSFELTDPQGAPLPPFEAGANLTVAVPNGSRRTYSLCNDSQERNRYVIAVKRDSNGRGGSISFIDDTSEGDAVEVSLPRNEFPLDKRAKSFILVAGGIGITPMLSMARQLRAEGLRSFRLYYLTRDPEGTAFFDEL--TSDEWRSDVKIHHDHGDPTKAFDFWSVFEKSKPAQHVYCCGPQALMDTVRDMTGHWPSGTVHFESFGATNTNARENTPFTVRLS-RSGTSFEIPANRSILEVLRDANVRVPSSCESGTCGSCKTALCSGEADHRDMVLRDDEKGTQ--IMVCVSRAKSAELVLDL</Hsp_hseq>
+      <Hsp_midline>MT P     + + +    ++A+DI S+EL    G  LP F AGA++ V++PNG +R+YSL N   ER+RYVI V  D N RGGS    +    G  + +  P N F L + A   +L AGGIGITP+ SM ++LR  G  ++ L+Y  R  +  A+  EL   + E  +   +H D     K  D      ++      YCCGP+A++   +  T   PS  V FE FGA  T    +  FTV L+ RSG  F +    +ILE L    +    SC  G CG+C+T +  GE DHRD VL D++K +   +++C S +KS  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>sp|P94680.1|</Hit_id>
+  <Hit_def>RecName: Full=Toluene-4-sulfonate monooxygenase system reductase subunit TsaB1; AltName: Full=TS methylmonooxygenase system, reductase B; AltName: Full=Toluenesulfonate methyl-monooxygenase reductase component TsaB1 [Comamonas testosteroni]</Hit_def>
+  <Hit_accession>P94680</Hit_accession>
+  <Hit_len>317</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>204.142</Hsp_bit-score>
+      <Hsp_score>518</Hsp_score>
+      <Hsp_evalue>1.80848e-62</Hsp_evalue>
+      <Hsp_query-from>24</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>21</Hsp_hit-from>
+      <Hsp_hit-to>317</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>125</Hsp_identity>
+      <Hsp_positive>171</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>303</Hsp_align-len>
+      <Hsp_qseq>SYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGE--RDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>ALELRHANGQPLPGASAGAHIDLALPNGLVRQYSLVNATGQATMDCYQVAVGWDANSRGGSVWIHEKLKVGQALRVTHRATCSEMAPEHRRVLLLAGGIGVTPIYAMAQACAQQGVDVELWASARSAPRLAYLEELK---ALLGQRLHLHADDEQGGP-MNLTERLATQRWDAV-YACGPAPMLDALTAATAHWAPGSVRMERFKGAEQPASERQPFELVL-QRAGLSTTVDAHESVLDAMERVGVDFPWSCREGICGTCEAPVLEGEVQHLDYVLSPEERAEQRRMMVCVSRCGGGRLVLDI</Hsp_hseq>
+      <Hsp_midline>+ ELR   G  LP  +AGAHI ++LPNG+ R YSLVN  G+   D Y + V  D NSRGGS ++HE+L+VGQ L +   A    +       +L AGGIG+TPI++M Q   + G   EL  + R    +AY +EL+   A  G R HLH D+E  G  ++L   +A    D++ Y CGP  ML A  AATA      VR E F  A         F +VL +R+G   TV+   ++L+ + + G+   +SC +G+CGTCE  VLEGE  H D+VLS E++A    M++C S     RLVLDI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>sp|Q05182.1|</Hit_id>
+  <Hit_def>RecName: Full=Phthalate 4,5-dioxygenase oxygenase reductase subunit [Pseudomonas putida]</Hit_def>
+  <Hit_accession>Q05182</Hit_accession>
+  <Hit_len>324</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>198.364</Hsp_bit-score>
+      <Hsp_score>503</Hsp_score>
+      <Hsp_evalue>4.19718e-60</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>14</Hsp_hit-from>
+      <Hsp_hit-to>324</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>116</Hsp_identity>
+      <Hsp_positive>169</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>MTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGST---WELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>LKVIAKTEIAQGIFRFELAHPQGMLLPAFTAGAHLRVRVPNGSIRNYSLSNDPQERERYVIAVKRDANGRGGSVSMADDIEAGDLLPVATPQNEFELIENARQFIFVAGGIGITPILSMMRHLK--ASTDLPFKLYYCTRNPELTAFRDELLGAEFANTVVIHHDFGNRADA--YDFWPVFDKPSSGTHVYCCGPRPLMDSVLDMTGHWPPGSIHFESFGVDQSRFAENRPFSVTLG-RSGIDLEIPVDRSILEVLRDNGIRAPSSCESGTCGSCRTRLIEGDVEHRDMVLREDEQ--HDQIMICVSRARNDVLVLDL</Hsp_hseq>
+      <Hsp_midline>+ V   T +A+ I  +EL    G++LP FTAGAH+ V +PNG  R+YSL N   ER+RYVI V  D N RGGS  + + +  G  L +  P N F L+E A   +  AGGIGITPI SM++ L+   ST   ++L+Y  R  +  A+R EL  A        H      AD    D      +    +  YCCGP  ++ +    T   P   + FE FG   +    +  F+V L  RSG +  +    +ILE L  NGI    SC  G CG+C T+++EG+ +HRD VL ++++  +  ++IC S +++  LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>sp|C0HMM0.1|</Hit_id>
+  <Hit_def>RecName: Full=PDR-type reductase PbdB; AltName: Full=4-methoxybenzoate reductase (O-demethylating) [Rhodococcus jostii RHA1]</Hit_def>
+  <Hit_accession>C0HMM0</Hit_accession>
+  <Hit_len>323</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.052</Hsp_bit-score>
+      <Hsp_score>497</Hsp_score>
+      <Hsp_evalue>2.94723e-59</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>323</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>129</Hsp_identity>
+      <Hsp_positive>176</Hsp_positive>
+      <Hsp_gaps>14</Hsp_gaps>
+      <Hsp_align-len>328</Hsp_align-len>
+      <Hsp_qseq>NPVST-----IDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPA-DDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>NPVSSGAPANAALQVVAKEVVAESVVALTLRHPDGRRLPDWAPGAHIDLLLPNGLTRQYSLCGDRWDAYSYRVGVLREPAGRGGSAYVHDVLAEGDLVGVGGPRNNFPLVP-APRYLFIAGGIGITPLLPMVRQAELMGIDWQLLYGGRTRTSMAFRDEL----AAYGDRVSVVPRDEQ--GHLDLSAHLAAEAADAKVYVCGPGPLLAAVENCCTDWPVGTLRTERFVPKDNGVPLRDEPFEVELAR-SGLAVTVTPGASVLDAVQAAGVDVLSSCREGTCGTCETTVLAGAPDHRDSVLDDEERSAGDCMLICVSRSCSDRLVLDL</Hsp_hseq>
+      <Hsp_midline>NPVS+       + V     VA+ + +  LR   G  LP++  GAHI + LPNG+ R YSL   + +   Y + V  +   RGGS Y+H+ L  G  + +  P NNF LV  AP  +  AGGIGITP+  M+++   +G  W+L Y  R +  +A+R EL    A  G R  +   +E     LDL+  +A    D+  Y CGP  +L A +    D P   +R E F     G P  D+ F V LAR SG   TV PG ++L+ +   G+    SC +G CGTCET VL G PDHRD VL DE++++   MLIC S S S RLVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>sp|C0HMM4.1|</Hit_id>
+  <Hit_def>RecName: Full=Vanillate O-demethylase oxidoreductase; AltName: Full=Vanillate degradation ferredoxin-like protein [Rhodococcus jostii RHA1]</Hit_def>
+  <Hit_accession>C0HMM4</Hit_accession>
+  <Hit_len>319</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>186.808</Hsp_bit-score>
+      <Hsp_score>473</Hsp_score>
+      <Hsp_evalue>1.00162e-55</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>319</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>111</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>6</Hsp_gaps>
+      <Hsp_align-len>321</Hsp_align-len>
+      <Hsp_qseq>PVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>PEPVRELELTSKTTGADGVVVLEFRDPSGAALPAWTPGAHIDLVLTPELTRQYSLCGDPADTGTWRVAVLREAMGRGGSQFVHDKLSEGDHVTVRGPRNHFEL-EPSPRYVFVAGGIGITPILTMAHAAENAGADWTLVYGGRSRSSMAFADAL---AERFGDRVVVHPEDEH--GLIDLPGLLGDVRENTLVYCCGPAPLLDAVTGHCDSWPSGTLHIERFAAKDLEEPVRAEGFEVELRLSGKTVTVAPEQSILQAVTAAGVQVLSSCEEGTCGTCETAVLGGTVDHRDSLLTADEQAANDTMMICVSRASCPRLTLEL</Hsp_hseq>
+      <Hsp_midline>P    ++ +T  T  A  +   E R   G  LP +T GAHI + L   + R YSL     +   + + V  +   RGGS+++H++L  G  +++  P N+F L E +P  V  AGGIGITPI +M       G+ W L Y  R +  +A+   L   A   G R  +H ++E     +DL G +    ++++ YCCGP  +L A        PS  +  E F A    EP       V  R SG+  TV P  +IL+ +   G+    SC +G CGTCET VL G  DHRD +L+ +++A+N TM+IC S +  PRL L++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>sp|D0C9N8.1|</Hit_id>
+  <Hit_def>RecName: Full=Carnitine monooxygenase reductase subunit; AltName: Full=Carnitine monooxygenase beta subunit [Acinetobacter baumannii ATCC 19606 = CIP 70.34 = JCM 6841]</Hit_def>
+  <Hit_accession>D0C9N8</Hit_accession>
+  <Hit_len>318</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>183.726</Hsp_bit-score>
+      <Hsp_score>465</Hsp_score>
+      <Hsp_evalue>1.40496e-54</Hsp_evalue>
+      <Hsp_query-from>11</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>11</Hsp_hit-from>
+      <Hsp_hit-to>318</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>110</Hsp_identity>
+      <Hsp_positive>165</Hsp_positive>
+      <Hsp_gaps>12</Hsp_gaps>
+      <Hsp_align-len>317</Hsp_align-len>
+      <Hsp_qseq>TVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATAD--LPSERVRFEHFGAALTGEPAD-DVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>VVTRVEQLTPLIKRFTFKRQDGQNFPRFSGGSHIIVKMNEQLSNAYSLMSCTQDLSTYQVCVRKDVEGKGGSVFMHDQCNEGCEIQISEPKNLFPLAETGNKHILIAGGIGITPFLPQMDELAARGAEYELHYAYRSPEHAALLDELTQKHAG-----HVFSYVDSEGSMLNLDELISSQPKGTHVYVCGPKPMIDAVIDCCNKHRYRDEYIHWEQFASTV---PEDGEAFTVVLA-KSNQEIEVQSNQTILQAIETLNIDVECLCREGVCGTCETAILEGEAEHFDQYLSDAEKASQKSMMICVSRAKGKKLVLDL</Hsp_hseq>
+      <Hsp_midline> VT++ ++   I  +  + + G   P F+ G+HI V +   +  +YSL++   +   Y + V  D   +GGS ++H+Q   G  + I  P N F L ET    +L AGGIGITP    +  L   G+ +ELHYA R  +  A   EL Q  A      H+    +++G  L+L   ++   + +  Y CGP+ M+ A            E + +E F + +   P D + FTVVLA +S QE  V+   TIL+ +    I     C +GVCGTCET +LEGE +H D  LSD +KAS  +M+IC S +K  +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>sp|F0KFI7.1|</Hit_id>
+  <Hit_def>RecName: Full=Carnitine monooxygenase reductase subunit; AltName: Full=Carnitine monooxygenase beta subunit [Acinetobacter pittii PHEA-2]</Hit_def>
+  <Hit_accession>F0KFI7</Hit_accession>
+  <Hit_len>304</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>182.956</Hsp_bit-score>
+      <Hsp_score>463</Hsp_score>
+      <Hsp_evalue>2.02852e-54</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>304</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>110</Hsp_identity>
+      <Hsp_positive>160</Hsp_positive>
+      <Hsp_gaps>12</Hsp_gaps>
+      <Hsp_align-len>306</Hsp_align-len>
+      <Hsp_qseq>INSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATAD--LPSERVRFEHFGAALTGEPAD-DVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>IKRFTFKRQDGQNFPRFSGGSHIIVKMNEQISNAYSLMSCTQDLSTYQVCVRKDVEGKGGSVFMHDQCNEGCEIQISEPKNLFPLAETGNKHILIAGGIGITPFLPQMDELAARGADFELHYAYRSPEHAALLDELKQKHAK-----HVFSYVDSEGCSLKLDELISSQPKGTHVYVCGPKPMIDAVIDCCNKHRYRDEYIHWEQFASTV---PEDGEAFTVVLA-KSNQEIEVQSNQTILQAIETLNIDVECLCREGVCGTCETAILEGEADHFDQYLSDAEKASQKSMMICVSRAKGKKLVLDL</Hsp_hseq>
+      <Hsp_midline>I  +  + + G   P F+ G+HI V +   I  +YSL++   +   Y + V  D   +GGS ++H+Q   G  + I  P N F L ET    +L AGGIGITP    +  L   G+ +ELHYA R  +  A   EL+Q  A+     H+    +++G  L L   ++   + +  Y CGP+ M+ A            E + +E F + +   P D + FTVVLA +S QE  V+   TIL+ +    I     C +GVCGTCET +LEGE DH D  LSD +KAS  +M+IC S +K  +LVLD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>sp|Q44257.2|</Hit_id>
+  <Hit_def>RecName: Full=3-chlorobenzoate-3,4-dioxygenase reductase subunit [Comamonas testosteroni]</Hit_def>
+  <Hit_accession>Q44257</Hit_accession>
+  <Hit_len>315</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>181.8</Hsp_bit-score>
+      <Hsp_score>460</Hsp_score>
+      <Hsp_evalue>6.05568e-54</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>315</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>159</Hsp_positive>
+      <Hsp_gaps>11</Hsp_gaps>
+      <Hsp_align-len>318</Hsp_align-len>
+      <Hsp_qseq>TIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TYSVRVISRSHLSKDIVQVELEESSQRPLPDYEPGSHVDIYVQDDLVRQYSLVKASDAQASYQIAFKVKRDQGSATELMCELLRVGATTRISAPRNAFALDPQARETVLICGGIGITPMVHMAMTLVKAKRPWSMHIASRDGDELDLLGPL-------GSCSEISRYISSQGDRLPIRDLAERAPANAHLYFCGPEGMLQEFLAATQHRDPATVHYEQFQAAPS---TGNEFTVNLAR-SGAQYVVREGETILDVLRNAGHHVTSSCRQGICGMCETTLISGVPDHRDRLLTDSEKASGRTMLICCSRALSPELTLDL</Hsp_hseq>
+      <Hsp_midline>T  + V   + ++KDI   EL       LP++  G+H+ + + + + R YSLV     +  Y I   + R+    +  + E LRVG    I  P N FAL   A  +VL  GGIGITP+  M   L +    W +H A R  D +     L       G+   +     + G  L +     +A  ++  Y CGPE MLQ + AAT       V +E F AA +     + FTV LAR SG ++ V  G TIL+ L   G     SC QG+CG CET ++ G PDHRD +L+D +KAS  TMLICCS + SP L LD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>sp|A4XXY8.1|</Hit_id>
+  <Hit_def>RecName: Full=Heme-dependent oxidative N-demethylase beta subunit; Short=HODM beta subunit [Ectopseudomonas mendocina ymp]</Hit_def>
+  <Hit_accession>A4XXY8</Hit_accession>
+  <Hit_len>309</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>178.718</Hsp_bit-score>
+      <Hsp_score>452</Hsp_score>
+      <Hsp_evalue>9.99094e-53</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>324</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>309</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>118</Hsp_identity>
+      <Hsp_positive>168</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>321</Hsp_align-len>
+      <Hsp_qseq>STIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAY--KAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI</Hsp_qseq>
+      <Hsp_hseq>TLLDVRVAAIRELTPVIREYSFEALAST-LPGFSAGSHVQLHLPNGRRNAYSLLSDPADTRQYRIAVRQQDASRGGSRYLHQHLKVGDRLRLSPPANLFPLHGEAQKHILVAAGIGITPFLAYSQELLRRGADFELHYAYRAGSSDAYVDELRQ---QLGPRLHEYLSGQ---RRLDLASLLQGRTLGTHVYACGPQSLLLDLQEQASAQGWSPRRVHWEAFAAAEPGQP----FRVELA-RSGQQLEVAADESLLEALEAAGVEVPNLCRGGVCGQCQTPWLKGDVEHRDHFLSANER--TSSLMPCVSRGCGSPILLDL</Hsp_hseq>
+      <Hsp_midline>+ +D+ V  I  +   I  Y         LP F+AG+H+ + LPNG + +YSL++   +  +Y I V     SRGGSRYLH+ L+VG RL + PPAN F L   A   +L A GIGITP  +  Q L   G+ +ELHYA R     AY  EL Q   + G R H +L  +   + LDLA  +      +  Y CGP+++L     +A+       RV +E F AA  G+P    F V LA RSGQ+  V    ++LE L   G+     C  GVCG C+T  L+G+ +HRD  LS  ++   S+++ C S      ++LD+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>sp|W7MSJ7.1|</Hit_id>
+  <Hit_def>RecName: Full=Reductase FVEG_12641; AltName: Full=Fusarium detoxification of benzoxazolinone cluster 2 protein FVEG_12641; Short=FDB2 cluster protein FVEG_12641 [Fusarium verticillioides 7600]</Hit_def>
+  <Hit_accession>W7MSJ7</Hit_accession>
+  <Hit_len>561</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>116.316</Hsp_bit-score>
+      <Hsp_score>290</Hsp_score>
+      <Hsp_evalue>8.70775e-28</Hsp_evalue>
+      <Hsp_query-from>24</Hsp_query-from>
+      <Hsp_query-to>304</Hsp_query-to>
+      <Hsp_hit-from>258</Hsp_hit-from>
+      <Hsp_hit-to>543</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>83</Hsp_identity>
+      <Hsp_positive>141</Hsp_positive>
+      <Hsp_gaps>25</Hsp_gaps>
+      <Hsp_align-len>296</Hsp_align-len>
+      <Hsp_qseq>SYELRPEPGVILPEFT--AGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPAN-----NFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIF----YCCGPEAMLQAYKAATADL--PSERVRFEHFGAALTGEPADDVFTVVLARRSGQE--FTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKAS</Hsp_qseq>
+      <Hsp_hseq>TFALKEPLTIVNPAFDPYAFAQVTFGRETKFERSYSIVD--GDIYKFSLGVSLDRQSRGGSAYLHNELKIGDQIEMSPGSNPGAMENDAKCDESLTRVLIVGGIGITAFLPSMRDWESKGLPYHLHYAIRSLEEAAFLDQLPKDKTTLYIR--------SEGQRLDISGAIPKPNHDGAYNARIFSCGPSGMMKECETVAKELGYPDHMLHFEDFGSGGGGDLGEPFEVEVDEPDSNRHETMTVPPNKTLLDVLNDAGFDVLYSCKSGACGACKVELCEGKVDYKSTALLGKEKGK</Hsp_hseq>
+      <Hsp_midline>++ L+    ++ P F   A A +        +RSYS+V+  G+  ++ + V+LDR SRGGS YLH +L++G ++ + P +N     N A  + +   VL  GGIGIT     ++     G  + LHYA R  +  A+  +L +       R        ++G+ LD++G + +   D  +    + CGP  M++  +    +L  P   + FE FG+   G+  +     V    S +    TV P  T+L+ L   G    YSC  G CG C+ ++ EG+ D++   L  ++K  </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>sp|B6V6V6.1|</Hit_id>
+  <Hit_def>RecName: Full=3-ketosteroid-9-alpha-monooxygenase, ferredoxin reductase component; AltName: Full=3-ketosteroid-9-alpha-hydroxylase, ferredoxin reductase component; Short=KSH; AltName: Full=Androsta-1,4-diene-3,17-dione 9-alpha-hydroxylase; AltName: Full=Rieske-type oxygenase; Short=RO [Rhodococcus rhodochrous]</Hit_def>
+  <Hit_accession>B6V6V6</Hit_accession>
+  <Hit_len>351</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>87.4261</Hsp_bit-score>
+      <Hsp_score>215</Hsp_score>
+      <Hsp_evalue>2.973e-18</Hsp_evalue>
+      <Hsp_query-from>52</Hsp_query-from>
+      <Hsp_query-to>311</Hsp_query-to>
+      <Hsp_hit-from>62</Hsp_hit-from>
+      <Hsp_hit-to>338</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>81</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>23</Hsp_gaps>
+      <Hsp_align-len>280</Hsp_align-len>
+      <Hsp_qseq>IQRSYSLVNPQGERDRYVITVNLDRNSRG-GSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQR-LRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHL-HLDEEADG-KFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAA--TADLPSERVRFEHFGAALTGEP-ADDVFTVVLARRSGQEFTVEPGM-------------TILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLIC</Hsp_qseq>
+      <Hsp_hseq>VARCYSLASSPFTDDAPKVTVK--RTSDGYGSNWLCDNIATGQTLEVLPPAGVFTPKSLDHDFLLFGAGSGITPVISILKSALTQGGGKVVLVYANRDEKSVIFAEELRALAEKYPTRLTVVHWLESVQGLPTADQLAAIAAPYESYEAFMCGPGPFMDTVHQALNTVGMPRARVHAEVFNS-LSGDPFADQAPVEVSDEDAADAATVEVELDGEVHKLSWPRKQTLVDIMLAKGIDVPYSCQEGECGSCACTVLEGKVEMENCDVLDPEDIEAGYILGC</Hsp_hseq>
+      <Hsp_midline>+ R YSL +     D   +TV   R S G GS +L + +  GQ L ++PPA  F         +LF  G GITP+ S+++  L + G    L YA R +  V + +EL   A +   R  + H  E   G    D    +A   +    + CGP   +     A  T  +P  RV  E F + L+G+P AD     V    +    TVE  +             T+++ +L  GI   YSC +G CG+C   VLEG+ +  +  + D +      +L C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>23</Hit_num>
+  <Hit_id>sp|Q8GAZ4.1|</Hit_id>
+  <Hit_def>RecName: Full=Flavohemoprotein; AltName: Full=Flavohemoglobin; AltName: Full=Hemoglobin-like protein; AltName: Full=Nitric oxide dioxygenase; Short=NO oxygenase; Short=NOD [Burkholderia sp. TH2]</Hit_def>
+  <Hit_accession>Q8GAZ4</Hit_accession>
+  <Hit_len>393</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>83.9593</Hsp_bit-score>
+      <Hsp_score>206</Hsp_score>
+      <Hsp_evalue>5.91863e-17</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>228</Hsp_query-to>
+      <Hsp_hit-from>158</Hsp_hit-from>
+      <Hsp_hit-to>389</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>72</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>19</Hsp_gaps>
+      <Hsp_align-len>235</Hsp_align-len>
+      <Hsp_qseq>MTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSL---PNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAG--ARFHL-----HLDE--EADGKFLDLAGPVAQ--AGQDSIFYCCGPEAMLQAYK--AATADLPSERVRFEHFGAA</Hsp_qseq>
+      <Hsp_hseq>FVVARKVKESDEITSFYLRPADGGELLEFHPGQYIGLKLIVDGEEIRRNYSLSAAANGRE-YRISVKREPNGKA-SNYLHDSVNEGATLDLLTPSGDFTLEHNDKPLVLISGGVGITPTLAMLNAALQTSRPIHFIHATRHGGVHAFRDHIDELAARHPQLKRFYVYEKPRHDDEAHHAEG-YIDEARLIEWLPATRDVDVYFLGPKSFMQAVKRHLKTIGVPEKQSRYEFFGPA</Hsp_hseq>
+      <Hsp_midline>  V +  + + +I S+ LRP  G  L EF  G +IG+ L      I+R+YSL      R+ Y I+V  + N +  S YLH+ +  G  L ++ P+ +F L       VL +GG+GITP  +M+    +        +A R     A+R  +++ AA      RF++     H DE   A+G ++D A  +    A +D   Y  GP++ +QA K    T  +P ++ R+E FG A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>24</Hit_num>
+  <Hit_id>sp|P9WJ92.1|</Hit_id>
+  <Hit_def>RecName: Full=3-ketosteroid-9-alpha-monooxygenase, ferredoxin reductase component; AltName: Full=3-ketosteroid-9-alpha-hydroxylase, ferredoxin reductase component; Short=KSH; AltName: Full=Androsta-1,4-diene-3,17-dione 9-alpha-hydroxylase; AltName: Full=Rieske-type oxygenase; Short=RO [Mycobacterium tuberculosis CDC1551] &gt;sp|P9WJ93.1| RecName: Full=3-ketosteroid-9-alpha-monooxygenase, ferredoxin reductase component; AltName: Full=3-ketosteroid-9-alpha-hydroxylase, ferredoxin reductase component; Short=KSH; AltName: Full=Androsta-1,4-diene-3,17-dione 9-alpha-hydroxylase; AltName: Full=Rieske-type oxygenase; Short=RO [Mycobacterium tuberculosis H37Rv]</Hit_def>
+  <Hit_accession>P9WJ92</Hit_accession>
+  <Hit_len>358</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>81.2629</Hsp_bit-score>
+      <Hsp_score>199</Hsp_score>
+      <Hsp_evalue>4.19706e-16</Hsp_evalue>
+      <Hsp_query-from>52</Hsp_query-from>
+      <Hsp_query-to>289</Hsp_query-to>
+      <Hsp_hit-from>70</Hsp_hit-from>
+      <Hsp_hit-to>321</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>75</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>26</Hsp_gaps>
+      <Hsp_align-len>258</Hsp_align-len>
+      <Hsp_qseq>IQRSYSLVNPQGERDRYVITVNLDRNSRG-GSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQR-LRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFH-LHLDEEADG-----KFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADL--PSERVRFE--------HFGAALTGEPADDVFTVVLARRSGQEFTVEPGMT--ILETLLQNGISRNYSCTQGVCGTCETKVLEGE</Hsp_qseq>
+      <Hsp_hseq>VARCYSLCSSPYTDDALAVTVK--RTADGYASNWLCDHAQVGMRIHVLAPSGNFVPTTLDADFLLLAAGSGITPIMSICKSALAEGGGQVTLLYANRDDRSVIFGDALRELAAKYPDRLTVLHWLESLQGLPSASALAKLVAPYT----DRPVFICGPGPFMQAARDALAALKVPAQQVHIEVFKSLESDPFAAVKVDDSGDEAPATAVVELDGQTHTVSWPRTAKLLDVLLAAGLDAPFSCREGHCGACACTLRAGK</Hsp_hseq>
+      <Hsp_midline>+ R YSL +     D   +TV   R + G  S +L +  +VG R+ ++ P+ NF         +L A G GITPI S+ +  L E G    L YA R    V +   L + AA+   R   LH  E   G         L  P      D   + CGP   +QA + A A L  P+++V  E         F A    +  D+     +    GQ  TV    T  +L+ LL  G+   +SC +G CG C   +  G+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>25</Hit_num>
+  <Hit_id>sp|Q59MV9.1|</Hit_id>
+  <Hit_def>RecName: Full=Flavohemoprotein; AltName: Full=Flavohemoglobin; AltName: Full=Hemoglobin-like protein; AltName: Full=Nitric oxide dioxygenase; Short=NO oxygenase; Short=NOD [Candida albicans SC5314]</Hit_def>
+  <Hit_accession>Q59MV9</Hit_accession>
+  <Hit_len>398</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>75.0998</Hsp_bit-score>
+      <Hsp_score>183</Hsp_score>
+      <Hsp_evalue>7.03644e-14</Hsp_evalue>
+      <Hsp_query-from>9</Hsp_query-from>
+      <Hsp_query-to>226</Hsp_query-to>
+      <Hsp_hit-from>160</Hsp_hit-from>
+      <Hsp_hit-to>394</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>73</Hsp_identity>
+      <Hsp_positive>110</Hsp_positive>
+      <Hsp_gaps>31</Hsp_gaps>
+      <Hsp_align-len>242</Hsp_align-len>
+      <Hsp_qseq>DMTVTQITRVAKDINSYELRP--EPGVILPEFTAGAHIGV--SLPNG---IQRSYSLVNPQGERDRYVITVNLDRNSRGG--SRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLF-AGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARF----HLHLDEEADGKF-LDLAGPVAQAGQDSIF-------YCCGPEAMLQAYKA--ATADLPSERVRFEHFG</Hsp_qseq>
+      <Hsp_hseq>DFKVTRIVQECKDVKSVYFTPVDKDLLPLPKPERGQYLCFRWKLPGEEFEISREYS-VSEFPKENEYRISV---RHVPGGKISGYIHNNLKVGDILKVAPPAGNFVYDPATDKELIFVAGGIGITPLLSMIERALEEGKNVKLLYSNRSAETRAFGNLFKEYKSKFGDKFQAIEYFSEDNNTDDKIVIDKAFNRKLTTDDLDFIAPEHDVYLVGPREFMKDIKEHLGKKNVP---VKLEYFG</Hsp_hseq>
+      <Hsp_midline>D  VT+I +  KD+ S    P  +  + LP+   G ++     LP     I R YS V+   + + Y I+V   R+  GG  S Y+H  L+VG  L + PPA NF         ++F AGGIGITP+ SMI+R  E G   +L Y+ R  +  A+    ++  ++ G +F    +   D   D K  +D A        D  F       Y  GP   ++  K      ++P   V+ E+FG</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>26</Hit_num>
+  <Hit_id>sp|Q9I0H4.1|</Hit_id>
+  <Hit_def>RecName: Full=Flavohemoprotein; AltName: Full=Flavohemoglobin; AltName: Full=Hemoglobin-like protein; AltName: Full=Nitric oxide dioxygenase; Short=NO oxygenase; Short=NOD [Pseudomonas aeruginosa PAO1]</Hit_def>
+  <Hit_accession>Q9I0H4</Hit_accession>
+  <Hit_len>393</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.633</Hsp_bit-score>
+      <Hsp_score>174</Hsp_score>
+      <Hsp_evalue>1.11935e-12</Hsp_evalue>
+      <Hsp_query-from>19</Hsp_query-from>
+      <Hsp_query-to>228</Hsp_query-to>
+      <Hsp_hit-from>167</Hsp_hit-from>
+      <Hsp_hit-to>388</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>64</Hsp_identity>
+      <Hsp_positive>99</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>224</Hsp_align-len>
+      <Hsp_qseq>AKDINSYELRPEPGVILPEFTAGAHIGVSLP---NGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLH-LDEEADGKFLDLAGPVAQAG--------QDSIFYCCGPEAMLQAYKAATADL--PSERVRFEHFGAA</Hsp_qseq>
+      <Hsp_hseq>SEEITSFYLEPVDGQPLLAFQPGQYIGLRLDIDGEEVRRNYSLSAASNGRE-YRISVKREAGGRV-SNYLHDRVAEGDELDLFPPAGDFVLRDSDKPLVLITAGVGITPALAMLQEALPQARPIRFIHCARHGGVHAFRDWIEDVSAQHEQVEHFFCYSEPRAGDSADAEGLLSREKLADWLPQERDLDAYFLGPRPFMAQVKRHLADLGVPSQQCHYEFFGPA</Hsp_hseq>
+      <Hsp_midline>+++I S+ L P  G  L  F  G +IG+ L      ++R+YSL      R+ Y I+V  +   R  S YLH+++  G  L + PPA +F L ++    VL   G+GITP  +M+Q            +  R     A+R  +E  +A+     H     E   G   D  G +++          +D   Y  GP   +   K   ADL  PS++  +E FG A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>27</Hit_num>
+  <Hit_id>sp|Q92ZP8.1|</Hit_id>
+  <Hit_def>RecName: Full=Stachydrine N-demethylase reductase subunit Stc4 [Sinorhizobium meliloti 1021]</Hit_def>
+  <Hit_accession>Q92ZP8</Hit_accession>
+  <Hit_len>353</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>69.707</Hsp_bit-score>
+      <Hsp_score>169</Hsp_score>
+      <Hsp_evalue>3.49171e-12</Hsp_evalue>
+      <Hsp_query-from>49</Hsp_query-from>
+      <Hsp_query-to>313</Hsp_query-to>
+      <Hsp_hit-from>56</Hsp_hit-from>
+      <Hsp_hit-to>343</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>76</Hsp_identity>
+      <Hsp_positive>123</Hsp_positive>
+      <Hsp_gaps>31</Hsp_gaps>
+      <Hsp_align-len>292</Hsp_align-len>
+      <Hsp_qseq>PNG-IQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLF-AGGIGITPIWSMIQRLRELGSTWELHY--ACRGKDFVAYRQELEQAAAEAGARFHLHLDEEAD---------GKFLDLA-GPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEP--ADDVFTVVLARR----------SGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDH-RDWVLSDEKKASNSTMLICCS</Hsp_qseq>
+      <Hsp_hseq>PGGPLYRTYTISSAPSRPTALTITVKAQDGSTG-TRWMLDNLHKGMRIRAIGPAGKFSIVHHPADKYLFISAGSGITPMVAMTTWLYDSGREPDVVFINCARRPSEIILRDRMELMASRIVGIDLKWVVEEPDPFRSWTGYRGMFNQIMLGLMAQDYLEREVFCCGPEPFMRAVREALAGLGYDMSRYHQ--ESFTAEPGHAEDVPEDVIPDEQNHAEIAFALSGVTTRCSETDTILAAAKAAGLVIPSGCSMGICGTCKVRKTEGQVHMVHNGGITDE-DVEDGYILACCS</Hsp_hseq>
+      <Hsp_midline>P G + R+Y++ +         ITV     S G +R++ + L  G R+  + PA  F++V       LF + G GITP+ +M   L + G   ++ +    R    +  R  +E  A+         + EE D         G F  +  G +AQ   +   +CCGPE  ++A + A A L  +  R+     + T EP  A+DV   V+             SG         TIL      G+     C+ G+CGTC+ +  EG+     +  ++DE    +  +L CCS</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>28</Hit_num>
+  <Hit_id>sp|Q88PP0.1|</Hit_id>
+  <Hit_def>RecName: Full=Flavohemoprotein; AltName: Full=Flavohemoglobin; AltName: Full=Hemoglobin-like protein; AltName: Full=Nitric oxide dioxygenase; Short=NO oxygenase; Short=NOD [Pseudomonas putida KT2440]</Hit_def>
+  <Hit_accession>Q88PP0</Hit_accession>
+  <Hit_len>392</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>68.9366</Hsp_bit-score>
+      <Hsp_score>167</Hsp_score>
+      <Hsp_evalue>7.01155e-12</Hsp_evalue>
+      <Hsp_query-from>19</Hsp_query-from>
+      <Hsp_query-to>228</Hsp_query-to>
+      <Hsp_hit-from>167</Hsp_hit-from>
+      <Hsp_hit-to>388</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>68</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>20</Hsp_gaps>
+      <Hsp_align-len>226</Hsp_align-len>
+      <Hsp_qseq>AKDINSYELRPEPGVILPEFTAGAHIGVSLP-NGIQ--RSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHY--ACRGKDFVAYRQELEQAAAEAG--ARFHLHLDEE----ADGKFL---DLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADL--PSERVRFEHFGAA</Hsp_qseq>
+      <Hsp_hseq>SSEIVSFYFAPVDGMPVLKAEPGQYIGLKLDIDGAEQRRNYSL-SALCDGKEYRISVKREAGGKV-SNYLHDELKVGDTLQLFPPAGDFTLAASDKPLVLISGGVGITPTLAMLQ--AALQTRREVHFIHCARNGAVHAFRDWIDGLAARHPQLKRFYCYAEPEGGAAADAVGLLSEDLLAEWLPQERDVDAYFLGPKGFMAAVKRQLKGLGVPEQQSRYEFFGPA</Hsp_hseq>
+      <Hsp_midline>+ +I S+   P  G+ + +   G +IG+ L  +G +  R+YSL +   +   Y I+V  +   +  S YLH++L+VG  L + PPA +F L  +    VL +GG+GITP  +M+Q    L +  E+H+    R     A+R  ++  AA      RF+ + + E    AD   L   DL        +D   Y  GP+  + A K     L  P ++ R+E FG A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>29</Hit_num>
+  <Hit_id>sp|A0R525.1|</Hit_id>
+  <Hit_def>RecName: Full=3-ketosteroid-9-alpha-monooxygenase, ferredoxin reductase component; AltName: Full=3-ketosteroid-9-alpha-hydroxylase, ferredoxin reductase component; Short=KSH; AltName: Full=Androsta-1,4-diene-3,17-dione 9-alpha-hydroxylase; AltName: Full=Rieske-type oxygenase; Short=RO [Mycolicibacterium smegmatis MC2 155]</Hit_def>
+  <Hit_accession>A0R525</Hit_accession>
+  <Hit_len>353</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>65.855</Hsp_bit-score>
+      <Hsp_score>159</Hsp_score>
+      <Hsp_evalue>7.10702e-11</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>289</Hsp_query-to>
+      <Hsp_hit-from>22</Hsp_hit-from>
+      <Hsp_hit-to>316</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>81</Hsp_identity>
+      <Hsp_positive>123</Hsp_positive>
+      <Hsp_gaps>37</Hsp_gaps>
+      <Hsp_align-len>310</Hsp_align-len>
+      <Hsp_qseq>TNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRG-GSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQR-LRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHL-HLDEEADG-----KFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAA--TADLPSERVRFEHFGA------ALTGEPADD------VFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGE</Hsp_qseq>
+      <Hsp_hseq>TSDARSLVFTVPEGAEIAAD----RLRYSPGQFLTLRVPSDRTG-----SVARCYSLSSSPTTDDRLTVTVK--RTADGYASNWLCDNAHAGMRIHVLAPSGTFVPKDLDTDFLLLAAGSGITPMMAICKSALAEGTGNVVLIYANRDENSVIFAGALRELAAKYPDRLTVVHWLETVQGLPTAAGLGALAKPFA--GREA--FICGPGPFMTAAEDALRAAGTPDDHIHIEVFKSLESDPFAAVVIPEDDGDDQGPATAVVTLDGTTHEIRWPRSAKLLDVLLDKGLDAPFSCREGHCGACAVLKKSGE</Hsp_hseq>
+      <Hsp_midline>T+   ++  TV +   +A D     LR  PG  L         G      + R YSL +     DR  +TV   R + G  S +L +    G R+ ++ P+  F   +     +L A G GITP+ ++ +  L E      L YA R ++ V +   L + AA+   R  + H  E   G         LA P A  G+++  + CGP   + A + A   A  P + +  E F +      A    P DD         VV    +  E        +L+ LL  G+   +SC +G CG C      GE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>30</Hit_num>
+  <Hit_id>sp|Q9RYR5.1|</Hit_id>
+  <Hit_def>RecName: Full=Flavohemoprotein; AltName: Full=Flavohemoglobin; AltName: Full=Hemoglobin-like protein; AltName: Full=Nitric oxide dioxygenase; Short=NO oxygenase; Short=NOD [Deinococcus radiodurans R1 = ATCC 13939 = DSM 20539]</Hit_def>
+  <Hit_accession>Q9RYR5</Hit_accession>
+  <Hit_len>403</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>65.0846</Hsp_bit-score>
+      <Hsp_score>157</Hsp_score>
+      <Hsp_evalue>1.59756e-10</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>233</Hsp_query-to>
+      <Hsp_hit-from>169</Hsp_hit-from>
+      <Hsp_hit-to>399</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>104</Hsp_positive>
+      <Hsp_gaps>29</Hsp_gaps>
+      <Hsp_align-len>236</Hsp_align-len>
+      <Hsp_qseq>INSYELRPEPGVILPEFTAGAHIGVSLPNGIQ-----RSYSLVNPQGERDRYVITVNLDRNSRGG--SRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHY--ACRGKDFVAYRQELEQAAA------------EAGARFHLHLDEEADGKF-LDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADL--PSERVRFEHFGAALTGEP</Hsp_qseq>
+      <Hsp_hseq>ITSFVLEPVGGGALPAYQPGQYLSLKVKVPGQERWQIRQYSLSDAPSP-DHYRISV---KREGGGLVSEYLHGAVQEGDELLVHVPAGDFVLQQSERPVVLISAGVGITPMLAMVQTLAQAGSQRPVTFIHAAQNGSVHAFRDDVARLTHEYPHFRKVVFYDEAGPDDQLGTHHDVAGRLSLDAVRGALPAGEAE-FYYCGPAGFAGAVEAILDDLQVPAERRFTETFGPSQSFAP</Hsp_hseq>
+      <Hsp_midline>I S+ L P  G  LP +  G ++ + +    Q     R YSL +     D Y I+V   +   GG  S YLH  ++ G  L +  PA +F L ++    VL + G+GITP+ +M+Q L + GS   + +  A +     A+R ++ +               EAG    L    +  G+  LD       AG+   FY CGP     A +A   DL  P+ER   E FG + +  P</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>31</Hit_num>
+  <Hit_id>sp|Q03331.3|</Hit_id>
+  <Hit_def>RecName: Full=Flavohemoprotein; AltName: Full=Flavohemoglobin; AltName: Full=Hemoglobin-like protein; AltName: Full=Nitric oxide dioxygenase; Short=NO oxygenase; Short=NOD [Pichia norvegensis]</Hit_def>
+  <Hit_accession>Q03331</Hit_accession>
+  <Hit_len>390</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>58.9214</Hsp_bit-score>
+      <Hsp_score>141</Hsp_score>
+      <Hsp_evalue>1.35946e-08</Hsp_evalue>
+      <Hsp_query-from>9</Hsp_query-from>
+      <Hsp_query-to>226</Hsp_query-to>
+      <Hsp_hit-from>162</Hsp_hit-from>
+      <Hsp_hit-to>384</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>57</Hsp_identity>
+      <Hsp_positive>97</Hsp_positive>
+      <Hsp_gaps>13</Hsp_gaps>
+      <Hsp_align-len>227</Hsp_align-len>
+      <Hsp_qseq>DMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIG----VSLPN--GIQ-RSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPAN--NFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFG</Hsp_qseq>
+      <Hsp_hseq>DFRVTKLVKEAEDVTSVYLTPVDGFKLKPIIPGEYISFRWDIHNPDITDIQPREYSISQDVKE-NEYRISV---RDIGIVSDYINKKLQVGDIVPVHAPVGTMKYDSISKKGKVAVLAGGIGITPMIPIIEHALKDGKDVELYYSNRSYQSEPFREFFSNLEKENNGKFKLNNYISAENQKLQVKDLEHINPDEYDVYLLGPVAYMHEFKTYLVGKGVSDLKMEFFG</Hsp_hseq>
+      <Hsp_midline>D  VT++ + A+D+ S  L P  G  L     G +I     +  P+   IQ R YS+     E + Y I+V   R+    S Y++++L+VG  + +  P     +  +       + AGGIGITP+  +I+   + G   EL+Y+ R      +R+       E   +F L+    A+ + L +         +   Y  GP A +  +K          ++ E FG</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>32</Hit_num>
+  <Hit_id>sp|Q9URY5.1|</Hit_id>
+  <Hit_def>RecName: Full=Flavohemoprotein; AltName: Full=Flavohemoglobin; AltName: Full=Hemoglobin-like protein; AltName: Full=Nitric oxide dioxygenase; Short=NO oxygenase; Short=NOD [Schizosaccharomyces pombe 972h-]</Hit_def>
+  <Hit_accession>Q9URY5</Hit_accession>
+  <Hit_len>427</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>56.9954</Hsp_bit-score>
+      <Hsp_score>136</Hsp_score>
+      <Hsp_evalue>6.4164e-08</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>159</Hsp_query-to>
+      <Hsp_hit-from>180</Hsp_hit-from>
+      <Hsp_hit-to>341</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>48</Hsp_identity>
+      <Hsp_positive>78</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>IDMTVTQITRVAKDINSYELRP-EPGVILPEFTAGAHIGV-----SLPNGIQRSYSLVNPQGE-RDRYVITVNLDRNSRGG--SRYLHEQLRVGQRLSIVPPANNFALVETAPHS----VLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQ</Hsp_qseq>
+      <Hsp_hseq>VEFKVTELINESSDVKSVYLGPKDPAFRISHAHPGQYVSVLWEIPGLSHKTLREYSLSNRVDTCRNQFRISV---RRVAGGVVSNFVHDNLKVGDIVGVSPPAGNFVYKRSEENVNRPLLCFAGGIGITPLIPIIETALLDGRKVNFCYSSRNYVSRPFKQWLEQ</Hsp_hseq>
+      <Hsp_midline>++  VT++   + D+ S  L P +P   +     G ++ V      L +   R YSL N     R+++ I+V   R   GG  S ++H+ L+VG  + + PPA NF    +  +     + FAGGIGITP+  +I+     G      Y+ R      ++Q LEQ</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>33</Hit_num>
+  <Hit_id>sp|P0DPQ8.1|</Hit_id>
+  <Hit_def>RecName: Full=Aromatic O-demethylase, reductase subunit; AltName: Full=NADH--hemoprotein reductase [Amycolatopsis sp. ATCC 39116]</Hit_def>
+  <Hit_accession>P0DPQ8</Hit_accession>
+  <Hit_len>334</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>55.4546</Hsp_bit-score>
+      <Hsp_score>132</Hsp_score>
+      <Hsp_evalue>1.65326e-07</Hsp_evalue>
+      <Hsp_query-from>246</Hsp_query-from>
+      <Hsp_query-to>305</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>70</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>28</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>63</Hsp_align-len>
+      <Hsp_qseq>SGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDH---RDWVLSDEKKASN</Hsp_qseq>
+      <Hsp_hseq>GGRRVDCEPGQTLLEAFLRGGVWMPNSCNQGTCGTCKLQVLSGEVDHGGAPEDTLSAEERASG</Hsp_hseq>
+      <Hsp_midline> G+    EPG T+LE  L+ G+    SC QG CGTC+ +VL GE DH    +  LS E++AS </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>34</Hit_num>
+  <Hit_id>sp|P0CP14.1|</Hit_id>
+  <Hit_def>RecName: Full=NADH-cytochrome b5 reductase 1; AltName: Full=Microsomal cytochrome b reductase [Cryptococcus deneoformans JEC21] &gt;sp|P0CP15.1| RecName: Full=NADH-cytochrome b5 reductase 1; AltName: Full=Microsomal cytochrome b reductase [Cryptococcus deneoformans B-3501A]</Hit_def>
+  <Hit_accession>P0CP14</Hit_accession>
+  <Hit_len>294</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>54.299</Hsp_bit-score>
+      <Hsp_score>129</Hsp_score>
+      <Hsp_evalue>3.58155e-07</Hsp_evalue>
+      <Hsp_query-from>41</Hsp_query-from>
+      <Hsp_query-to>215</Hsp_query-to>
+      <Hsp_hit-from>80</Hsp_hit-from>
+      <Hsp_hit-to>276</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>55</Hsp_identity>
+      <Hsp_positive>90</Hsp_positive>
+      <Hsp_gaps>28</Hsp_gaps>
+      <Hsp_align-len>200</Hsp_align-len>
+      <Hsp_qseq>GAHIGVSLP-NGIQ--RSYSLVNPQGERDRYVITVNLDRNSRGG-SRYLHEQLRVGQRLSIVPPANNFALV-ETAPHSVLFAGGIGITPIWSMIQ-RLRELGSTWELH--YACRGKDFVAYRQELEQAAAEAGARFHLH--LDEEADG----------KFLDLAGP-----VAQAGQDSIFYCCGPEAMLQAYKAATADL</Hsp_qseq>
+      <Hsp_hseq>GQHISVAAEINGKQVVRSYTPTTLDDDKGHFDLVVK--TYEKGNISRYL-SLLTIGQEIKVKGPKGKFVYTPNMAPHLVMIAGGTGITPMYQIIKSSIKTPGDKTRLSLIYANIQEDDILLKKEIDELQAKSNGRFDVKYVLNNPPEGWTGGVGFVTKEMIEEAMPSSGVGSANHGEGHKVLMCGPPPMITAMKGHLAQI</Hsp_hseq>
+      <Hsp_midline>G HI V+   NG Q  RSY+      ++  + + V      +G  SRYL   L +GQ + +  P   F      APH V+ AGG GITP++ +I+  ++  G    L   YA   +D +  ++E+++  A++  RF +   L+   +G          + ++ A P      A  G+      CGP  M+ A K   A +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>35</Hit_num>
+  <Hit_id>sp|P75824.3|</Hit_id>
+  <Hit_def>RecName: Full=NADH oxidoreductase HCR [Escherichia coli K-12]</Hit_def>
+  <Hit_accession>P75824</Hit_accession>
+  <Hit_len>322</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>54.299</Hsp_bit-score>
+      <Hsp_score>129</Hsp_score>
+      <Hsp_evalue>4.02955e-07</Hsp_evalue>
+      <Hsp_query-from>38</Hsp_query-from>
+      <Hsp_query-to>289</Hsp_query-to>
+      <Hsp_hit-from>37</Hsp_hit-from>
+      <Hsp_hit-to>289</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>65</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>13</Hsp_gaps>
+      <Hsp_align-len>259</Hsp_align-len>
+      <Hsp_qseq>FTAGAHIGVSLPNGIQ--RSYSLVNPQGERDRYVITVNLDRNSRG-GSRYLHEQLRVGQRLSIVPPANNFALVETAPHS-VLFAGGIGITPIWSMIQRLRELGSTWELH--YACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDV-FTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGE</Hsp_qseq>
+      <Hsp_hseq>YRAGQYALVSVRNSAETLRAYTISSTPGVSE--YITLTVRRIDDGVGSQWLTRDVKRGDYLWLSDAMGEFTCDDKAEDKFLLLAAGCGVTPIMSMRRWLAKNRPQADVRVIYNVRTPQDVIFADEWRNYPVTLVAENNVTEGFIAGRLTRELLAGVPDLASRTVM-TCGPAPYMDWVEQEVKALGVTRFFKEKFFTPVAEAATSGLKFTKL---QPAREFYAPVGTTLLEALESNNVPVVAACRAGVCGCCKTKVVSGE</Hsp_hseq>
+      <Hsp_midline>+ AG +  VS+ N  +  R+Y++ +  G  +   IT+ + R   G GS++L   ++ G  L +      F   + A    +L A G G+TPI SM + L +     ++   Y  R    V +  E         A  ++     A     +L   V      ++   CGP   +   +     L   R   E F   +       + FT +   +  +EF    G T+LE L  N +    +C  GVCG C+TKV+ GE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>36</Hit_num>
+  <Hit_id>sp|P68641.2|</Hit_id>
+  <Hit_def>RecName: Full=CDP-6-deoxy-L-threo-D-glycero-4-hexulose-3-dehydrase reductase; AltName: Full=CDP-6-deoxy-delta-3,4-glucoseen reductase; Short=E3 [Yersinia pestis]</Hit_def>
+  <Hit_accession>P68641</Hit_accession>
+  <Hit_len>329</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>53.5286</Hsp_bit-score>
+      <Hsp_score>127</Hsp_score>
+      <Hsp_evalue>8.55138e-07</Hsp_evalue>
+      <Hsp_query-from>246</Hsp_query-from>
+      <Hsp_query-to>317</Hsp_query-to>
+      <Hsp_hit-from>10</Hsp_hit-from>
+      <Hsp_hit-to>81</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>72</Hsp_align-len>
+      <Hsp_qseq>SGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKS</Hsp_qseq>
+      <Hsp_hseq>SGIIFTSDGTSTILDAALDSNIHIEYSCKDGTCGSCKAILISGEVDSAENTFLTEEDVAKGAILTCCSKAKS</Hsp_hseq>
+      <Hsp_midline>SG  FT +   TIL+  L + I   YSC  G CG+C+  ++ GE D  +     E+  +   +L CCS +KS</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>37</Hit_num>
+  <Hit_id>sp|Q66DP5.3|</Hit_id>
+  <Hit_def>RecName: Full=CDP-6-deoxy-L-threo-D-glycero-4-hexulose-3-dehydrase reductase; AltName: Full=CDP-6-deoxy-delta-3,4-glucoseen reductase; Short=E3 [Yersinia pseudotuberculosis IP 32953]</Hit_def>
+  <Hit_accession>Q66DP5</Hit_accession>
+  <Hit_len>329</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>53.1434</Hsp_bit-score>
+      <Hsp_score>126</Hsp_score>
+      <Hsp_evalue>8.62926e-07</Hsp_evalue>
+      <Hsp_query-from>246</Hsp_query-from>
+      <Hsp_query-to>317</Hsp_query-to>
+      <Hsp_hit-from>10</Hsp_hit-from>
+      <Hsp_hit-to>81</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>72</Hsp_align-len>
+      <Hsp_qseq>SGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKS</Hsp_qseq>
+      <Hsp_hseq>SGIIFTSDGTSTILDAALDSNIHIEYSCKDGTCGSCKAILISGEVDSAENTFLTEEDVAKGAILTCCSKAKS</Hsp_hseq>
+      <Hsp_midline>SG  FT +   TIL+  L + I   YSC  G CG+C+  ++ GE D  +     E+  +   +L CCS +KS</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>38</Hit_num>
+  <Hit_id>sp|Q3C1D2.1|</Hit_id>
+  <Hit_def>RecName: Full=Terephthalate 1,2-dioxygenase, reductase component 2; AltName: Full=TER dioxygenase system; Short=TERDOS; AltName: Full=TPADO reductase component [Comamonas sp.]</Hit_def>
+  <Hit_accession>Q3C1D2</Hit_accession>
+  <Hit_len>336</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>46.2098</Hsp_bit-score>
+      <Hsp_score>108</Hsp_score>
+      <Hsp_evalue>0.000172077</Hsp_evalue>
+      <Hsp_query-from>250</Hsp_query-from>
+      <Hsp_query-to>320</Hsp_query-to>
+      <Hsp_hit-from>14</Hsp_hit-from>
+      <Hsp_hit-to>85</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>23</Hsp_identity>
+      <Hsp_positive>36</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>72</Hsp_align-len>
+      <Hsp_qseq>FTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGE-PDHRDWVLSDEKKASNSTMLICCSLSKSPRL</Hsp_qseq>
+      <Hsp_hseq>FPCAPGQSVLDAALQAGIELPYSCRKGSCGNCASTLLDGNIASFNGMAVRNELCASEQVLLCGCTAASDIRI</Hsp_hseq>
+      <Hsp_midline>F   PG ++L+  LQ GI   YSC +G CG C + +L+G         + +E  AS   +L  C+ +   R+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>39</Hit_num>
+  <Hit_id>sp|P21394.1|</Hit_id>
+  <Hit_def>RecName: Full=Xylene/toluene monooxygenase electron transfer component XylA; Includes: RecName: Full=Ferredoxin; Includes: RecName: Full=Ferredoxin--NAD(+) reductase [Pseudomonas putida]</Hit_def>
+  <Hit_accession>P21394</Hit_accession>
+  <Hit_len>350</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>44.669</Hsp_bit-score>
+      <Hsp_score>104</Hsp_score>
+      <Hsp_evalue>0.000674234</Hsp_evalue>
+      <Hsp_query-from>239</Hsp_query-from>
+      <Hsp_query-to>288</Hsp_query-to>
+      <Hsp_hit-from>18</Hsp_hit-from>
+      <Hsp_hit-to>67</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>21</Hsp_identity>
+      <Hsp_positive>29</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>50</Hsp_align-len>
+      <Hsp_qseq>TVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEG</Hsp_qseq>
+      <Hsp_hseq>STVSVRGQGFQFKVPRGQTILESALHQGIAFPHDCKVGSCGTCKYKLISG</Hsp_hseq>
+      <Hsp_midline>+ V  R  G +F V  G TILE+ L  GI+  + C  G CGTC+ K++ G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>40</Hit_num>
+  <Hit_id>sp|Q3C1E0.1|</Hit_id>
+  <Hit_def>RecName: Full=Terephthalate 1,2-dioxygenase, reductase component 1; Short=TPADO reductase component; AltName: Full=TER dioxygenase system; Short=TERDOS [Comamonas sp.]</Hit_def>
+  <Hit_accession>Q3C1E0</Hit_accession>
+  <Hit_len>336</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>44.2838</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>0.000702421</Hsp_evalue>
+      <Hsp_query-from>250</Hsp_query-from>
+      <Hsp_query-to>320</Hsp_query-to>
+      <Hsp_hit-from>14</Hsp_hit-from>
+      <Hsp_hit-to>85</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>21</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>72</Hsp_align-len>
+      <Hsp_qseq>FTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLIC-CSLSKSPRL</Hsp_qseq>
+      <Hsp_hseq>FPCAPGQSVLDAALQAGIELPYSCRKGSCGNCASALLDGNITSFNGMAVRSELCTSEQVLLCGCTAASDIRI</Hsp_hseq>
+      <Hsp_midline>F   PG ++L+  LQ GI   YSC +G CG C + +L+G     + +    +  ++  +L+C C+ +   R+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>41</Hit_num>
+  <Hit_id>sp|P39866.1|</Hit_id>
+  <Hit_def>RecName: Full=Nitrate reductase [NADH] 2; Short=NR-2 [Phaseolus vulgaris]</Hit_def>
+  <Hit_accession>P39866</Hit_accession>
+  <Hit_len>890</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>44.669</Hsp_bit-score>
+      <Hsp_score>104</Hsp_score>
+      <Hsp_evalue>0.000920369</Hsp_evalue>
+      <Hsp_query-from>82</Hsp_query-from>
+      <Hsp_query-to>206</Hsp_query-to>
+      <Hsp_hit-from>722</Hsp_hit-from>
+      <Hsp_hit-to>869</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>45</Hsp_identity>
+      <Hsp_positive>67</Hsp_positive>
+      <Hsp_gaps>25</Hsp_gaps>
+      <Hsp_align-len>149</Hsp_align-len>
+      <Hsp_qseq>SRYLHEQLRVGQRLSIVPPAN--------NFAL---VETAPHSVLFAGGIGITPIWSMIQR-LRELGSTWELH--YACRGKDFVAYRQELEQAAAEAGARFHL-HLDEEADGKFLDLAGPVA---------QAGQDSIFYCCGPEAMLQ</Hsp_qseq>
+      <Hsp_hseq>SQYL-ESLSIGSMLDVKGPLGHIEYTGRGNFTVNGKSRFAKRLAMLAGGTGITPIYQVAQAILKDPEDLTEMHVVYANRTEDDILLREELDTWAKEHCERFKVWYVVETAKEGWGYGVGFITEAIMREHLPEASSDSLAMTCGPPPMIQ</Hsp_hseq>
+      <Hsp_midline>S+YL E L +G  L +  P          NF +      A    + AGG GITPI+ + Q  L++     E+H  YA R +D +  R+EL+  A E   RF + ++ E A   +    G +          +A  DS+   CGP  M+Q</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>488044</Statistics_db-num>
+      <Statistics_db-len>186244593</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>

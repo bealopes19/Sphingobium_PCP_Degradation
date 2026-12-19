@@ -1,0 +1,18 @@
+acessão,descrição,organismo,identidade_%,cobertura_%,evalue,bitscore,classe
+AGJ94018,"2,3,5,6-tetrachlorobenzoquinone reductase",Sphingobium chlorophenolicum,99.4,100.0,0.0,666.0,homologia significativa
+AAS20422,"2,3,5,6-tetrachlorobenzoquinone reductase",Sphingobium sp. UG30,91.4,100.0,0.0,615.1,homologia significativa
+MIX2107377,PDR/VanB family oxidoreductase,Tardibacter sp.,87.3,100.0,0.0,598.6,homologia significativa
+WP_326914784,PDR/VanB family oxidoreductase,Sphingopyxis chilensis,64.0,100.0,2.3718e-147,429.1,homologia significativa
+WP_036523958,PDR/VanB family oxidoreductase,Novosphingobium,63.3,100.0,1.64773e-142,416.8,homologia significativa
+HKY21371,PDR/VanB family oxidoreductase,Vicinamibacterales bacterium,55.6,98.8,6.30799e-121,362.1,homologia significativa
+MID3426875,PDR/VanB family oxidoreductase,Paraburkholderia sp. GW821-FHT02A12,54.6,100.0,2.41037e-118,355.5,homologia significativa
+HVL56563,PDR/VanB family oxidoreductase,Burkholderiaceae bacterium,54.1,98.8,3.55517e-110,334.7,homologia significativa
+MHZ8388002,PDR/VanB family oxidoreductase,Alphaproteobacteria bacterium,53.0,98.5,2.01964e-109,332.8,homologia significativa
+MCS6920938,PDR/VanB family oxidoreductase,Elioraea sp.,53.3,98.5,3.92721e-109,332.4,homologia significativa
+WP_143948578,PDR/VanB family oxidoreductase,Verticiella sediminum,52.7,98.1,7.47652e-109,331.3,homologia significativa
+MGD9951988,2Fe-2S iron-sulfur cluster-binding protein,Burkholderiales bacterium,53.1,99.4,7.60032e-108,328.6,homologia significativa
+Q52186,RecName: Full=Phenoxybenzoate dioxygenase subunit beta; AltName: Full=4-carboxydiphenyl ether;phenoxybenzoate dioxygenase subunit beta,Ectopseudomonas oleovorans,46.9,98.8,6.33256e-90,274.2,homologia significativa
+P76254,RecName: Full=Carnitine monooxygenase reductase subunit; AltName: Full=Carnitine monooxygenase beta subunit,Escherichia coli K-12,40.9,97.8,3.44198e-74,234.2,homologia significativa
+A7KS55,RecName: Full=Probable ortho-benzoquinone reductase; Short=o-benzoquinone reductase,Alcaligenes sp. NyZ215,38.6,98.5,9.10868e-73,231.1,homologia significativa
+P12580,RecName: Full=Vanillate O-demethylase oxidoreductase; AltName: Full=Vanillate degradation ferredoxin-like protein,Pseudomonas sp. ATCC19151,41.7,97.8,4.35563e-66,213.4,homologia significativa
+O24840,RecName: Full=Vanillate O-demethylase oxidoreductase; AltName: Full=Vanillate degradation ferredoxin-like protein,Acinetobacter baylyi ADP1,37.7,98.1,1.60294e-65,211.8,homologia significativa

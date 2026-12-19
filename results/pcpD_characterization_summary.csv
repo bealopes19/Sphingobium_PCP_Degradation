@@ -1,30 +1,22 @@
 campo,valor
-organismo,Sphingobium chlorophenolicum L-1
-estirpe (registo NCBI),ATCC 39723
-replicão (accession),U12290.2
-tipo de replicão,cromossoma/outro
-coordenadas CDS,1961..2935 (+)
-gene,pcpD
-GeneID NCBI,U12290.2
-locus_tag,None
-produto anotado (NCBI),PcpD
-EC (NCBI),n/d
-accession proteína (NCBI),AAA68938.2
-UniProt accession,Q47914
-UniProt estado,Reviewed
-EC (UniProt),1.1.1.404
-comprimento CDS (nt),975
-comprimento proteína (aa),324
-massa molecular (Da),35597.9
-pI,5.34
-GC CDS (%),63.8
-GC3 (%),84.6
-DNA traduz para proteína NCBI,True
-proteína NCBI == UniProt,True
-PDB (UniProt xref),n/d
-InterPro (UniProt xref),"IPR036010, IPR001041, IPR006058, IPR012675, IPR017927, IPR039261, IPR050415, IPR001433, IPR017938"
+organismo (NCBI Taxonomy),Sphingobium chlorophenolicum L-1
+estirpe (registo do clone),ATCC 39723
+estirpe (registo do genoma),n/d
+accession do clone | CDS,U12290.2:1961..2935
+replicão do genoma,n/d
+accession proteína (clone),AAA68938.2
+accession proteína (genoma),n/d
+UniProt (estado),Q47914 (Reviewed)
+produto (UniProt),"Tetrachlorobenzoquinone reductase {ECO:0000303|PubMed:12486067, ECO:0000303|PubMed:19325743, ECO:0000303|PubMed:23676275}"
+EC,1.1.1.404
+Rhea,RHEA:51888; RHEA:51890
+PDB (xref UniProt),n/d
+comprimento CDS (nt) | proteína (aa),975 | 324
+massa molecular (Da) | pI,35597.9 | 5.34
+GC CDS | GC3 | GC replicão (%),63.8 | 84.6 | 61.7
+"validação DNA↔proteína (NCBI, UniProt, GenBank)",True
 família/domínio (InterProScan),a preencher
-fold (PDB/modelo),a preencher
+"fold (PDB/modelo, confiança)",a preencher
 substrato,a preencher
-localização subcelular,a preencher
+localização subcelular (e evidência),a preencher
 evidência mais forte da função,a preencher (experimental / domínio / só similaridade)
