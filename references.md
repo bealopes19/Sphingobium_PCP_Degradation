@@ -35,12 +35,18 @@ https://doi.org/10.1093/gbe/evr137
 
 ## 4. Outras referências
 
-As referências adicionais serão acrescentadas
-à medida que forem realizadas as análises.
+Dai, M., Julie Bull Rogers, Warner, JR, & Copley, SD (2003). Uma etapa previamente desconhecida na degradação do pentaclorofenol em Sphingobium chlorophenolicum é catalisada pela tetraclorobenzoquinona redutase (PcpD).
+ Journal of Bacteriology , 185 (1), 302–310. 
+https://doi.org/10.1128/jb.185.1.302-310.2003
 
-Para cada artigo consultado serão registados os autores,
-o ano de publicação, o título, a revista científica
-e o DOI ou endereço eletrónico.
+Dai, M., & Copley, SD (2004). O rearranjo genômico melhora a degradação do pesticida antropogênico pentaclorofenol por Sphingobium chlorophenolicum ATCC 39723. 
+Applied and Environmental Microbiology , 70 (4), 2391–2397. https://doi.org/10.1128/aem.70.4.2391-2397.2004
+
+Yadid, I., Rudolph, J., Hlouchova, K., & Copley, SD (2013). Sequestro de um intermediário altamente reativo em uma via evolutiva para a degradação do pentaclorofenol. 
+Anais da Academia Nacional de Ciências , 110 (24). https://doi.org/10.1073/pnas.1214052110
+
+Chen, L., & Yang, J. (2008). Caracterização bioquímica da tetraclorobenzoquinona redutase envolvida na biodegradação do pentaclorofenol. 
+International Journal of Molecular Sciences , 9 (3), 198–212. https://doi.org/10.3390/ijms9030198
 
 ## 5. Utilização de inteligência artificial
 
