@@ -55,6 +55,7 @@ Ao longo do projeto serão utilizadas as seguintes ferramentas e bases de dados:
 | Python | Programação e automatização das análises |
 | Biopython | Manipulação e análise de sequências biológicas |
 | NCBI | Pesquisa e obtenção de sequências genéticas |
+|EMBL-EBI ENA | Pesquisa e obtenção de sequências genéticas alternativo|
 | BLAST | Comparação de sequências e identificação de homólogos |
 | UniProt | Consulta de informação sobre proteínas |
 | InterProScan | Identificação de famílias e domínios proteicos |
