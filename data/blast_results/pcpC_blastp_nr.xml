@@ -1,0 +1,2841 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.18.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>nr</BlastOutput_db>
+  <BlastOutput_query-ID>Query_7483881</BlastOutput_query-ID>
+  <BlastOutput_query-def>WP_013849830.1 tetrachloro-P-hydroquinone reductive dehalogenase PcpC [Sphingobium chlorophenolicum]</BlastOutput_query-def>
+  <BlastOutput_query-len>248</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>1e-05</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_7483881</Iteration_query-ID>
+  <Iteration_query-def>WP_013849830.1 tetrachloro-P-hydroquinone reductive dehalogenase PcpC [Sphingobium chlorophenolicum]</Iteration_query-def>
+  <Iteration_query-len>248</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>ref|WP_013849830.1|</Hit_id>
+  <Hit_def>tetrachloro-P-hydroquinone reductive dehalogenase PcpC [Sphingobium chlorophenolicum] &gt;sp|Q03520.3| RecName: Full=Tetrachloro-p-hydroquinone reductive dehalogenase; Short=TeCH reductive dehalogenase; AltName: Full=Tetrachlorohydroquinone dehalogenase; Short=TCHQ dehalogenase [Sphingobium chlorophenolicum] &gt;gb|AAM96673.1| tetrachloro-p-hydroquinone reductive dehalogenase [Sphingobium chlorophenolicum L-1] &gt;gb|AEG51607.1| Glutathione S-transferase domain protein [Sphingobium chlorophenolicum L-1] &gt;gb|KEQ51350.1| Tetrachloro-P-hydroquinone reductive dehalogenase [Sphingobium chlorophenolicum]</Hit_def>
+  <Hit_accession>WP_013849830</Hit_accession>
+  <Hit_len>248</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>516.153</Hsp_bit-score>
+      <Hsp_score>1328</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>248</Hsp_identity>
+      <Hsp_positive>248</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>248</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_hseq>
+      <Hsp_midline>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>ref|WP_218016631.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein, partial [Sphingobium chlorophenolicum]</Hit_def>
+  <Hit_accession>WP_218016631</Hit_accession>
+  <Hit_len>263</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>515.768</Hsp_bit-score>
+      <Hsp_score>1327</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>16</Hsp_hit-from>
+      <Hsp_hit-to>263</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>248</Hsp_identity>
+      <Hsp_positive>248</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>248</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_hseq>
+      <Hsp_midline>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>pir|A40625|</Hit_id>
+  <Hit_def>tetrachloro-p-hydroquinone reductive dehalogenase (EC 1.-.-.-) - Flavobacterium sp [Flavobacterium sp.]</Hit_def>
+  <Hit_accession>A40625</Hit_accession>
+  <Hit_len>248</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>511.531</Hsp_bit-score>
+      <Hsp_score>1316</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>245</Hsp_identity>
+      <Hsp_positive>246</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>248</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAANVGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDVHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_hseq>
+      <Hsp_midline>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAA +GKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELD HLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gb|AAL24440.1|</Hit_id>
+  <Hit_def>tetrachlorohydroquinone reductive dehalogenase [Sphingobium sp. UG30]</Hit_def>
+  <Hit_accession>AAL24440</Hit_accession>
+  <Hit_len>248</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>497.664</Hsp_bit-score>
+      <Hsp_score>1280</Hsp_score>
+      <Hsp_evalue>6.46652e-177</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>237</Hsp_identity>
+      <Hsp_positive>243</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>248</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MSEVSLYNYTMSICSMKTRLAMEEFGVDYNDKQVDIGFALENFEPDYVRLNERAVVPTLVVGDRVVTNSYNIVLEAAKLGNVGIPADPVENKAALDWFEKGDQVNFQVITYGHKGVPRGDELLIARRERAREYAEKYPELRSIYQAAHDRIVEHGNCAYDADVVAQAEIDLQARLDELDAHLADKPFIAGNTYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_hseq>
+      <Hsp_midline>M EVSLYNYTMSICSMKTRLAMEEFGVDY+DKQVDIGFALENFEPDYVRLNE+AVVPTLVVGDRVVTNSYNIVLEAAKLG VGIPADPVENKAALDWF+KGDQVNFQVITYGHKGVPRGDELLIARRERA+EYAEKYPELRSIYQAAHDRIVEHGNCAYDAD VAQAE+DLQ RLDELDAHLADKPFIAG+ YSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>ref|WP_036523909.1|</Hit_id>
+  <Hit_def>MULTISPECIES: tetrachloro-P-hydroquinone reductive dehalogenase PcpC [Novosphingobium] &gt;gb|EZP83943.1| Tetrachloro-P-hydroquinone reductive dehalogenase [Novosphingobium resinovorum]</Hit_def>
+  <Hit_accession>WP_036523909</Hit_accession>
+  <Hit_len>248</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>421.009</Hsp_bit-score>
+      <Hsp_score>1081</Hsp_score>
+      <Hsp_evalue>1.13972e-146</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>199</Hsp_identity>
+      <Hsp_positive>216</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>248</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MSKVELFNYTMSICSMKTRLAMEEFGVDYNDNQVDIGFALENFEPDYVRLNNKCVVPTLVVGDKVVTNSYNIVLEAAELASTGLPADPAARDTALVWFKKGDEVNFQVITYGHKGVPRGDDLLIARRARAKEYADKYPELRDIYLAAHDRIVEHGNCAYDAQTVADAEAGLAARLDELDVHMTDRTFIAGDEYSVADIMWTVLLARVEMLNMGAQISDRPSVLAYYQRMKARPSFEQARVMPNWKGGI</Hsp_hseq>
+      <Hsp_midline>M +V L+NYTMSICSMKTRLAMEEFGVDY+D QVDIGFALENFEPDYVRLN K VVPTLVVGD+VVTNSYNIVLEAA+L   G+PADP     AL WF+KGD+VNFQVITYGHKGVPRGD+LLIARR RAKEYA+KYPELR IY AAHDRIVEHGNCAYDA TVA AE  L  RLDELD H+ D+ FIAG  YS+ADIMWTVLLAR+EMLNM A IS+RP++LAYYQRMKAR SFE ARVMPNWKGGI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>ref|WP_066959614.1|</Hit_id>
+  <Hit_def>tetrachloro-P-hydroquinone reductive dehalogenase PcpC [Rhizorhabdus dicambivorans] &gt;gb|ATE63630.1| glutathione S-transferase family protein [Rhizorhabdus dicambivorans] &gt;gb|AWQ38077.1| glutathione S-transferase [Rhizorhabdus dicambivorans] &gt;gb|PCE42756.1| glutathione S-transferase family protein [Rhizorhabdus dicambivorans]</Hit_def>
+  <Hit_accession>WP_066959614</Hit_accession>
+  <Hit_len>248</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>410.994</Hsp_bit-score>
+      <Hsp_score>1055</Hsp_score>
+      <Hsp_evalue>1.18854e-142</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>195</Hsp_identity>
+      <Hsp_positive>212</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>248</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MTHLDLYNYTMSICSMKTRLAMEELGLDYQDRQVDIGFALENFEPDYVRLNNKCVVPTLVAGDKVVTNSYNIVLEAAQIAGKGLPADPAARETALDWFQKGDQVNFQVITYGRKGVPRGDELLIARRARALEYAEKYPDLRPIYQAAHDRIVEHGNCAYDAETVADAEAGLVARLDELDKHVQGRSFIAGDDYSVADIMWTVLLARVEMLELGGLISERPHLLAYYQRMKARPSFAAARVMPNWKGGI</Hsp_hseq>
+      <Hsp_midline>M  + LYNYTMSICSMKTRLAMEE G+DY D+QVDIGFALENFEPDYVRLN K VVPTLV GD+VVTNSYNIVLEAA++   G+PADP   + ALDWFQKGDQVNFQVITYG KGVPRGDELLIARR RA EYAEKYP+LR IYQAAHDRIVEHGNCAYDA+TVA AE  L  RLDELD H+  + FIAG +YS+ADIMWTVLLAR+EML +   ISERP+LLAYYQRMKAR SF  ARVMPNWKGGI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>ref|WP_176598100.1|</Hit_id>
+  <Hit_def>MULTISPECIES: glutathione S-transferase family protein [Sphingobium]</Hit_def>
+  <Hit_accession>WP_176598100</Hit_accession>
+  <Hit_len>222</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>399.053</Hsp_bit-score>
+      <Hsp_score>1024</Hsp_score>
+      <Hsp_evalue>2.36865e-138</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>203</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>203</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>190</Hsp_identity>
+      <Hsp_positive>199</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>203</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVL</Hsp_qseq>
+      <Hsp_hseq>MSEVSLYNYTMSICSMKTRLAMEEFGVDYNDKQVDIGFALENFEPDYVRLNERAVVPTLVVGDRVVTNSYNIVLEAAKLGQAGIPSDPVENKAALDWFKKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYADKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEIDLQARLDELDAHLADKPFIAGNIYSIADIMWTVV</Hsp_hseq>
+      <Hsp_midline>M EVSLYNYTMSICSMKTRLAMEEFGVDY+DKQVDIGFALENFEPDYVRLNE+AVVPTLVVGDRVVTNSYNIVLEAAKLG+ GIP+DPVENKAALDWF+KGDQVNFQVITYGHKGVPRGDELLIARRERAKEYA+KYPELRSIYQAAHDRIVEHGNCAYDADTVAQAE+DLQ RLDELDAHLADKPFIAG+ YSIADIMWTV+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>gb|MBJ7437756.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Sphingopyxis sp.]</Hit_def>
+  <Hit_accession>MBJ7437756</Hit_accession>
+  <Hit_len>248</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>381.333</Hsp_bit-score>
+      <Hsp_score>978</Hsp_score>
+      <Hsp_evalue>5.21107e-131</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>188</Hsp_identity>
+      <Hsp_positive>218</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>248</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MPEIDLFNYTMSICSMKTRLAMDEFGIVYNDKQIDIGFALENFEPDYVRLNSKCVVPTLVVGDAIVTDSYNIILEAARLASMGLPSNPAARQFALDWFKKGDEVNFQVITYGRKGVPRGDELLIARRERTKEYAAKYPQLRTIYLAAYERIVEHGNRAYDTATTAAAEADLAARLDELDAHLAERPVIAGDEYSVADIVWTVLLARIEMLHLTALINDRRNVLAYYQRMKARPSFERARVMPNWKGGI</Hsp_hseq>
+      <Hsp_midline>MPE+ L+NYTMSICSMKTRLAM+EFG+ Y+DKQ+DIGFALENFEPDYVRLN K VVPTLVVGD +VT+SYNI+LEAA+L  +G+P++P   + ALDWF+KGD+VNFQVITYG KGVPRGDELLIARRER KEYA KYP+LR+IY AA++RIVEHGN AYD  T A AE DL  RLDELDAHLA++P IAG  YS+ADI+WTVLLARIEML++TA I++R N+LAYYQRMKAR SFE ARVMPNWKGGI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>tpg|HUY17934.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Binataceae bacterium (SeqCode)]</Hit_def>
+  <Hit_accession>HUY17934</Hit_accession>
+  <Hit_len>249</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>233.032</Hsp_bit-score>
+      <Hsp_score>593</Hsp_score>
+      <Hsp_evalue>2.14729e-72</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>249</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>124</Hsp_identity>
+      <Hsp_positive>154</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>249</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER-PNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MAETTLYHFMMSVCSMKTRLGLAEMEVPYQSREVDIGFKLENFEPWYVKLNPRAVVPTLQDDSTVVTDSAKILRYAASKWRPAMLGDGAHRNRVEDWVRSGDGVNLQVITYAFNGVPRGPELLEARLARSLEYQVKYPELADVYRAVHQRILNHKSSAAAKPDVAKALAALDATLGRLDADLERAPFIGGESYSIADVIWTVILARLILLKRPEVAPERFSHVKSYYDRMTKRPSFATAKVMPVWVGGI</Hsp_hseq>
+      <Hsp_midline>M E +LY++ MS+CSMKTRL + E  V Y  ++VDIGF LENFEP YV+LN +AVVPTL     VVT+S  I+  AA   +  +  D        DW + GD VN QVITY   GVPRG ELL AR  R+ EY  KYPEL  +Y+A H RI+ H + A     VA+A   L   L  LDA L   PFI G +YSIAD++WTV+LAR+ +L       ER  ++ +YY RM  R SF TA+VMP W GGI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>gb|MID3426856.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Paraburkholderia sp. GW821-FHT02A12]</Hit_def>
+  <Hit_accession>MID3426856</Hit_accession>
+  <Hit_len>248</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>218.394</Hsp_bit-score>
+      <Hsp_score>555</Hsp_score>
+      <Hsp_evalue>9.21671e-67</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>110</Hsp_identity>
+      <Hsp_positive>151</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>248</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MSQITLYHFPMSICSMKVRLCLAELGVPYDERIVDIGLALENLEPWYVRINPRGVVPTLCDGELVVTDSAKIMHYLADRFESGLPQDPQQRAEAERWVKIADAFPLHAVSYSRGGIPRGDELLASRLARIVENKVRHPDLADIYSALYERVSALRNASVDSEGTAAALAELDTTFSNLNAILASKTFIGSETYSIADVIWTVTLARLDMLKLSDLFSNFPFLSAYYERMVARPSFDAARIRRAWVGAI</Hsp_hseq>
+      <Hsp_midline>M +++LY++ MSICSMK RL + E GV YD++ VDIG ALEN EP YVR+N + VVPTL  G+ VVT+S  I+   A   + G+P DP +   A  W +  D      ++Y   G+PRGDELL +R  R  E   ++P+L  IY A ++R+    N + D++  A A  +L      L+A LA K FI    YSIAD++WTV LAR++ML ++   S  P L AYY+RM AR SF+ AR+   W G I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>emb|SOE54686.1|</Hit_id>
+  <Hit_def>Glutathione S-transferase [Burkholderia sp. OK233]</Hit_def>
+  <Hit_accession>SOE54686</Hit_accession>
+  <Hit_len>248</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>213.001</Hsp_bit-score>
+      <Hsp_score>541</Hsp_score>
+      <Hsp_evalue>1.19293e-64</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>146</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>248</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MSQIKLYHFPMSICSMKVRLCLAELVVPYEERIVDIGLALENLEPWYVRLNPRGVVPTLCDGNLVVTDSAKIMHYLADRFETGLPQDPQQRAEVERWVKVADTFPLHAISYSRGGIPRGDELLASRLARIVENKARHPDLADTYSALYDRVSALRNASVDSESTNAALAELDTVFSNLNAIFASKPFIGSETYSIADVIWTVTLARLDMLKLGDLFSNFPLLSAYYERMIARPSFEAARIRRAWVGTI</Hsp_hseq>
+      <Hsp_midline>M ++ LY++ MSICSMK RL + E  V Y+++ VDIG ALEN EP YVRLN + VVPTL  G+ VVT+S  I+   A   + G+P DP +      W +  D      I+Y   G+PRGDELL +R  R  E   ++P+L   Y A +DR+    N + D+++   A  +L      L+A  A KPFI    YSIAD++WTV LAR++ML +    S  P L AYY+RM AR SFE AR+   W G I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>gb|MFM0741173.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Paraburkholderia xenovorans]</Hit_def>
+  <Hit_accession>MFM0741173</Hit_accession>
+  <Hit_len>248</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>209.92</Hsp_bit-score>
+      <Hsp_score>533</Hsp_score>
+      <Hsp_evalue>2.67508e-63</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>144</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>248</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MNQITLYHFPMSICSMKVRLCLAELAVPYDERIVDIGLALENLEPWYVRLNPRGVVPTLCDGELVVTDSAKIMYYLADRFETGLPQEPQQRAEVGRWVDVADTFPLHAISYSRCGIPRGNELLASRLARIVENKARHPDLADTYSALYDRVSALRDASVDGEGTTAALAELDTAFSNLNAILASNPFIGSETYSIADVIWTVTLARLDMLKLGDLFSSFPLLSAYYERMVARPSFDAARICRAWVGAI</Hsp_hseq>
+      <Hsp_midline>M +++LY++ MSICSMK RL + E  V YD++ VDIG ALEN EP YVRLN + VVPTL  G+ VVT+S  I+   A   + G+P +P +      W    D      I+Y   G+PRG+ELL +R  R  E   ++P+L   Y A +DR+    + + D +    A  +L      L+A LA  PFI    YSIAD++WTV LAR++ML +    S  P L AYY+RM AR SF+ AR+   W G I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>gb|AIO36271.1|</Hit_id>
+  <Hit_def>tetrachloro-P-hydroquinone reductive dehalogenase [Burkholderia cenocepacia]</Hit_def>
+  <Hit_accession>AIO36271</Hit_accession>
+  <Hit_len>248</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>207.608</Hsp_bit-score>
+      <Hsp_score>527</Hsp_score>
+      <Hsp_evalue>1.85245e-62</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>143</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>248</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MSQIKLYHFPMSICSMKVRLCLSELAVPYEERIVDIGLALENLEPWYVRLNPRGVVPTLCDGDLVVTDSAKIMHYLADRFETGLPQDPQQRAEVERWVKVADTFPLHAISYSRGGIPRGDELLASRLARIVENKARHPDLADTYSALYDRVSALRDASVDGEGTNAALAELNTVFSKLNAVLALKPFIGSETYSIADVIWTVTLARLDMLKLSDLFLSFPLLSTYYTRMIARPSFEAAGIRRAWVGTI</Hsp_hseq>
+      <Hsp_midline>M ++ LY++ MSICSMK RL + E  V Y+++ VDIG ALEN EP YVRLN + VVPTL  GD VVT+S  I+   A   + G+P DP +      W +  D      I+Y   G+PRGDELL +R  R  E   ++P+L   Y A +DR+    + + D +    A  +L     +L+A LA KPFI    YSIAD++WTV LAR++ML ++      P L  YY RM AR SFE A +   W G I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>tpg|HWS68874.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Steroidobacteraceae bacterium]</Hit_def>
+  <Hit_accession>HWS68874</Hit_accession>
+  <Hit_len>248</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>206.068</Hsp_bit-score>
+      <Hsp_score>523</Hsp_score>
+      <Hsp_evalue>6.90116e-62</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>147</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>248</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MSKLVLYHYPMSLCSQKVRLCLAELGLSYDPRPVDIGFGIENFEPWYIRLNPAGVVPTLCDGERIVTNSAQILRYLAMRTGEGLPSDARQRAAAEHWLTVADAIPLHAISYSRGAIPRGDELLEKRLERIVELRESNRDLKEIYDALYERVSGLRNTAILYKDPGKAVEELNAKLDDLDEALSQSVFVAGTSYSIADMIWTVTLARIDMLGLHEQLASHERVASYYDRVTERPSFAAASIKRSWTGGI</Hsp_hseq>
+      <Hsp_midline>M ++ LY+Y MS+CS K RL + E G+ YD + VDIGF +ENFEP Y+RLN   VVPTL  G+R+VTNS  I+   A     G+P+D  +  AA  W    D +    I+Y    +PRGDELL  R ER  E  E   +L+ IY A ++R+    N A       +A  +L  +LD+LD  L+   F+AG++YSIAD++WTV LARI+ML +   ++    + +YY R+  R SF  A +  +W GGI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>gb|MCK5506589.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Thermodesulfovibrionia bacterium]</Hit_def>
+  <Hit_accession>MCK5506589</Hit_accession>
+  <Hit_len>259</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>205.297</Hsp_bit-score>
+      <Hsp_score>521</Hsp_score>
+      <Hsp_evalue>2.38499e-61</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>157</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTA-W-ISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MPNITLYHYPNSVCSQKVRLALEEKGIKWENRVVDIGQPMENYEPWYMRLNPKGVVPSLVNGDEVVTDSFRIINYIDQQLEGPALEPDLPEEQSEVKRWLALGDHLPIHALTYGRGGVPGGTQMLEKRLKALDGYKNNNPELTELYEAKIESVKSLKENAENSDNIAEIEGRTEQLMDELESVLSQREYIAGSTYSLADVIWTVLLARLELLGMASLWETSERPALAAYYLRMKNRASFKSANIRTAWEGSL</Hsp_hseq>
+      <Hsp_midline>MP ++LY+Y  S+CS K RLA+EE G+ ++++ VDIG  +EN+EP Y+RLN K VVP+LV GD VVT+S+ I+  ++    G    P  P E      W   GD +    +TYG  GVP G ++L  R +    Y    PEL  +Y+A  + +      A ++D +A+ E   ++ +DEL++ L+ + +IAGS YS+AD++WTVLLAR+E+L M + W  SERP L AYY RMK R SF++A +   W+G +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>gb|MGH7964262.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Binatia bacterium] &gt;gb|MGH8006575.1| glutathione S-transferase family protein [Binatia bacterium]</Hit_def>
+  <Hit_accession>MGH7964262</Hit_accession>
+  <Hit_len>252</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.601</Hsp_bit-score>
+      <Hsp_score>514</Hsp_score>
+      <Hsp_evalue>2.24103e-60</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>153</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWIS--ERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MSDFTLYHFLMSVCSMKARLALEEKGVPWKSHDVDIGFKLEHLDPWYIKMNPRGVVPTLQDGDKIITDAARILRYVADQPGGQNLLPDSPAARVKMNEWVDKADGVNMQVLSYSRHGIPRATELLDARIAKAAENKYRYPELADVYEQKIKHVLDLKLGRVDEAQVKEIEEKANRHINELEKVLQEALYIAGQTYTIADVMWTVLLARFEMIKLEELISAEQHPAVAAYYARMKARPSFKSAKVNPEWVGGI</Hsp_hseq>
+      <Hsp_midline>M + +LY++ MS+CSMK RLA+EE GV +    VDIGF LE+ +P Y+++N + VVPTL  GD+++T++  I+   A    G+  +P  P       +W  K D VN QV++Y   G+PR  ELL AR  +A E   +YPEL  +Y+     +++      D   V + E    + ++EL+  L +  +IAG  Y+IAD+MWTVLLAR EM+ +   IS  + P + AYY RMKAR SF++A+V P W GGI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>gb|MBE9503659.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Pseudomonadota bacterium]</Hit_def>
+  <Hit_accession>MBE9503659</Hit_accession>
+  <Hit_len>259</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>188.734</Hsp_bit-score>
+      <Hsp_score>478</Hsp_score>
+      <Hsp_evalue>6.87107e-55</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>104</Hsp_identity>
+      <Hsp_positive>151</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTA-W-ISERPNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>MSKIILYYYPNSVCSQKVRLALEEKGVKWESRVVDIGQPLENYKPWYMRLNPKGVVPTLVNGDEVVTDSFRIINYIDQQLEGPSLEPNLSEEQSEMRRWLALGDHLPIHALTYGRGGVPGGTQMLEKRLKALDGYKNNNPELAEHYKAKIESVKSLKENAENSDNIAEIENRTEQLIDELESVLSQREYIAGSTYSLADVIWNVLLARLELLGMASLWENSKRPELAAYYLQMKNRASFKSADIRTAWKGSL</Hsp_hseq>
+      <Hsp_midline>M ++ LY Y  S+CS K RLA+EE GV ++ + VDIG  LEN++P Y+RLN K VVPTLV GD VVT+S+ I+  ++    G    P    E      W   GD +    +TYG  GVP G ++L  R +    Y    PEL   Y+A  + +      A ++D +A+ E   ++ +DEL++ L+ + +IAGS YS+AD++W VLLAR+E+L M + W  S+RP L AYY +MK R SF++A +   WKG +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>gb|MBL90677.1|</Hit_id>
+  <Hit_def>hypothetical protein [Myxococcales bacterium]</Hit_def>
+  <Hit_accession>MBL90677</Hit_accession>
+  <Hit_len>289</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>184.882</Hsp_bit-score>
+      <Hsp_score>468</Hsp_score>
+      <Hsp_evalue>4.21479e-53</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>247</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>256</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>99</Hsp_identity>
+      <Hsp_positive>147</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>249</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKGG</Hsp_qseq>
+      <Hsp_hseq>MKDLLLYNIPPSLCSQKVRLALVEKGVAFKNRWVDIGPTAENYQPWYVKLNPKCVVPTLVDGDTVITDSFVIMRYVAEHFEGPALIPTDPAERDRMEHWYALAESLDFRLFTFASVNKRMTGFGLKMKVKKLRAYAKKYPQLRTEYEAKIQDMTGLKAQSHDPAVAQKQRADLEREFDALNELLAQQPFIAGATYSLADVIWTVSLTRLSFLKQDALIEARPHLLAYYQRMQARPSYEAATLYPRFMIG</Hsp_hseq>
+      <Hsp_midline>M ++ LYN   S+CS K RLA+ E GV + ++ VDIG   EN++P YV+LN K VVPTLV GD V+T+S+ I+   A+   G   IP DP E      W+   + ++F++ T+           L  + ++ + YA+KYP+LR+ Y+A    +      ++D     +   DL++  D L+  LA +PFIAG+ YS+AD++WTV L R+  L   A I  RP+LLAYYQRM+AR S+E A + P +  G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>gb|NWF38999.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Mariprofundus sp. NF]</Hit_def>
+  <Hit_accession>NWF38999</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>176.022</Hsp_bit-score>
+      <Hsp_score>445</Hsp_score>
+      <Hsp_evalue>5.75949e-50</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>94</Hsp_identity>
+      <Hsp_positive>151</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKLGKVGIPADPVENKAAL--DWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>METFTLYHHPLSVCSMKVRLALEEKGLTWSDHQIDIVEAQEQLEPWYIKLNPKGVVPTLSHHDGDTKVITNSADIIRHIASLDEGSSLLPPTDEKRALMEKLISLADNIDLQILSYARHPSMEKSEKVLNARIEKSLELAKQHPDLEASYKISAQRSQKNKTFRVDPEHVGDIEKGARESLSFAEQQLAQSSFLAGEQYTLADVIWTVILARLELLGYGAWISEETSPLLSSYYQKMQSRKSFTTAQIQNQW</Hsp_hseq>
+      <Hsp_midline>M   +LY++ +S+CSMK RLA+EE G+ + D Q+DI  A E  EP Y++LN K VVPTL   D   +V+TNS +I+   A L +      P + K AL        D ++ Q+++Y  H  + + +++L AR E++ E A+++P+L + Y+ +  R  ++     D + V   E   ++ L   +  LA   F+AG  Y++AD++WTV+LAR+E+L   AWISE   P L +YYQ+M++R+SF TA++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>ref|WP_206675293.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Mariprofundus sp. NF]</Hit_def>
+  <Hit_accession>WP_206675293</Hit_accession>
+  <Hit_len>283</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>176.022</Hsp_bit-score>
+      <Hsp_score>445</Hsp_score>
+      <Hsp_evalue>1.30503e-49</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>29</Hsp_hit-from>
+      <Hsp_hit-to>280</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>94</Hsp_identity>
+      <Hsp_positive>151</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKLGKVGIPADPVENKAAL--DWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>METFTLYHHPLSVCSMKVRLALEEKGLTWSDHQIDIVEAQEQLEPWYIKLNPKGVVPTLSHHDGDTKVITNSADIIRHIASLDEGSSLLPPTDEKRALMEKLISLADNIDLQILSYARHPSMEKSEKVLNARIEKSLELAKQHPDLEASYKISAQRSQKNKTFRVDPEHVGDIEKGARESLSFAEQQLAQSSFLAGEQYTLADVIWTVILARLELLGYGAWISEETSPLLSSYYQKMQSRKSFTTAQIQNQW</Hsp_hseq>
+      <Hsp_midline>M   +LY++ +S+CSMK RLA+EE G+ + D Q+DI  A E  EP Y++LN K VVPTL   D   +V+TNS +I+   A L +      P + K AL        D ++ Q+++Y  H  + + +++L AR E++ E A+++P+L + Y+ +  R  ++     D + V   E   ++ L   +  LA   F+AG  Y++AD++WTV+LAR+E+L   AWISE   P L +YYQ+M++R+SF TA++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>gb|MJD0258729.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Phycisphaerales bacterium]</Hit_def>
+  <Hit_accession>MJD0258729</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>166.777</Hsp_bit-score>
+      <Hsp_score>421</Hsp_score>
+      <Hsp_evalue>2.14515e-46</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>89</Hsp_identity>
+      <Hsp_positive>151</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLV---VGDRVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MEALTLYHHPLSVCSMKVRLALEEKGLEWGDHKIDIVQTQEQLEPWYVKLNPNGVVPTLAHHNKNEKVITNSADIIRYVASLNDGNRLLPATDESHQLMDKLISLADNIDLQILSYARHPSMEKSEKILDARIEKSKTLAKQHPDLEASYNSSAERSMKNKEFRVDPKHVGQIEQKAYEALAFAEKLLADNSYLIGDNYTLADVIWTVVLARLELLGYNSWVSGEVFPSLSSYYQQMQVRKSFTTANVQNQW</Hsp_hseq>
+      <Hsp_midline>M  ++LY++ +S+CSMK RLA+EE G+++ D ++DI    E  EP YV+LN   VVPTL      ++V+TNS +I+   A L  G   +PA    ++         D ++ Q+++Y  H  + + +++L AR E++K  A+++P+L + Y ++ +R +++     D   V Q E    + L   +  LAD  ++ G NY++AD++WTV+LAR+E+L   +W+S    P+L +YYQ+M+ R+SF TA V   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>gb|RLL50531.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Mariprofundus sp. EBB-1]</Hit_def>
+  <Hit_accession>RLL50531</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>163.696</Hsp_bit-score>
+      <Hsp_score>413</Hsp_score>
+      <Hsp_evalue>3.5093e-45</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>86</Hsp_identity>
+      <Hsp_positive>144</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKLGKVG--IPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MHAFTLYHHPLSVCSMKARLALEEKGVAWTSREIDIVHTQEQLEPWYLNLNPKGVVPTLTDANGETKVITNSATIIRYVASLGEGNDLLPASNDDMQRMEKLITLADHIDLQILSYARHPSMEKSEKILDARIEKSIALGKKHPEFEEAYKVCAERSLKNKNFRVDPEYVGQIEKDAYASLSTAESQLAKSSYLIGETYTLADVIWTVVLSRLELLGYDDWISQENFPSIASYYQKMKNRKSFSDANIQNQW</Hsp_hseq>
+      <Hsp_midline>M   +LY++ +S+CSMK RLA+EE GV +  +++DI    E  EP Y+ LN K VVPTL   +   +V+TNS  I+   A LG+    +PA   + +         D ++ Q+++Y  H  + + +++L AR E++    +K+PE    Y+   +R +++ N   D + V Q E D    L   ++ LA   ++ G  Y++AD++WTV+L+R+E+L    WIS+   P++ +YYQ+MK R+SF  A +   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>23</Hit_num>
+  <Hit_id>ref|WP_370050742.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Mariprofundus sp. EBB-1]</Hit_def>
+  <Hit_accession>WP_370050742</Hit_accession>
+  <Hit_len>256</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>163.696</Hsp_bit-score>
+      <Hsp_score>413</Hsp_score>
+      <Hsp_evalue>3.97707e-45</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>253</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>86</Hsp_identity>
+      <Hsp_positive>144</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKLGKVG--IPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MHAFTLYHHPLSVCSMKARLALEEKGVAWTSREIDIVHTQEQLEPWYLNLNPKGVVPTLTDANGETKVITNSATIIRYVASLGEGNDLLPASNDDMQRMEKLITLADHIDLQILSYARHPSMEKSEKILDARIEKSIALGKKHPEFEEAYKVCAERSLKNKNFRVDPEYVGQIEKDAYASLSTAESQLAKSSYLIGETYTLADVIWTVVLSRLELLGYDDWISQENFPSIASYYQKMKNRKSFSDANIQNQW</Hsp_hseq>
+      <Hsp_midline>M   +LY++ +S+CSMK RLA+EE GV +  +++DI    E  EP Y+ LN K VVPTL   +   +V+TNS  I+   A LG+    +PA   + +         D ++ Q+++Y  H  + + +++L AR E++    +K+PE    Y+   +R +++ N   D + V Q E D    L   ++ LA   ++ G  Y++AD++WTV+L+R+E+L    WIS+   P++ +YYQ+MK R+SF  A +   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>24</Hit_num>
+  <Hit_id>ref|WP_490595971.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Psychrobacter immobilis] &gt;gb|MHX1526775.1| glutathione S-transferase family protein [Psychrobacter immobilis]</Hit_def>
+  <Hit_accession>WP_490595971</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>162.54</Hsp_bit-score>
+      <Hsp_score>410</Hsp_score>
+      <Hsp_evalue>9.26368e-45</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>91</Hsp_identity>
+      <Hsp_positive>146</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MHSLKLYHHPLSVCSMKTRLALEEKGLDWSGQVIDIVSAQEQLEPWYIKLNSKGVIPTLEVQNGTTEIVTDSANIIRFIASLSEGHSLLPADNNDIELMEKLIDLADEVDLQILSYARHPSMENSGKILDTRIEKSLQLAEQYPELKSSYLVCADRSKKSKAFRVDEKHVKEIEKNAFEALTFAEKQLEGNTFLLGDSYTLADVIWTVVLSRLDLLGFTDWINGKDFPLLASYYQRAQERNSFSTAQIQNKW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMKTRLA+EE G+D+  + +DI  A E  EP Y++LN K V+PTL V +    +VT+S NI+   A L  G   +PAD  + +         D+V+ Q+++Y  H  +    ++L  R E++ + AE+YPEL+S Y    DR  +      D   V + E +  + L   +  L    F+ G +Y++AD++WTV+L+R+++L  T WI+ +  P L +YYQR + R SF TA++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>25</Hit_num>
+  <Hit_id>gb|PHS79189.1|</Hit_id>
+  <Hit_def>MAG: glutathione S-transferase [Rhodospirillaceae bacterium]</Hit_def>
+  <Hit_accession>PHS79189</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>157.532</Hsp_bit-score>
+      <Hsp_score>397</Hsp_score>
+      <Hsp_evalue>9.43328e-43</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>85</Hsp_identity>
+      <Hsp_positive>143</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWIS--ERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MPTFALYHNPLSVCSMKTRLVLEEKGLEWTGREIDIVHAQEQLEPWYIRLNXNGVIPTLSHTNGETKVITNSATIIRYVASLTEGNSLLPTNNEDIGVMEKLITSADDIDLQILSYARHPSMEKSEAILDLRIEKSRALAIKHPELAERYNASAERSLKNKNFRTDAEFVGQIEQDAXASLTFAESQLAHHTYLVGETYTLADVIWTVVLSRLDLLGYDDWLSADRFPFIAKYYEAMKNRKSFKDANIQNQW</Hsp_hseq>
+      <Hsp_midline>MP  +LY+  +S+CSMKTRL +EE G+++  +++DI  A E  EP Y+RLN   V+PTL   +   +V+TNS  I+   A L  G   +P +  +           D ++ Q+++Y  H  + + + +L  R E+++  A K+PEL   Y A+ +R +++ N   DA+ V Q E D    L   ++ LA   ++ G  Y++AD++WTV+L+R+++L    W+S    P +  YY+ MK R+SF+ A +   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>26</Hit_num>
+  <Hit_id>gb|MDX8387511.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Ghiorsea sp.]</Hit_def>
+  <Hit_accession>MDX8387511</Hit_accession>
+  <Hit_len>256</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>155.992</Hsp_bit-score>
+      <Hsp_score>393</Hsp_score>
+      <Hsp_evalue>3.88867e-42</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>253</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>84</Hsp_identity>
+      <Hsp_positive>144</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWIS--ERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MNTITLYHNPLSVCSMKTRLVLEEKGLAWEGREIDIVHKQEQLEPWYLKLNPKGVVPTLSHANGETKVITNSATIIRYVASLNEGNSLLPATEDDLQMMEKLITLADNIDLQILSYARHPSMEKSEKILDVRIEKSMAMAKEHPELEEEYKVCAERSLKNKNFRVNAEYVGQIEQDAHASLTFAENQLSNKKYFFGNTYTFADVIWTVVLSRLELLGYDDWLSPDNFPSISKYYQNMKNRKSFSAANIQNQW</Hsp_hseq>
+      <Hsp_midline>M  ++LY+  +S+CSMKTRL +EE G+ ++ +++DI    E  EP Y++LN K VVPTL   +   +V+TNS  I+   A L  G   +PA   + +         D ++ Q+++Y  H  + + +++L  R E++   A+++PEL   Y+   +R +++ N   +A+ V Q E D    L   +  L++K +  G+ Y+ AD++WTV+L+R+E+L    W+S    P++  YYQ MK R+SF  A +   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>27</Hit_num>
+  <Hit_id>ref|WP_293265453.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Neptunomonas sp.]</Hit_def>
+  <Hit_accession>WP_293265453</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>152.525</Hsp_bit-score>
+      <Hsp_score>384</Hsp_score>
+      <Hsp_evalue>7.78054e-41</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>88</Hsp_identity>
+      <Hsp_positive>141</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MYSLTLHHHPLSVCSMKVRLALEEKGLDWSSNVIDIVGEQEQLEPWYVKLNSNGVIPTLELHSSETEVVTNSASIIRFIASLSEGNALLPANNRDFKLMNKLIDLADDVDLQILSYARHPSMEKSEKILDARIDKSLSLAKQHPELRSNYLACADRSEKSKKFRVNTNHIKDIEQSAFKSLSFTEKQLNGNTFLLGDTYSLADVIWTVVLSRLDLLGYTDWINGNSFPLLTSYYQRAQNRKSFTLAQVQNEW</Hsp_hseq>
+      <Hsp_midline>M  ++L+++ +S+CSMK RLA+EE G+D+    +DI    E  EP YV+LN   V+PTL +      VVTNS +I+   A L  G   +PA+  + K         D V+ Q+++Y  H  + + +++L AR +++   A+++PELRS Y A  DR  +      + + +   E    K L   +  L    F+ G  YS+AD++WTV+L+R+++L  T WI+    P L +YYQR + R+SF  A+V   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>28</Hit_num>
+  <Hit_id>ref|WP_126486887.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Halomonas nitroreducens] &gt;gb|RTQ98354.1| glutathione S-transferase family protein [Halomonas nitroreducens]</Hit_def>
+  <Hit_accession>WP_126486887</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>152.14</Hsp_bit-score>
+      <Hsp_score>383</Hsp_score>
+      <Hsp_evalue>9.14257e-41</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>83</Hsp_identity>
+      <Hsp_positive>144</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MPSLTLYHHPLSVCSMKVRLALVEKGLDWSGRVIDIVRDQEQLDPWYIKLNPKGVIPTLESHDDSTEVVTDSARIIRFIAPLPEGNSLLPASKEQLQRMEELIDRADGIDLQILSYARHPSMAKSEKILDARINKSRLLAEQHPELKDSYQASAERSEKSKSFRVDEHHIKDIERKAVESLSFAEKQLNDNTFLLGDTYSLADVIWTVVLSRLDLLGYTDWVHGDTFPRLTRFYQDVRSRRSFSLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>MP ++LY++ +S+CSMK RLA+ E G+D+  + +DI    E  +P Y++LN K V+PTL   D    VVT+S  I+   A L  G   +PA   + +   +   + D ++ Q+++Y  H  + + +++L AR  +++  AE++PEL+  YQA+ +R  +  +   D   +   E    + L   +  L D  F+ G  YS+AD++WTV+L+R+++L  T W+     P L  +YQ +++RRSF  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>29</Hit_num>
+  <Hit_id>gb|MCP5044912.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [bacterium]</Hit_def>
+  <Hit_accession>MCP5044912</Hit_accession>
+  <Hit_len>278</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>152.91</Hsp_bit-score>
+      <Hsp_score>385</Hsp_score>
+      <Hsp_evalue>1.0509e-40</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>246</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>253</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>94</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>12</Hsp_gaps>
+      <Hsp_align-len>253</Hsp_align-len>
+      <Hsp_qseq>EVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDEL----LIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTA--WISER-PNLLAYYQRMKARRSFETARVMPNWKG</Hsp_qseq>
+      <Hsp_hseq>DVALYAFPPSHCSQKVRLALAEKGVTYTDHFVDIEMRLQNYQPWYMKLNPKGVVPTLVHGDRVVTDSAQIIRYIDQAFEGPHLVPENPVERDCMEQWIDEQDRLRIRELTFGNMKGVMGFALRKISLPLRKARLKRLQGANPDLADLYEAKIEDLGRWRESIASRSEIAEIRSDLERVLERVDAQLGKTRYLAGDAYSLADVAWTCILARLTMLGLAASLWGGDRLPLLRAYYENLRLRPSFALANV---WEG</Hsp_hseq>
+      <Hsp_midline>+V+LY +  S CS K RLA+ E GV Y D  VDI   L+N++P Y++LN K VVPTLV GDRVVT+S  I+  ++ A  G   +P +PVE      W  + D++  + +T+G+     G  L    L  R+ R K      P+L  +Y+A  + +            +A+   DL++ L+ +DA L    ++AG  YS+AD+ WT +LAR+ ML + A  W  +R P L AYY+ ++ R SF  A V   W+G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>30</Hit_num>
+  <Hit_id>gb|NVK41034.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Oceanospirillaceae bacterium]</Hit_def>
+  <Hit_accession>NVK41034</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>149.828</Hsp_bit-score>
+      <Hsp_score>377</Hsp_score>
+      <Hsp_evalue>9.32157e-40</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>84</Hsp_identity>
+      <Hsp_positive>143</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MYSLMLYHHPLSVCSMKVRLALEEKGIAWSGRVIDIIQEQEQLDPWYVKLNPKGVIPTLEFSNGSTKVVTDSARIIRFIASIPEGNSLLPASEEELQSMEHLIDLADDIDLQILSYARHPSMEKSEKILDARINKSLFLAEQHPDLKHSYIASAERSEKSKTFRVDATHIKEVEQQAFESLSFAEKQLSSHTFLLGEMYSLSDVIWTVVLSRLDLLGYTDWIHGNEFPQLKSYYQRAKGRRSFSLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P YV+LN K V+PTL   +   +VVT+S  I+   A +  G   +PA   E ++        D ++ Q+++Y  H  + + +++L AR  ++   AE++P+L+  Y A+ +R  +      DA  + + E    + L   +  L+   F+ G  YS++D++WTV+L+R+++L  T WI  +E P L +YYQR K RRSF  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>31</Hit_num>
+  <Hit_id>ref|WP_019620049.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Amphritea japonica] &gt;dbj|BBB27140.1| glutathione S-transferase [Amphritea japonica ATCC BAA-1530]</Hit_def>
+  <Hit_accession>WP_019620049</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>147.517</Hsp_bit-score>
+      <Hsp_score>371</Hsp_score>
+      <Hsp_evalue>7.09877e-39</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>86</Hsp_identity>
+      <Hsp_positive>141</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MSSLTLHHHPLSVCSMKVRLALEEKGLNWSSNVIDIVREQEQLEPWYVKLNPNGVIPTLECHDAETKVVTNSARIIRFIAALPDGKSLLPTNKNDIQLMDKLIDLADEVDLQILSYARHPSMEKSEKILDARINKSLLLAEQHPELRSRYLACADRSDKSKTFRVDAKRIKDIEQSAFESLSFAEKQMNGNTFLLGDIYSLADVIWTVVLSRLDLLGYIDWINGNDFPLLASYYQRAQDRKSFTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  ++L+++ +S+CSMK RLA+EE G+++    +DI    E  EP YV+LN   V+PTL   D   +VVTNS  I+   A L  GK  +P +  + +         D+V+ Q+++Y  H  + + +++L AR  ++   AE++PELRS Y A  DR  +      DA  +   E    + L   +  +    F+ G  YS+AD++WTV+L+R+++L    WI  ++ P L +YYQR + R+SF  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>32</Hit_num>
+  <Hit_id>gb|MEH6443683.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Oceanospirillaceae bacterium]</Hit_def>
+  <Hit_accession>MEH6443683</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>146.362</Hsp_bit-score>
+      <Hsp_score>368</Hsp_score>
+      <Hsp_evalue>1.69376e-38</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>81</Hsp_identity>
+      <Hsp_positive>141</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MSSLILHHHPLSVCSMKVRLALEEKGLAWSGRVIDIVQKQEQLEPWYIKLNPKGVIPTLEIRNGTTNVVTDSADIIRCVASLSDGKSLLPKSERDQQLMDSLINLADDIDLQILSYARHPSIEKSEKILDARIEKSLLMAERYPELSSNYNVCAERSKKSKAFRVDSKHIKGIEKSALESITFAEKQLLGNSFLLGDSYTLADVIWTVVLSRLDLLGYSAWLSNKTFPQLANYYLRMQGRKSYILAQVQNEW</Hsp_hseq>
+      <Hsp_midline>M  + L+++ +S+CSMK RLA+EE G+ +  + +DI    E  EP Y++LN K V+PTL + +    VVT+S +I+   A L  GK  +P    + +         D ++ Q+++Y  H  + + +++L AR E++   AE+YPEL S Y    +R  +      D+  +   E    + +   +  L    F+ G +Y++AD++WTV+L+R+++L  +AW+S +  P L  YY RM+ R+S+  A+V   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>33</Hit_num>
+  <Hit_id>gb|MEZ4451630.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Nannocystaceae bacterium]</Hit_def>
+  <Hit_accession>MEZ4451630</Hit_accession>
+  <Hit_len>274</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>146.747</Hsp_bit-score>
+      <Hsp_score>369</Hsp_score>
+      <Hsp_evalue>1.77339e-38</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>241</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>246</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>87</Hsp_identity>
+      <Hsp_positive>133</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>246</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRG---DELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVM</Hsp_qseq>
+      <Hsp_hseq>MQEVTLYHALPSLCSQKVRLALAEKGVPYRAVLIDIGPSMENYEPWYMRMNPAGVVPTLRHGDRVVTDSARIIHYLDETFPGPPLLPKALAARDRIEALIARQDRLKIRELSYANVKGPLGVLVRRGVLGRVVRLEQKKAEAPELAAAYDAKIADVRAWNQALQEPSTIASLLEDVDQALGEVDEALARGPFLGGDAYSLADVVWTIILGRMRMLGLGRHVDRRPSVAAYYQRMRDRPSFAAAGLM</Hsp_hseq>
+      <Hsp_midline>M EV+LY+   S+CS K RLA+ E GV Y    +DIG ++EN+EP Y+R+N   VVPTL  GDRVVT+S  I+  L+    G   +P              + D++  + ++Y +   P G      ++ R  R ++   + PEL + Y A    +        +  T+A    D+ + L E+D  LA  PF+ G  YS+AD++WT++L R+ ML +   +  RP++ AYYQRM+ R SF  A +M</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>34</Hit_num>
+  <Hit_id>gb|MFT7006976.1|</Hit_id>
+  <Hit_def>glutathione S-transferase [Colwellia sp.]</Hit_def>
+  <Hit_accession>MFT7006976</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>146.362</Hsp_bit-score>
+      <Hsp_score>368</Hsp_score>
+      <Hsp_evalue>1.86555e-38</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>81</Hsp_identity>
+      <Hsp_positive>143</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MPSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIVKKQEQLEPWYLKLNPKGVIPTLEYRNGTTKVLTDSAVIIRFIASLPEGNALLPQAESDNQLLDKLINLADDIDLQILSYARHPSMEKSEKILDARVEKSLLMAEKHPELKSNYLVCAERSQKSKTFRVDKKHIEDIEQSTLEAITFAENQLQDNNFLLGNAYTLADVIWTVVLSRLDLLGYSAWLNKNNFPQIASYYLRMQQRKSYTLAQVQNEW</Hsp_hseq>
+      <Hsp_midline>MP + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  EP Y++LN K V+PTL   +   +V+T+S  I+   A L  G   +P    +N+         D ++ Q+++Y  H  + + +++L AR E++   AEK+PEL+S Y    +R  +      D   +   E    + +   +  L D  F+ G+ Y++AD++WTV+L+R+++L  +AW+++   P + +YY RM+ R+S+  A+V   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>35</Hit_num>
+  <Hit_id>gb|MGY8872407.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Pseudomonadales bacterium]</Hit_def>
+  <Hit_accession>MGY8872407</Hit_accession>
+  <Hit_len>245</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>145.591</Hsp_bit-score>
+      <Hsp_score>366</Hsp_score>
+      <Hsp_evalue>3.16057e-38</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>235</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>243</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>86</Hsp_identity>
+      <Hsp_positive>137</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>243</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSF</Hsp_qseq>
+      <Hsp_hseq>MSSLTLHHHPLSVCSMKVRLALEEKGLDWSSNVIDIVREQEQLEPWYVKLNPNGVIPTLEFNNGTTDVVTNSARIIRFIAALPEGNSLLPTNKNDIQLMDKLIDLADEVDLQILSYARHPSMEKTEKILDARINKSLLLAEQHPELRSRYLACADRSDKSKTFRVDAKRIKDIEQSAFESLSFAEKQMNGNPFLLGDIYSLADVIWTVVLSRLDLLGYTDWIDGNEFPLLASYYQRAQDRKSF</Hsp_hseq>
+      <Hsp_midline>M  ++L+++ +S+CSMK RLA+EE G+D+    +DI    E  EP YV+LN   V+PTL   +    VVTNS  I+   A L  G   +P +  + +         D+V+ Q+++Y  H  + + +++L AR  ++   AE++PELRS Y A  DR  +      DA  +   E    + L   +  +   PF+ G  YS+AD++WTV+L+R+++L  T WI  +E P L +YYQR + R+SF</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>36</Hit_num>
+  <Hit_id>ref|WP_054340325.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Neptunomonas antarctica] &gt;emb|SIS82914.1| tetrachloro-p-hydroquinone reductive dehalogenase [Neptunomonas antarctica]</Hit_def>
+  <Hit_accession>WP_054340325</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>144.436</Hsp_bit-score>
+      <Hsp_score>363</Hsp_score>
+      <Hsp_evalue>9.13105e-38</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>84</Hsp_identity>
+      <Hsp_positive>141</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKLGKVG--IPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MYSLTLHHHPLSVCSMKVRLALEEKGLDWSSNVIDIVREQEQLEPWYVKLNSNGVIPTLEFHNGETEVVTNSASIIRFIASLPESNSLLPTNNRDLQLMNKLIDLADEVDLQILSYARHPSMEKSEKILDARIDKSLSLAEQHPELKSNYLACAARSEKSKTFRVDAKHIKDIEQSAEESLSVAEKQLNGNAFLLGDIYSLADVIWTVVLSRLDLLGYTDWINGHNFPLLGSYYQRAQDRKSFTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  ++L+++ +S+CSMK RLA+EE G+D+    +DI    E  EP YV+LN   V+PTL   +    VVTNS +I+   A L +    +P +  + +         D+V+ Q+++Y  H  + + +++L AR +++   AE++PEL+S Y A   R  +      DA  +   E   ++ L   +  L    F+ G  YS+AD++WTV+L+R+++L  T WI+    P L +YYQR + R+SF  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>37</Hit_num>
+  <Hit_id>gb|MBQ0782960.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Amphritea sp.]</Hit_def>
+  <Hit_accession>MBQ0782960</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>144.436</Hsp_bit-score>
+      <Hsp_score>363</Hsp_score>
+      <Hsp_evalue>9.8431e-38</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>85</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MSSLTLHHHPLSVCSMKVRLALEEKGLDWSSNVIDIVREQEQLEPWYVKLNPNGVIPTLEFNNGTTEVVTNSASIIRFIAALPEGNSLSPSNNHDIQLMDTLIDLADEVDLQILSYARHPSMEKSEKILDARINKSLLLAEQHPELKSNYLACAARSEKSKTFRVDAKHIKDIEQRAVESLSFAEEQLNGNTFLLGDTYSLADVIWTVVLSRLDLLGYTDWVDGNDFPLLASYYQRAQGRKSFTLAQVQNEW</Hsp_hseq>
+      <Hsp_midline>M  ++L+++ +S+CSMK RLA+EE G+D+    +DI    E  EP YV+LN   V+PTL   +    VVTNS +I+   A L  G    P++  + +         D+V+ Q+++Y  H  + + +++L AR  ++   AE++PEL+S Y A   R  +      DA  +   E    + L   +  L    F+ G  YS+AD++WTV+L+R+++L  T W+  ++ P L +YYQR + R+SF  A+V   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>38</Hit_num>
+  <Hit_id>gb|MDX2367477.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Colwellia sp.]</Hit_def>
+  <Hit_accession>MDX2367477</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>144.05</Hsp_bit-score>
+      <Hsp_score>362</Hsp_score>
+      <Hsp_evalue>1.25972e-37</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>78</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MNSFMLYHHPLSVCSMKVRLVLEEKGLAWSGRVIDIVQKQEQLEPWYVKLNPKGVIPTLELRNGTTKVLTDSAHIIRCVASLSEGNVLLPQDESEHQLTDKLIDLADNIDLQILSYARHPSMEKSEKILNARVTKSLLMAEQYPELRDNYLVCAERSENSKTFRVNNKHIEDVEQNALEAITFVEKQLQDNEFLMGNTYTLADVIWTVVLSRLDLLGYSKWLDNNNFPQIASYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M    LY++ +S+CSMK RL +EE G+ +  + +DI    E  EP YV+LN K V+PTL + +   +V+T+S +I+   A L  G V +P D  E++         D ++ Q+++Y  H  + + +++L AR  ++   AE+YPELR  Y    +R         +   +   E +  + +  ++  L D  F+ G+ Y++AD++WTV+L+R+++L  + W+     P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>39</Hit_num>
+  <Hit_id>ref|WP_026006160.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Moritella dasanensis]</Hit_def>
+  <Hit_accession>WP_026006160</Hit_accession>
+  <Hit_len>254</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>142.895</Hsp_bit-score>
+      <Hsp_score>359</Hsp_score>
+      <Hsp_evalue>4.1223e-37</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>80</Hsp_identity>
+      <Hsp_positive>137</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVV---GDRVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSITLYHHPLSVCSMKVRLALEEKGIAWSGRIIDIVRKQEQLEPWYVKLNPKGVIPTLEYRHDTTEIVTDSASIIRSVASLPEGNSLLPNSKRDNQLMEKLIDLADDVDLQILSYARHPSMDKSEKILDDRIKKSLLMAEQHPELRSNYIVCAERSEKSKTFRVDEKFIKDVESKALASITFAEKALQGNTYLLGNSYTLADVIWTVVLSRLDLLGYSNWLDENEFPQLFNYYQRMQNRSSFTDAQIQNKW</Hsp_hseq>
+      <Hsp_midline>M  ++LY++ +S+CSMK RLA+EE G+ +  + +DI    E  EP YV+LN K V+PTL        +VT+S +I+   A L  G   +P    +N+         D V+ Q+++Y  H  + + +++L  R +++   AE++PELRS Y    +R  +      D   +   E      +   +  L    ++ G++Y++AD++WTV+L+R+++L  + W+ E   P L  YYQRM+ R SF  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>40</Hit_num>
+  <Hit_id>gb|MJD1972375.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Photobacterium sp.] &gt;gb|MJD2400433.1| glutathione S-transferase family protein [Photobacterium sp.] &gt;gb|MJD2443925.1| glutathione S-transferase family protein [Photobacterium sp.] &gt;gb|MJD2701767.1| glutathione S-transferase family protein [Photobacterium sp.] &gt;gb|MJD2818659.1| glutathione S-transferase family protein [Photobacterium sp.]</Hit_def>
+  <Hit_accession>MJD1972375</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>142.895</Hsp_bit-score>
+      <Hsp_score>359</Hsp_score>
+      <Hsp_evalue>4.51295e-37</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>78</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWIS--ERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MYSLKLYHHPLSVCSMKVRLALEEKGLDWSGRVMDIMRAQEQLDPWYLALNSQGVIPTLECHQDTTEVITDSARIIRFIASLPEGHSLLPSTETQHQLMEKLIDLADAIDLQILSYARHPSMEKSEKILDARISKSRALAEQHPDLTPRYLACAERSEHSKSFRVDTQHIEQVEQQARASIMFAEQQLTGKPFLLGEVYSLADVIWTVVLSRLDLLGYAEWVNGHDFPQLADYYRRVQRRESFKRAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+D+  + +DI  A E  +P Y+ LN + V+PTL        V+T+S  I+   A L  G   +P+   +++         D ++ Q+++Y  H  + + +++L AR  +++  AE++P+L   Y A  +R     +   D   + Q E   +  +   +  L  KPF+ G  YS+AD++WTV+L+R+++L    W++  + P L  YY+R++ R SF+ A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>41</Hit_num>
+  <Hit_id>gb|MGY8739091.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [bacterium]</Hit_def>
+  <Hit_accession>MGY8739091</Hit_accession>
+  <Hit_len>278</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>142.895</Hsp_bit-score>
+      <Hsp_score>359</Hsp_score>
+      <Hsp_evalue>6.35996e-37</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>246</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>253</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>86</Hsp_identity>
+      <Hsp_positive>137</Hsp_positive>
+      <Hsp_gaps>12</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>VSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDEL----LIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISE---RPNLLAYYQRMKARRSFETARVMPNWKG</Hsp_qseq>
+      <Hsp_hseq>VTLFAFPPSHCSQKVRLALAEKRVAYTNRFVDIEMRLQNFDPDYLQLNPRGVVPTLVHGERVVIDSAVIIRYIDEAFCGPSLSPQDPAENRRMEEWIDLQDGLRIRELTFGNMRGPMGFALRQISMPMRKRKLLRLKQENPAFRDIYDYKIEDLKKWRASIASREENEEASDEMHGALDRVEERLGESEFLAGETYSLADLAWTCVLARLKMLGLFEAFLEPDRMPQIGAYYERLRSRPSFEAAGV---WEG</Hsp_hseq>
+      <Hsp_midline>V+L+ +  S CS K RLA+ E  V Y ++ VDI   L+NF+PDY++LN + VVPTLV G+RVV +S  I+  ++ A  G    P DP EN+   +W    D +  + +T+G+   P G  L    +  R+ +     ++ P  R IY    + + +        +   +A  ++   LD ++  L +  F+AG  YS+AD+ WT +LAR++ML +     E    P + AYY+R+++R SFE A V   W+G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>42</Hit_num>
+  <Hit_id>gb|MEH6466874.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Porticoccus sp.]</Hit_def>
+  <Hit_accession>MEH6466874</Hit_accession>
+  <Hit_len>256</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>142.124</Hsp_bit-score>
+      <Hsp_score>357</Hsp_score>
+      <Hsp_evalue>6.74131e-37</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>253</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>84</Hsp_identity>
+      <Hsp_positive>135</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWIS--ERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MYSLMLYHHPLSVCSMKVRLALEEKGVAWSGQVIDIVQKQEQLEPWYVELNSKGVIPTLHYSNGSTQVITNSVDIIKFIADLPEGSPLIPQQEEKIRLMNTMIDMADNIDLQILSYARHPSMVKSESVLDARIQKSIIMGEKYPELKDRYQVCAKRSEKMKTFRVSAEHIQSIENKALDALSFVEEQLQGATFLTGDAYTLADVIWTVVLSRLELLEYKQWINGEKFPLISAYYERVKQRSSFSAAEIQNHW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE GV +  + +DI    E  EP YV LN K V+PTL   +   +V+TNS +I+   A L  G   IP    + +         D ++ Q+++Y  H  + + + +L AR +++    EKYPEL+  YQ    R  +       A+ +   E      L  ++  L    F+ G  Y++AD++WTV+L+R+E+L    WI+  + P + AYY+R+K R SF  A +  +W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>43</Hit_num>
+  <Hit_id>ref|WP_290700873.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Amphritea sp.]</Hit_def>
+  <Hit_accession>WP_290700873</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>142.124</Hsp_bit-score>
+      <Hsp_score>357</Hsp_score>
+      <Hsp_evalue>7.46898e-37</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>83</Hsp_identity>
+      <Hsp_positive>139</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MSSLTLHHHPLSVCSMKVRLALEEKGLDWSSNVIDIVREQEQLEPWYVKLNPNGVIPTLECHDAETKVVTNSASIIRFIAALPEGNSLLPTNKSDIQLMDKLIDLADEVDLQILSYARHPSMEKSEKILDARINKSLLLAEQNPELKNNYLACAARSEKSKTFRVDVKHIKDIEQSAVESLSFAEKQMNGNTFLLGDIYSLADVIWTVVLSRLDLLGYTDWIDGNDFPLLASYYQRAQDRKSFTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  ++L+++ +S+CSMK RLA+EE G+D+    +DI    E  EP YV+LN   V+PTL   D   +VVTNS +I+   A L  G   +P +  + +         D+V+ Q+++Y  H  + + +++L AR  ++   AE+ PEL++ Y A   R  +      D   +   E    + L   +  +    F+ G  YS+AD++WTV+L+R+++L  T WI  ++ P L +YYQR + R+SF  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>44</Hit_num>
+  <Hit_id>ref|WP_077640602.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Salinivibrio sp. IB574] &gt;gb|OOF21224.1| glutathione S-transferase [Salinivibrio sp. IB574]</Hit_def>
+  <Hit_accession>WP_077640602</Hit_accession>
+  <Hit_len>254</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>142.124</Hsp_bit-score>
+      <Hsp_score>357</Hsp_score>
+      <Hsp_evalue>7.92769e-37</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>246</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>254</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>83</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>255</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVV---GDRVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWF-QKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNWKG</Hsp_qseq>
+      <Hsp_hseq>MYTLKLYHHPLSVCSMKVRLALEEKGLDWTGRVIDILRSQEQLDPWYLALNSKGVIPTLEWQKDTTEVITDSAHIIRFIASLPNGKSLLPQSDT-NYQLMDYLLELADTIDLQILSYARHPSMEKSEKILDKRIKKSLILAKQYPELKQIYLDCAARSERSKTFRVDVQHIKQVEQRAHASIIFAEQQLVGKSFLLGDEYSLADVIWTVVLSRLELLGYSGWVNSADFPLLANYYDRMKQRESYKQAQIQNQWWG</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+D+  + +DI  + E  +P Y+ LN K V+PTL        V+T+S +I+   A L  GK  +P     N   +D+  +  D ++ Q+++Y  H  + + +++L  R +++   A++YPEL+ IY     R         D   + Q E      +   +  L  K F+ G  YS+AD++WTV+L+R+E+L  + W+  ++ P L  YY RMK R S++ A++   W G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>45</Hit_num>
+  <Hit_id>ref|WP_344965217.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Oceanisphaera sediminis]</Hit_def>
+  <Hit_accession>WP_344965217</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>141.739</Hsp_bit-score>
+      <Hsp_score>356</Hsp_score>
+      <Hsp_evalue>1.12236e-36</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>83</Hsp_identity>
+      <Hsp_positive>139</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MSLLTLYHHPLSVCSMKVRLALEEKGLDWSSRIVDIVREQEQLEPWYIKLNPNGVIPTLEISNGTTEVVTNSASIIRFIATLPEGNSLSPTDKNDVQLMDKLIDLADEIDLQILSYARHPSMEKSEKILDTRINKSLLLAEQHPELRNNYLACAARSEKNKTFRVDEKHIKDIEQKAVESLSFAEKKLNGNIFLLGDRYSLADVIWTVVLSRLDLLGYTDWVDGNRFPLLGSYYQRAQDRKSFTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  ++LY++ +S+CSMK RLA+EE G+D+  + VDI    E  EP Y++LN   V+PTL + +    VVTNS +I+   A L  G    P D  + +         D+++ Q+++Y  H  + + +++L  R  ++   AE++PELR+ Y A   R  ++     D   +   E    + L   +  L    F+ G  YS+AD++WTV+L+R+++L  T W+  +  P L +YYQR + R+SF  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>46</Hit_num>
+  <Hit_id>ref|WP_077606909.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Salinivibrio sp. ML290] &gt;gb|OOE73879.1| glutathione S-transferase [Salinivibrio sp. ML290]</Hit_def>
+  <Hit_accession>WP_077606909</Hit_accession>
+  <Hit_len>254</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>140.584</Hsp_bit-score>
+      <Hsp_score>353</Hsp_score>
+      <Hsp_evalue>2.63271e-36</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>246</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>254</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>82</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>255</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVV---GDRVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWF-QKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNWKG</Hsp_qseq>
+      <Hsp_hseq>MYTLKLYHHPLSVCSMKVRLALEEKGLDWTGRVIDILRSQEQLDPWYLALNSKGVIPTLEWQKDTTEVITDSAHIIRFIASLPNGKSLLPQSDT-NYQLMDYLLELADTIDLQILSYARHPSMEKSEKILDKRIKKSLILAKQYPELKQIYLDCAARSERSKTFRVDVQHIKQVEQRAHASIIFAEQQLVGKSFLLGDEYSLADVIWTVVLSRLELLGYSGWVNSADFPLLANYFDRMKQRESYKQAQIQNQWWG</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+D+  + +DI  + E  +P Y+ LN K V+PTL        V+T+S +I+   A L  GK  +P     N   +D+  +  D ++ Q+++Y  H  + + +++L  R +++   A++YPEL+ IY     R         D   + Q E      +   +  L  K F+ G  YS+AD++WTV+L+R+E+L  + W+  ++ P L  Y+ RMK R S++ A++   W G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>47</Hit_num>
+  <Hit_id>gb|MEH6580733.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Halioglobus sp.]</Hit_def>
+  <Hit_accession>MEH6580733</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>140.584</Hsp_bit-score>
+      <Hsp_score>353</Hsp_score>
+      <Hsp_evalue>2.73116e-36</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>85</Hsp_identity>
+      <Hsp_positive>139</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>253</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKLGKVGIPADPV-ENKAAL--DWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MYSLTLYHHPLSVCSMKVRLALEEKGAAWTGRVIDIIQKQEQLDPWYLVLNPKGVVPTLQYDNGSTQVVTNSVDIIQFIADLSE-GSPLIPKKEEKIQLINTMIDMADDIDLQILSYARHPSMEKSENVLDARIQKSIMMGEKHPELKDCYQVCANRSERNKTFRVSAEHVQSIETQALDALSFVEDQLQGAEFLTGETYTLADVIWTVVLSRLDLLDYNEWINGTRFPLVADYYQRVKQRKSFSLAQIQNHW</Hsp_hseq>
+      <Hsp_midline>M  ++LY++ +S+CSMK RLA+EE G  +  + +DI    E  +P Y+ LN K VVPTL   +   +VVTNS +I+   A L + G P  P  E K  L        D ++ Q+++Y  H  + + + +L AR +++    EK+PEL+  YQ   +R   +      A+ V   E      L  ++  L    F+ G  Y++AD++WTV+L+R+++L+   WI  +  P +  YYQR+K R+SF  A++  +W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>48</Hit_num>
+  <Hit_id>gb|MCA9689169.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Myxococcales bacterium]</Hit_def>
+  <Hit_accession>MCA9689169</Hit_accession>
+  <Hit_len>294</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>140.198</Hsp_bit-score>
+      <Hsp_score>352</Hsp_score>
+      <Hsp_evalue>1.02788e-35</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>241</Hsp_query-to>
+      <Hsp_hit-from>12</Hsp_hit-from>
+      <Hsp_hit-to>254</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>91</Hsp_identity>
+      <Hsp_positive>132</Hsp_positive>
+      <Hsp_gaps>15</Hsp_gaps>
+      <Hsp_align-len>247</Hsp_align-len>
+      <Hsp_qseq>LYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKG------VPRGDELLIARRERA-KEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLAD-KPFIAGSNYSIADIMWTVLLARIEML-NMTAWISERPNLLAYYQRMKARRSFETARVM</Hsp_qseq>
+      <Hsp_hseq>LYHFPASLCSQKVRLSLVEKGVAWRDRIVNIGPVLENYEPWYMRLNPRGVVPTLSHDGEVITDSARIVRYVDEHLPGMSLQPGDPEAHATMEHWIERQDSFPMRELSLARTPPALASIIRRG----VARRLRVLAAYRDRTPELARRYQARLDDLERSLRLVAAPGEVAALQRRLDDLLEELDARLDDGRPWIAGDTYSLADVVWTVFLARVHMLSSRPPWAERLPALAAYWRRVRARPSFAKAGIV</Hsp_hseq>
+      <Hsp_midline>LY++  S+CS K RL++ E GV + D+ V+IG  LEN+EP Y+RLN + VVPTL     V+T+S  IV  ++    G    P DP  +     W ++ D    + ++           + RG    +ARR R    Y ++ PEL   YQA  D +            VA  +  L   L+ELDA L D +P+IAG  YS+AD++WTV LAR+ ML +   W    P L AY++R++AR SF  A ++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>49</Hit_num>
+  <Hit_id>gb|PHR81285.1|</Hit_id>
+  <Hit_def>MAG: glutathione S-transferase [Colwellia sp.]</Hit_def>
+  <Hit_accession>PHR81285</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>139.043</Hsp_bit-score>
+      <Hsp_score>349</Hsp_score>
+      <Hsp_evalue>1.3468e-35</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>76</Hsp_identity>
+      <Hsp_positive>136</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIVKKQEQLAPWYLKLNPKGVIPTFEYRNGTTKVLTDSAHIIRFIASLTEGNALLPKTESDNQLLDKLINMADDIDLQILSYARHPSMVKSEKILNARITRSHLMAEKYPELRDNYFVCAERSENNKTFRMDKKHIEDIEQSTLEAITFAEAQLKKHSFLLGNTYTLADVIWTVVLSRLDLLGFNTWLDKNNFPQIASYYLKMQQRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E   P Y++LN K V+PT    +   +V+T+S +I+   A L  G   +P    +N+         D ++ Q+++Y  H  + + +++L AR  R+   AEKYPELR  Y    +R   +     D   +   E    + +   +A L    F+ G+ Y++AD++WTV+L+R+++L    W+ +   P + +YY +M+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>50</Hit_num>
+  <Hit_id>gb|MEH6358519.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Pseudomonadales bacterium]</Hit_def>
+  <Hit_accession>MEH6358519</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>138.658</Hsp_bit-score>
+      <Hsp_score>348</Hsp_score>
+      <Hsp_evalue>1.65056e-35</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>82</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MYSLMLHHHPLSVCSMKVRLALEEKGLAWSSSVIDIVREQEQLEPWYLKLNTNGVIPTLEFNNGTTEVVTNSADIIRFIASLPEGNSLLPTNNRDLQLMDKLIDLADEVDLQILSYARHPSMEKSEKILDARINKSLLLAEQHPELRSNYLACAARSEKSKTFRVDAKHIKDIEHSAFESLSFAEKQLNGNTFLVGDMYSLADVIWTVVLSRLDLLGYSDWVDGNDFPLLASYYQRAQGRQSFTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + L+++ +S+CSMK RLA+EE G+ +    +DI    E  EP Y++LN   V+PTL   +    VVTNS +I+   A L  G   +P +  + +         D+V+ Q+++Y  H  + + +++L AR  ++   AE++PELRS Y A   R  +      DA  +   E    + L   +  L    F+ G  YS+AD++WTV+L+R+++L  + W+  ++ P L +YYQR + R+SF  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>51</Hit_num>
+  <Hit_id>ref|WP_502458124.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Nannocystis konarekensis] &gt;gb|MIJ1943436.1| glutathione S-transferase family protein [Nannocystis konarekensis]</Hit_def>
+  <Hit_accession>WP_502458124</Hit_accession>
+  <Hit_len>268</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>138.658</Hsp_bit-score>
+      <Hsp_score>348</Hsp_score>
+      <Hsp_evalue>2.20072e-35</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>235</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>92</Hsp_identity>
+      <Hsp_positive>143</Hsp_positive>
+      <Hsp_gaps>19</Hsp_gaps>
+      <Hsp_align-len>251</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNY-TMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTL-VVGDRVVTNSYNIVLE----AAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAKEYAEKYP----ELRSIYQ---AAHDRIVEHGNCAYDADTVAQAEVDLQKR--LDELDAHLAD-KPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSF</Hsp_qseq>
+      <Hsp_hseq>MPALPLYWYFPMSVNCDKTGLALEESGYPVERRQVDL-TASEQLSPAYMAINPAGLVPCLQLPGGVTLADSGDILLHLAEHATERGSL-LPADDLDRATALAWFGRGRALPIEQLTFAYKALPGGDEM-IARRDAAIERHLADPATPEELRPHYRRRLAGCQGRKDAGHAGADSDDARRLSLTAEVRAVVGALEADLADGRPFLAGAAYSLADCMWTALLARLHMIDLDSWWADRPRVATYFARMKARPSY</Hsp_hseq>
+      <Hsp_midline>MP + LY Y  MS+   KT LA+EE G   + +QVD+  A E   P Y+ +N   +VP L + G   + +S +I+L     A + G + +PAD ++   AL WF +G  +  + +T+ +K +P GDE+ IARR+ A E     P    ELR  Y+   A      + G+   D+D   +  +  + R  +  L+A LAD +PF+AG+ YS+AD MWT LLAR+ M+++ +W ++RP +  Y+ RMKAR S+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>52</Hit_num>
+  <Hit_id>gb|MBE9398323.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Pontibacterium sinense]</Hit_def>
+  <Hit_accession>MBE9398323</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>137.502</Hsp_bit-score>
+      <Hsp_score>345</Hsp_score>
+      <Hsp_evalue>4.37088e-35</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>76</Hsp_identity>
+      <Hsp_positive>143</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWIS--ERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MYSLTLHHHPLSVCSMKVRLALEEKGLEWSGRVIDIVREQEQLEPWYLKLNPNGVIPTLEFHDGTPELVTNSASIIRFIAALPEGRSLLPTNASDLEMMEALIDLADQIDLQILSYARHPSMEKSEKILDMRIHKSRLLAEQHPQLKESYQACAERSEKSKRFRVDAAHITEVEDRALQAITFVEQQLRGNKYLLGDHYSLADVIWTVVLSRLDLLGYNDWVAGNDFPLLAGYYQDTQRRKSYTLAQVQNEW</Hsp_hseq>
+      <Hsp_midline>M  ++L+++ +S+CSMK RLA+EE G+++  + +DI    E  EP Y++LN   V+PTL   D    +VTNS +I+   A L  G+  +P +  + +         DQ++ Q+++Y  H  + + +++L  R  +++  AE++P+L+  YQA  +R  +      DA  + + E    + +  ++  L    ++ G +YS+AD++WTV+L+R+++L    W++  + P L  YYQ  + R+S+  A+V   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>53</Hit_num>
+  <Hit_id>ref|WP_176396822.1|</Hit_id>
+  <Hit_def>glutathione S-transferase N-terminal domain-containing protein [Pseudenhygromyxa sp. WMMC2535] &gt;gb|NVB38977.1| glutathione S-transferase family protein [Pseudenhygromyxa sp. WMMC2535]</Hit_def>
+  <Hit_accession>WP_176396822</Hit_accession>
+  <Hit_len>419</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>141.354</Hsp_bit-score>
+      <Hsp_score>355</Hsp_score>
+      <Hsp_evalue>4.56869e-35</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>248</Hsp_query-to>
+      <Hsp_hit-from>129</Hsp_hit-from>
+      <Hsp_hit-to>372</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>89</Hsp_identity>
+      <Hsp_positive>146</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>253</Hsp_align-len>
+      <Hsp_qseq>EVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGH-KGVPRGDE--LLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNWKGGI</Hsp_qseq>
+      <Hsp_hseq>QIRLHHFPSSLCSQQVRLALAEKGVAWEDVTVNTGPAHEHFEPEYAKLNPKLVVPTLEVDGTVVTEVVDIVNFVDRSFGGPELMPSDPEAREEALRWIERQDSFPISELTYGRSKGLTRWFQRWTLKQRRKRLRKLMKKHPELREIYLAKLEHLEVLRGTIGDRALMDQLVVEVEDMLDEIEEALEEREWLAGDEYSLADLLWTAVLARLDHIGFSRSLSERRHPRVADWYQRLRER---------PSWGEGI</Hsp_hseq>
+      <Hsp_midline>++ L+++  S+CS + RLA+ E GV ++D  V+ G A E+FEP+Y +LN K VVPTL V   VVT   +IV  ++ +  G   +P+DP   + AL W ++ D      +TYG  KG+ R  +   L  RR+R ++  +K+PELR IY A  + +        D   + Q  V+++  LDE++  L ++ ++AG  YS+AD++WT +LAR++ +  +  +SER  P +  +YQR++ R         P+W  GI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>54</Hit_num>
+  <Hit_id>ref|WP_501688860.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Pseudenhygromyxa salsuginis] &gt;gb|MII3722061.1| glutathione S-transferase family protein [Pseudenhygromyxa salsuginis]</Hit_def>
+  <Hit_accession>WP_501688860</Hit_accession>
+  <Hit_len>339</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>138.658</Hsp_bit-score>
+      <Hsp_score>348</Hsp_score>
+      <Hsp_evalue>1.03627e-34</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>235</Hsp_query-to>
+      <Hsp_hit-from>50</Hsp_hit-from>
+      <Hsp_hit-to>289</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>80</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>240</Hsp_align-len>
+      <Hsp_qseq>EVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGH-KGVPRGDE--LLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISE--RPNLLAYYQRMKARRSF</Hsp_qseq>
+      <Hsp_hseq>KVTLYHFPTSLSSQQVRLALAEKGVVWEDRVVNIGPAHEQYEPWYAKLNPKLVVPTLEVEGTIVTDTVDIIRFVDQAFSGPSLLPRDPAQREEVLEWVGRQDRFPLNELSYSRAKGLVRWFERWTLDQRRKRLRKLQKKHPELRELYLGKLEQLEQFAAAVKDRALGDQLINEVEDLLDEFEERLQDRDWLAGDEYTLADLVWTVTLARLDHIGFGRSLGERRRPRVADWYRRLRERASW</Hsp_hseq>
+      <Hsp_midline>+V+LY++  S+ S + RLA+ E GV ++D+ V+IG A E +EP Y +LN K VVPTL V   +VT++ +I+  ++ A  G   +P DP + +  L+W  + D+     ++Y   KG+ R  E   L  RR+R ++  +K+PELR +Y    +++ +      D     Q   +++  LDE +  L D+ ++AG  Y++AD++WTV LAR++ +     + E  RP +  +Y+R++ R S+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>55</Hit_num>
+  <Hit_id>ref|WP_370277559.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Pontibacterium sp.]</Hit_def>
+  <Hit_accession>WP_370277559</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>136.346</Hsp_bit-score>
+      <Hsp_score>342</Hsp_score>
+      <Hsp_evalue>1.20752e-34</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>82</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVV---GDRVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MYSIKLHHHPLSVCSMKVRLALEEKGLVWAGREIDIMRAQEQLDPWYLKLNPNGVIPTLEFDNGSEEVITDSARIIRFIATLPEGNPLLPQAVQEQIQMEQLVDLADTIDLQILSYARHPSMEKSGRILDRRIQKSLRLAEEHPELKVNYLSCAERSEKSKQFRVDAFHVARMEREAQEALDIAEERLHQGEYLLGERYSLADVIWTVVLSRLDLLGYTDWIDGSVYPAIGDYYLRMQKRRSYTQAQVQNQW</Hsp_hseq>
+      <Hsp_midline>M  + L+++ +S+CSMK RLA+EE G+ +  +++DI  A E  +P Y++LN   V+PTL      + V+T+S  I+   A L  G   +P    E           D ++ Q+++Y  H  + +   +L  R +++   AE++PEL+  Y +  +R  +      DA  VA+ E + Q+ LD  +  L    ++ G  YS+AD++WTV+L+R+++L  T WI  S  P +  YY RM+ RRS+  A+V   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>56</Hit_num>
+  <Hit_id>gb|MCA9700437.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Myxococcales bacterium]</Hit_def>
+  <Hit_accession>MCA9700437</Hit_accession>
+  <Hit_len>308</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>136.346</Hsp_bit-score>
+      <Hsp_score>342</Hsp_score>
+      <Hsp_evalue>4.96565e-34</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>235</Hsp_query-to>
+      <Hsp_hit-from>17</Hsp_hit-from>
+      <Hsp_hit-to>258</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>78</Hsp_identity>
+      <Hsp_positive>141</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>242</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGH-KGVPRGDE--LLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISE--RPNLLAYYQRMKARRSF</Hsp_qseq>
+      <Hsp_hseq>LRKVTLYHFPTSLSSQQVRLALAEKGVVWEDRVVNIGPAHEQYEPWYAKLNPKLVVPTLEVEGTIVNDTVDIIRFIDQAFPGPSLLPRDPAQREEVLEWVGRQDRFPLRELSFSRAKGLVRWFERWTLDQRRKRLRKLQKKHPELRELYLGKLEQLEQFAAAVKDRALGDQLINEVEDLLDEFEERLQDRDWLAGDEYTLADLVWTVTLARLDHIGFGRSLGERRRPRVADWYRRLRERASW</Hsp_hseq>
+      <Hsp_midline>+ +V+LY++  S+ S + RLA+ E GV ++D+ V+IG A E +EP Y +LN K VVPTL V   +V ++ +I+  ++ A  G   +P DP + +  L+W  + D+   + +++   KG+ R  E   L  RR+R ++  +K+PELR +Y    +++ +      D     Q   +++  LDE +  L D+ ++AG  Y++AD++WTV LAR++ +     + E  RP +  +Y+R++ R S+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>57</Hit_num>
+  <Hit_id>gb|PCI54764.1|</Hit_id>
+  <Hit_def>MAG: glutathione S-transferase [Gammaproteobacteria bacterium]</Hit_def>
+  <Hit_accession>PCI54764</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>134.42</Hsp_bit-score>
+      <Hsp_score>337</Hsp_score>
+      <Hsp_evalue>8.4487e-34</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>75</Hsp_identity>
+      <Hsp_positive>133</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIVKKQEQLAPWYLKLNPKGVIPTFEYRNGTTKVLTDSAHIIRFIASLTEGNALLPKTESDNQLLDKLINMADDIDLQILSYARHPSMVKSEKILNARITRSHLMAEKYPELRDNYFVCAERSENNKTFRMDKKHIEDIEQSTLEAITFAEAQLKKHSFLLGNTYTLADVIWTVVLSRLDLLGFNTWLDKNNFPQIXXXYLXMQQRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E   P Y++LN K V+PT    +   +V+T+S +I+   A L  G   +P    +N+         D ++ Q+++Y  H  + + +++L AR  R+   AEKYPELR  Y    +R   +     D   +   E    + +   +A L    F+ G+ Y++AD++WTV+L+R+++L    W+ +   P +   Y  M+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>58</Hit_num>
+  <Hit_id>gb|MFZ9886811.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Myxococcota bacterium]</Hit_def>
+  <Hit_accession>MFZ9886811</Hit_accession>
+  <Hit_len>293</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>135.191</Hsp_bit-score>
+      <Hsp_score>339</Hsp_score>
+      <Hsp_evalue>9.15637e-34</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>238</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>247</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>86</Hsp_identity>
+      <Hsp_positive>137</Hsp_positive>
+      <Hsp_gaps>6</Hsp_gaps>
+      <Hsp_align-len>242</Hsp_align-len>
+      <Hsp_qseq>PEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRG--DELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLAD-KPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETA</Hsp_qseq>
+      <Hsp_hseq>PLVTLYHVLPSNCSQKVRLVLAEKGVAYDGRSVNIGPAMENYEPWYVRLNPKAVVPTLVHGERVVTDSARIIRYVDDNFEGPALMPSDPTLRTEVEAFIDRCDRLDVRALTYGNDKAPKTLLHRAIGMRVRRLEKHLRRNPALAFAYRAKIEDVKRWRADIIDAARVAEVRRDAEADLNAMESMLRDGRLFLVGDHYSLADVMGTIHVARIRS-SCRSLLHGRERVNQWYERMRARPSFAQA</Hsp_hseq>
+      <Hsp_midline>P V+LY+   S CS K RL + E GV YD + V+IG A+EN+EP YVRLN KAVVPTLV G+RVVT+S  I+  ++    G   +P+DP        +  + D+++ + +TYG+   P+      +  R  R +++  + P L   Y+A  + +        DA  VA+   D +  L+ +++ L D + F+ G +YS+AD+M T+ +ARI   +  + +  R  +  +Y+RM+AR SF  A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>59</Hit_num>
+  <Hit_id>ref|WP_011042500.1|</Hit_id>
+  <Hit_def>MULTISPECIES: glutathione S-transferase family protein [Colwellia] &gt;gb|AAZ24590.1| glutathione S-transferase family protein [Colwellia psychrerythraea 34H] &gt;gb|PKH89052.1| glutathione S-transferase family protein [Colwellia sp. Bg11-28]</Hit_def>
+  <Hit_accession>WP_011042500</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>134.035</Hsp_bit-score>
+      <Hsp_score>336</Hsp_score>
+      <Hsp_evalue>9.20259e-34</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>74</Hsp_identity>
+      <Hsp_positive>137</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSFMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIVQKQEQLEPWYLKLNPKGVIPTVEFRNGTTKVLTDSAHIIRAIASLSEGNALLPKDESDRPLMDQLIDLADDIDLHILSYARHPSMEKSEEILNERIQKTLLMSEKHPKLSANYVVCANRSEKTKKFRVDKQYIETVENNALEAIIFVEKQLQDNDFLLGNTYTVADVIWTVALSRFDLLGYSSWLDKNIFPRLASYYLRMQQRKSYTLAQVQSHW</Hsp_hseq>
+      <Hsp_midline>M    LY++ +S+CSMK RLA+EE G+ +  + +DI    E  EP Y++LN K V+PT+   +   +V+T+S +I+   A L  G   +P D  +           D ++  +++Y  H  + + +E+L  R ++    +EK+P+L + Y    +R  +      D   +   E +  + +  ++  L D  F+ G+ Y++AD++WTV L+R ++L  ++W+ +   P L +YY RM+ R+S+  A+V  +W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>60</Hit_num>
+  <Hit_id>gb|MCO4759024.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Oceanospirillaceae bacterium]</Hit_def>
+  <Hit_accession>MCO4759024</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>133.65</Hsp_bit-score>
+      <Hsp_score>335</Hsp_score>
+      <Hsp_evalue>1.28155e-33</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>74</Hsp_identity>
+      <Hsp_positive>139</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWIS--ERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MYSLTLHHHPLSVCSMKVRLALEEKGLAWSGRVIDIVREQEQLEPWYLKLNPNGVIPTLEFHEGTTEAVTNSASILRFIAALPEGHSLLPTNASDRETMEALIDQADQIDLQILSYARHPSMEKSEKILDMRIDKSRLLAEQHPELKESYQICAERSEKSKKFRVDVAHINAVEHRALQAITFAEQQLSGNKYLLGDRYSLADVIWTVVLSRLDLLDYNDWVAGNEFPLLAGYYQHAQRRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  ++L+++ +S+CSMK RLA+EE G+ +  + +DI    E  EP Y++LN   V+PTL   +     VTNS +I+   A L  G   +P +  + +       + DQ++ Q+++Y  H  + + +++L  R ++++  AE++PEL+  YQ   +R  +      D   +   E    + +   +  L+   ++ G  YS+AD++WTV+L+R+++L+   W++  E P L  YYQ  + R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>61</Hit_num>
+  <Hit_id>gb|MHW6923934.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Colwellia sp.]</Hit_def>
+  <Hit_accession>MHW6923934</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>133.65</Hsp_bit-score>
+      <Hsp_score>335</Hsp_score>
+      <Hsp_evalue>1.32328e-33</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>75</Hsp_identity>
+      <Hsp_positive>133</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVV---GDRVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSFMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIVQKQEQLEPWYLKLNPKGVIPTLEFRNGSTKVFTDSAHIIRSIASLSEGNSLLPKDESDKHLMDRLIDLADGIDLQILSYARHPSMEKSEKILNARVTKSLLMAEQYPEFRSNYLVCAERSENSKTFRVDKKHIEEVEQSALEAISFAEKQLKGSNFLLGNTYTLADVIWTVVLSRLDLLGYNNWLDKDSFPEISSYYLRVQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M    LY++ +S+CSMK RLA+EE G+ +  + +DI    E  EP Y++LN K V+PTL       +V T+S +I+   A L  G   +P D  +           D ++ Q+++Y  H  + + +++L AR  ++   AE+YPE RS Y    +R         D   + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L    W+ +   P + +YY R++ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>62</Hit_num>
+  <Hit_id>gb|MCA9684048.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Myxococcales bacterium]</Hit_def>
+  <Hit_accession>MCA9684048</Hit_accession>
+  <Hit_len>339</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>135.961</Hsp_bit-score>
+      <Hsp_score>341</Hsp_score>
+      <Hsp_evalue>1.51693e-33</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>235</Hsp_query-to>
+      <Hsp_hit-from>50</Hsp_hit-from>
+      <Hsp_hit-to>289</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>78</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>240</Hsp_align-len>
+      <Hsp_qseq>EVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGH-KGVPRGDE--LLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISE--RPNLLAYYQRMKARRSF</Hsp_qseq>
+      <Hsp_hseq>KVTLYHFPTSLSSQQVRLALAEKGVVWEDRIVNIGPAHEQYEPWYAKLNPKLVVPTLEVEGTIVNDTVDIIRFVDQAFPGPSLLPRDPAQREEVLEWVGRQDRFPLRELSFSRAKGLVRWFERWTLDQRRKRLRKLQKKHPELRELYLGKLEQLEQFAAAVKDRALGDQLINEVEDLLDEFEERLQDRDWLAGDEYTLADLVWTVTLARLDHIGFGRSLGERRRPRVADWYRRLRERASW</Hsp_hseq>
+      <Hsp_midline>+V+LY++  S+ S + RLA+ E GV ++D+ V+IG A E +EP Y +LN K VVPTL V   +V ++ +I+  ++ A  G   +P DP + +  L+W  + D+   + +++   KG+ R  E   L  RR+R ++  +K+PELR +Y    +++ +      D     Q   +++  LDE +  L D+ ++AG  Y++AD++WTV LAR++ +     + E  RP +  +Y+R++ R S+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>63</Hit_num>
+  <Hit_id>ref|WP_488535053.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio sp. TAP-3B] &gt;gb|MHV4356868.1| glutathione S-transferase family protein [Vibrio sp. TAP-3B]</Hit_def>
+  <Hit_accession>WP_488535053</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>133.265</Hsp_bit-score>
+      <Hsp_score>334</Hsp_score>
+      <Hsp_evalue>2.40658e-33</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>75</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSIKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTLEVRNGTTEVLTDSAHIIRSIASLSEGNNLVPSDESDSQLMDKLIDLADDIDLQILSYARHPSMEKSEKILNARITKALLMAEQYPELKDNYIVCAERSKNSKVFRVDNKHIEKVEQYALEAISFAEKQLEGNHFLLGSVYTLADVIWTVVLSRLDLLGYSKWLDKDKFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CS+K RLA+EE G+ +  + +DI    E  +P Y++LN + V+PTL V +    V+T+S +I+   A L  G   +P+D  +++         D ++ Q+++Y  H  + + +++L AR  +A   AE+YPEL+  Y    +R         D   + + E    + +   +  L    F+ GS Y++AD++WTV+L+R+++L  + W+ +   P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>64</Hit_num>
+  <Hit_id>gb|MFY2506775.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio pectenicida]</Hit_def>
+  <Hit_accession>MFY2506775</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>132.88</Hsp_bit-score>
+      <Hsp_score>333</Hsp_score>
+      <Hsp_evalue>3.21076e-33</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>74</Hsp_identity>
+      <Hsp_positive>135</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYGHK-GVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLTWSSRVIDIIRKQEQLDPWYLKLNPKGVIPTLEVQSSTTKVLTDSAHIIRSIASLSEGNDIVPSGKSDTQLMDKLINLADDIDLQILSYAHHPSMEKSEKILNARASKAFSMAEQYPELKDNYLVCAERSENSKVFRVDRKHIERVEQCTLEAISFAEKQFKGNNFLLGNTYTLADVIWTVVLSRLDLLGYGKWLDKDNFPEISRYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN K V+PTL V     +V+T+S +I+   A L  G   +P+   + +         D ++ Q+++Y H   + + +++L AR  +A   AE+YPEL+  Y    +R         D   + + E    + +   +       F+ G+ Y++AD++WTV+L+R+++L    W+ +   P +  YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>65</Hit_num>
+  <Hit_id>gb|MJI7882929.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio echinoideorum]</Hit_def>
+  <Hit_accession>MJI7882929</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>132.494</Hsp_bit-score>
+      <Hsp_score>332</Hsp_score>
+      <Hsp_evalue>4.10442e-33</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>74</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNSTTKVLTDSAHIIRSIASLSEGSNLIPSGESDSRLMDKLINLADDIDLQILSYARHPSMEKSEKILNARITKALLMAEQYPELKDNYIVCAERSENSKVFRVDRKHIEKVEQYALEAISFAEKQLEGNHFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKGEFPKISSYYLRMQHRKSYTIAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S +I+   A L  G   IP+   +++         D ++ Q+++Y  H  + + +++L AR  +A   AE+YPEL+  Y    +R         D   + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W+   E P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>66</Hit_num>
+  <Hit_id>gb|NNL67962.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Myxococcales bacterium]</Hit_def>
+  <Hit_accession>NNL67962</Hit_accession>
+  <Hit_len>271</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>132.494</Hsp_bit-score>
+      <Hsp_score>332</Hsp_score>
+      <Hsp_evalue>5.89271e-33</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>238</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>248</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>85</Hsp_identity>
+      <Hsp_positive>130</Hsp_positive>
+      <Hsp_gaps>15</Hsp_gaps>
+      <Hsp_align-len>248</Hsp_align-len>
+      <Hsp_qseq>EVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARR-------ERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER---PNLLAYYQRMKARRSFETA</Hsp_qseq>
+      <Hsp_hseq>EPILYGFPGSLCSQKVRLALAEKGVDYESRIVDIELRMQNYEPAYLRLNPRGVVPTLVHGDTVVTDSARIVRYVDEHFEGPPLVPADPAERERMDAWIRQQDGLGMRELSYASF---QGALGLLLRRVSMPLRQRKLRRLRKENPDLAEVYDAKLEDVRGWRAAIVDEATIREVRNQTAEALRAADQRLGESRHLAGDAYSLADVTWTCVLARLRMLGLAEIFFGRGQCPHLADYYERLRARPSFVAA</Hsp_hseq>
+      <Hsp_midline>E  LY +  S+CS K RLA+ E GVDY+ + VDI   ++N+EP Y+RLN + VVPTLV GD VVT+S  IV  ++    G   +PADP E +    W ++ D +  + ++Y      +G   L+ RR        + +   ++ P+L  +Y A  + +        D  T+ +      + L   D  L +   +AG  YS+AD+ WT +LAR+ ML +      R   P+L  YY+R++AR SF  A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>67</Hit_num>
+  <Hit_id>tpg|HHX8349112.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio diabolicus]</Hit_def>
+  <Hit_accession>HHX8349112</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>131.339</Hsp_bit-score>
+      <Hsp_score>329</Hsp_score>
+      <Hsp_evalue>9.6401e-33</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>73</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAHIIRSIASLSEGNNLIPSGESDCRLMDKLINLADDIDLQILSYARHPSMEKSEKILDARITKALLMAEQYPELKDNYIVCAKRSENSKVFRVNSKHIEKVEQYALESISFAEKQLEDNHFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKDQFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S +I+   A L  G   IP+   + +         D ++ Q+++Y  H  + + +++L AR  +A   AE+YPEL+  Y     R         ++  + + E    + +   +  L D  F+ G+ Y++AD++WTV+L+R+++L  + W+   + P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>68</Hit_num>
+  <Hit_id>ref|WP_101156172.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Colwellia sp. Bg11-28] &gt;gb|PKH88100.1| glutathione S-transferase [Colwellia sp. Bg11-28]</Hit_def>
+  <Hit_accession>WP_101156172</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>130.954</Hsp_bit-score>
+      <Hsp_score>328</Hsp_score>
+      <Hsp_evalue>1.47718e-32</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>71</Hsp_identity>
+      <Hsp_positive>137</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSFMLYHHPLSVCSMKVRLVLEEKGLAWSGRVIDIVQKQEQLDPWYLKLNPKGVIPTLEFRNGTTKVLTDSARIIRFVASVSEGNVLLPQDKSDLQLMERLIDLADDIDLQILSYARHPSMEKSEKILNARVTKSLLMSKQFPELSDNYLVCAERSQKSKTFRVDNTHIENIEQSALEAITFVEKLLQDNAFLIGNTYTLADVIWTVILSRLDLLGYSKWLNNNSSPQIASYYLRMQQRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M    LY++ +S+CSMK RL +EE G+ +  + +DI    E  +P Y++LN K V+PTL   +   +V+T+S  I+   A +  G V +P D  + +         D ++ Q+++Y  H  + + +++L AR  ++   ++++PEL   Y    +R  +      D   +   E    + +  ++  L D  F+ G+ Y++AD++WTV+L+R+++L  + W+  +  P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>69</Hit_num>
+  <Hit_id>gb|MFO0559945.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Polyangiales bacterium]</Hit_def>
+  <Hit_accession>MFO0559945</Hit_accession>
+  <Hit_len>266</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>131.339</Hsp_bit-score>
+      <Hsp_score>329</Hsp_score>
+      <Hsp_evalue>1.66721e-32</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>240</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>244</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>90</Hsp_identity>
+      <Hsp_positive>130</Hsp_positive>
+      <Hsp_gaps>13</Hsp_gaps>
+      <Hsp_align-len>247</Hsp_align-len>
+      <Hsp_qseq>EVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV------LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRERAK--EYAEKY-PELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARV</Hsp_qseq>
+      <Hsp_hseq>DVLLYHHPGSLCSQKVRLALAEKGVEYRAQVVDIGPRGENFEPWYARINPRMVVPTLVHDGVVVCDSARIVRYIDGHFEGPALSASTEEGKRLEER----WIARADRLPLREISYGTLRGPFGYVLRHSDRIRLRKLERMERANPELAGLYRARIEDVRQWFERSRDPREVSAMLAELNEALDELEAHSIGRMFIADERFGLADILWTVVLARVDGLGLGAHTDRRPRVREYITRMMKRPSIERAQV</Hsp_hseq>
+      <Hsp_midline>+V LY++  S+CS K RLA+ E GV+Y  + VDIG   ENFEP Y R+N + VVPTLV    VV +S  IV       E   L         +E +    W  + D++  + I+YG    P G  L  + R R +  E  E+  PEL  +Y+A  + + +    + D   V+    +L + LDEL+AH   + FIA   + +ADI+WTV+LAR++ L + A    RP +  Y  RM  R S E A+V</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>70</Hit_num>
+  <Hit_id>gb|MHD7337518.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Halocynthiibacter sp.]</Hit_def>
+  <Hit_accession>MHD7337518</Hit_accession>
+  <Hit_len>245</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>130.568</Hsp_bit-score>
+      <Hsp_score>327</Hsp_score>
+      <Hsp_evalue>1.72405e-32</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>241</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>237</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>90</Hsp_identity>
+      <Hsp_positive>132</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>247</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDEL-LIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDA----DTVAQAEVDLQKRLDELDAHLADK-PFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVM</Hsp_qseq>
+      <Hsp_hseq>MSELLLYDHRSSICSQMARLALVEKGVAFRRRQIDIMDTNEQFEPWYVALNVRAVVPTLVIGDEVITDTIRIVNRVDKLDGASLSGDGTTQ----EWLRDIMALHYGVLLYRNRLEPDGTALQVVARGRFLAELSETRPDLRNVVA---ERL--NGNRRFQALLSDPKGIETHIDATRHLVDKLVRAADKWPFVAGESYSLADCFATAALARFTIHDFTDWWAGTP-LEGYYTRMKARESFGIAEVI</Hsp_hseq>
+      <Hsp_midline>M E+ LY++  SICS   RLA+ E GV +  +Q+DI    E FEP YV LN +AVVPTLV+GD V+T++  IV    KL    +  D        +W +    +++ V+ Y ++  P G  L ++AR     E +E  P+LR++     +R+  +GN  + A        +  +D  + L +     ADK PF+AG +YS+AD   T  LAR  + + T W +  P L  YY RMKAR SF  A V+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>71</Hit_num>
+  <Hit_id>ref|WP_161755077.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio toranzoniae] &gt;gb|NAZ93988.1| glutathione S-transferase family protein [Vibrio toranzoniae]</Hit_def>
+  <Hit_accession>WP_161755077</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>129.413</Hsp_bit-score>
+      <Hsp_score>324</Hsp_score>
+      <Hsp_evalue>5.25542e-32</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>246</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>254</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>73</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>254</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNWKG</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAHIIRSIASLSEGNNLIPSGESDCRLMDKLINLADDIDLQILSYARHPSMEKSEKILDARITKALLMAEQYPELKDNYIVCAKRSENSKLFRVNSKHIEKVEQYALEAISFAEKQLEGNDFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKDQFPEISSYYLRMQHRKSYTLAQIQNEWWG</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S +I+   A L  G   IP+   + +         D ++ Q+++Y  H  + + +++L AR  +A   AE+YPEL+  Y     R         ++  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W+   + P + +YY RM+ R+S+  A++   W G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>72</Hit_num>
+  <Hit_id>ref|WP_257890080.1|</Hit_id>
+  <Hit_def>MULTISPECIES: glutathione S-transferase family protein [Vibrio] &gt;gb|EJM7847068.1| glutathione S-transferase family protein [Vibrio parahaemolyticus] &gt;gb|MCE9832722.1| glutathione S-transferase family protein [Vibrio diabolicus] &gt;gb|MCR9301696.1| glutathione S-transferase family protein [Vibrio diabolicus] &gt;gb|MCR9427542.1| glutathione S-transferase family protein [Vibrio diabolicus] &gt;gb|MCS0308610.1| glutathione S-transferase family protein [Vibrio diabolicus]</Hit_def>
+  <Hit_accession>WP_257890080</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>128.642</Hsp_bit-score>
+      <Hsp_score>322</Hsp_score>
+      <Hsp_evalue>1.03963e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>72</Hsp_identity>
+      <Hsp_positive>139</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAHIIRSIASLSEGNNLIPSGESDCRLMDKLINLADDIDLQILSYARHPSMEKSEKILDARITKALLMAEQYPELKDNYIVCAKRSENSKVFRVNSKHIEKVEQYALESISFAEKQLEGNHFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKDQFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S +I+   A L  G   IP+   + +         D ++ Q+++Y  H  + + +++L AR  +A   AE+YPEL+  Y     R         ++  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W+   + P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>73</Hit_num>
+  <Hit_id>ref|WP_046222973.1|</Hit_id>
+  <Hit_def>MULTISPECIES: glutathione S-transferase family protein [Vibrio] &gt;gb|KAB0465865.1| glutathione S-transferase family protein [Vibrio kanaloae] &gt;gb|NOI98426.1| glutathione S-transferase family protein [Vibrio kanaloae] &gt;gb|QPK06869.1| glutathione S-transferase family protein [Vibrio kanaloae]</Hit_def>
+  <Hit_accession>WP_046222973</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>128.642</Hsp_bit-score>
+      <Hsp_score>322</Hsp_score>
+      <Hsp_evalue>1.06202e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>73</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAYIIRSIASLSEGNNLIPSGESNCQLMDKLINLADGIDLQILSYSRHPSMEKSEKILNSRITKALLMADKYPELKDNYIVCADRSENSKVFRVDSKHIEKVEQYALEAISFSEKQLEGNQFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKDNFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S  I+   A L  G   IP+     +         D ++ Q+++Y  H  + + +++L +R  +A   A+KYPEL+  Y    DR         D+  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W+ +   P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>74</Hit_num>
+  <Hit_id>tpg|HFG1611010.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio cholerae] &gt;tpg|HFG2194536.1| glutathione S-transferase family protein [Vibrio cholerae]</Hit_def>
+  <Hit_accession>HFG1611010</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>128.642</Hsp_bit-score>
+      <Hsp_score>322</Hsp_score>
+      <Hsp_evalue>1.21983e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>72</Hsp_identity>
+      <Hsp_positive>139</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAHIIRSIASLSEGNNLIPSGESDCRLMDKLINLADDIDLQILSYARHPSMEKSEKILDARITKALLMAEQYPELKDNYIVCAKRSENSKVFRVNSKHIEKVEQYALESISFAEKQLEGNHFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKDQFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S +I+   A L  G   IP+   + +         D ++ Q+++Y  H  + + +++L AR  +A   AE+YPEL+  Y     R         ++  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W+   + P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>75</Hit_num>
+  <Hit_id>ref|WP_137026468.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio kanaloae] &gt;gb|TKE94737.1| glutathione S-transferase family protein [Vibrio kanaloae] &gt;gb|TKF11868.1| glutathione S-transferase family protein [Vibrio kanaloae]</Hit_def>
+  <Hit_accession>WP_137026468</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>128.642</Hsp_bit-score>
+      <Hsp_score>322</Hsp_score>
+      <Hsp_evalue>1.24611e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>73</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKLGKVG--IPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAYIIRSIASLSKGNNLIPSGESNCQLMDKLINLADGIDLQILSYSRHPSMEKSEKILNSRITKALLMADKYPELKDNYIFCADRSENSKVFRVDSKHIEKVEQYALEAISFSEKQLEGNQFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKDNFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S  I+   A L K    IP+     +         D ++ Q+++Y  H  + + +++L +R  +A   A+KYPEL+  Y    DR         D+  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W+ +   P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>76</Hit_num>
+  <Hit_id>ref|WP_136980643.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio kanaloae] &gt;gb|TKF05060.1| glutathione S-transferase family protein [Vibrio kanaloae] &gt;gb|TKF30579.1| glutathione S-transferase family protein [Vibrio kanaloae] &gt;gb|TKF63960.1| glutathione S-transferase family protein [Vibrio kanaloae]</Hit_def>
+  <Hit_accession>WP_136980643</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>128.257</Hsp_bit-score>
+      <Hsp_score>321</Hsp_score>
+      <Hsp_evalue>1.99138e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>73</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAYIIRSIASLSEGNNLIPSGESNCQLMDKLINLADGIDLQILSYSRHPSMEKSEKILNSRITKALLMADKYPELKDNYIFCADRSENSKVFRVDSKHIEKVEQYALEAISFSEKQLEGNQFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKDNFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S  I+   A L  G   IP+     +         D ++ Q+++Y  H  + + +++L +R  +A   A+KYPEL+  Y    DR         D+  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W+ +   P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>77</Hit_num>
+  <Hit_id>ref|WP_372256658.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio kanaloae] &gt;gb|MFA0142631.1| glutathione S-transferase family protein [Vibrio kanaloae]</Hit_def>
+  <Hit_accession>WP_372256658</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>127.872</Hsp_bit-score>
+      <Hsp_score>320</Hsp_score>
+      <Hsp_evalue>2.16854e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>72</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSSYIIRSIASLSEGNNLIPSGESNCQLMDKLINLADGIDLQILSYSRHPSMEKSEKILNSRITKALLMADKYPELKDNYIVCADRSENSKVFRVDSKHIEKVEQYALEAISFSEKQLEGNQFLLGNVYTLADVIWTVVISRLDLLGYSKWLDKDNFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S  I+   A L  G   IP+     +         D ++ Q+++Y  H  + + +++L +R  +A   A+KYPEL+  Y    DR         D+  + + E    + +   +  L    F+ G+ Y++AD++WTV+++R+++L  + W+ +   P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>78</Hit_num>
+  <Hit_id>ref|WP_137033849.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio kanaloae] &gt;gb|TKF77286.1| glutathione S-transferase family protein [Vibrio kanaloae]</Hit_def>
+  <Hit_accession>WP_137033849</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>127.872</Hsp_bit-score>
+      <Hsp_score>320</Hsp_score>
+      <Hsp_evalue>2.41229e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>72</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAYIIRSIASLSEGNNLIPSGESNCQLMDKLINLADGIDLQILSYSRHPSMEKSEKILNSRITKALLMADKYPELKDNYIVCADRSENSKVFRVDSKHIEKVEQYALEAISFSEKQLEGNQFLLGNVYTLADVIWTVVISRLDLLGYSKWLDKDNFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S  I+   A L  G   IP+     +         D ++ Q+++Y  H  + + +++L +R  +A   A+KYPEL+  Y    DR         D+  + + E    + +   +  L    F+ G+ Y++AD++WTV+++R+++L  + W+ +   P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>79</Hit_num>
+  <Hit_id>ref|WP_269984003.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio sp. RW] &gt;gb|MDA0145577.1| glutathione S-transferase family protein [Vibrio sp. RW]</Hit_def>
+  <Hit_accession>WP_269984003</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>127.872</Hsp_bit-score>
+      <Hsp_score>320</Hsp_score>
+      <Hsp_evalue>2.54425e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>71</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWIS--ERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAHIIRSIASLSEGNNLVPSGESDCRLMDKLINLADDIDLQILSYARHPSMEKSEKILDARITKALLMAEQYPELKDNYIVCAKRSENSKLFRVNSKHIEKVEQYALEAISFAEKQLEGNDFLLGNVYTLADVIWTVVLSRLDLLGYSKWLNKDQFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S +I+   A L  G   +P+   + +         D ++ Q+++Y  H  + + +++L AR  +A   AE+YPEL+  Y     R         ++  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W++  + P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>80</Hit_num>
+  <Hit_id>ref|WP_017057666.1|</Hit_id>
+  <Hit_def>MULTISPECIES: glutathione S-transferase family protein [Vibrio] &gt;gb|MEZ8061513.1| glutathione S-transferase family protein [Vibrio kanaloae] &gt;gb|MFA1563722.1| glutathione S-transferase family protein [Vibrio kanaloae 5S-149] &gt;gb|MEZ8069519.1| glutathione S-transferase family protein [Vibrio sp. 5S239] &gt;gb|MEZ8089008.1| glutathione S-transferase family protein [Vibrio kanaloae] &gt;gb|MEZ8170633.1| glutathione S-transferase family protein [Vibrio kanaloae]</Hit_def>
+  <Hit_accession>WP_017057666</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>127.872</Hsp_bit-score>
+      <Hsp_score>320</Hsp_score>
+      <Hsp_evalue>2.83021e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>73</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIIRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAYIIRSIASLSEGNNLIPSGESNCQLMDKLINLADGIDLQILSYSRHPSMEKSEKILNSRITKALLMADKYPELKDNYIFCADRSENSKVFRVDSKHIEKVEQYALEAISFSEKQLEGNQFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKDNFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S  I+   A L  G   IP+     +         D ++ Q+++Y  H  + + +++L +R  +A   A+KYPEL+  Y    DR         D+  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W+ +   P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>81</Hit_num>
+  <Hit_id>ref|WP_533393622.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio diabolicus] &gt;gb|MJI8210659.1| glutathione S-transferase family protein [Vibrio diabolicus]</Hit_def>
+  <Hit_accession>WP_533393622</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>127.872</Hsp_bit-score>
+      <Hsp_score>320</Hsp_score>
+      <Hsp_evalue>2.86052e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>71</Hsp_identity>
+      <Hsp_positive>139</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGLIPTVEIRNGTTKVLTDSAHIIRSIASLSEGNNLIPSGESDCRLMDKLINLADDIDLQILSYARHPSMEKSEKILDARITKALLMAEQYPELKDNYIVCAKRSENSKVFRVNSKHIEKVEQYALESISFAEKQLEGNHFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKDQFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + ++PT+ + +   +V+T+S +I+   A L  G   IP+   + +         D ++ Q+++Y  H  + + +++L AR  +A   AE+YPEL+  Y     R         ++  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W+   + P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>82</Hit_num>
+  <Hit_id>ref|WP_011042729.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Colwellia psychrerythraea] &gt;gb|AAZ25344.1| glutathione S-transferase family protein [Colwellia psychrerythraea 34H]</Hit_def>
+  <Hit_accession>WP_011042729</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>127.487</Hsp_bit-score>
+      <Hsp_score>319</Hsp_score>
+      <Hsp_evalue>3.73317e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>70</Hsp_identity>
+      <Hsp_positive>137</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISER--PNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSFMLYHHPLSVCSMKVRLVLEEKGLAWSGRVIDIVQKQDQLDPWYLKLNPKGVIPTLEFRNGTTKVLTDSAHIIRFVASVSEGNVLLPQDENDLQLMERLIDLADDIDLQILSYARHPSMEKSEKILNARVTKSLLMSKQLPELSDNYLVCAERSQKSKTFRVDNTHIENIEQSALEAITFVEKLLQDNEFLIGNTYTLADVIWTVILSRLDLLGYSKWLNNNSFPQIASYYLRMQQRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M    LY++ +S+CSMK RL +EE G+ +  + +DI    +  +P Y++LN K V+PTL   +   +V+T+S +I+   A +  G V +P D  + +         D ++ Q+++Y  H  + + +++L AR  ++   +++ PEL   Y    +R  +      D   +   E    + +  ++  L D  F+ G+ Y++AD++WTV+L+R+++L  + W++    P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>83</Hit_num>
+  <Hit_id>gb|MGE0492669.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vulcanimicrobiota bacterium] &gt;gb|MGE4205404.1| glutathione S-transferase family protein [Vulcanimicrobiota bacterium]</Hit_def>
+  <Hit_accession>MGE0492669</Hit_accession>
+  <Hit_len>264</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>127.487</Hsp_bit-score>
+      <Hsp_score>319</Hsp_score>
+      <Hsp_evalue>3.79046e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>238</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>241</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>83</Hsp_identity>
+      <Hsp_positive>129</Hsp_positive>
+      <Hsp_gaps>21</Hsp_gaps>
+      <Hsp_align-len>250</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPA-DPVENKAALDWFQKGDQVNFQVITYGHKGV--PRGDELLIARRERAKEYAEKY----PELRSIYQAAHDRIVE-----HGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETA</Hsp_qseq>
+      <Hsp_hseq>MTRPTLYHMGISYYSMIARLVLAEKAVDYDSKELDIEVRFDNLYPDYARIQPRMTVPAMVHGEHVLTGSDSILDYVAR----QLPGPDLYPNPQAEEWVRRHYAFEVENLTMGRIANVNPLLRKLMLNKREKQRKLCLKFAAENPDLEQLYQAKAQTFVAKSQGLEGNARYE-----QALLEARQLLDELEQRLNTDPYVAGPEYSAADVVWTVFLVRLTFLRKPEEISSRPALAGYWTRVQARPSFQVA</Hsp_hseq>
+      <Hsp_midline>M   +LY+  +S  SM  RL + E  VDYD K++DI    +N  PDY R+  +  VP +V G+ V+T S +I+   A+     +P  D   N  A +W ++      + +T G      P   +L++ +RE+ ++   K+    P+L  +YQA     V       GN  Y+     QA ++ ++ LDEL+  L   P++AG  YS AD++WTV L R+  L     IS RP L  Y+ R++AR SF+ A</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>84</Hit_num>
+  <Hit_id>gb|MGO2319603.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio toranzoniae]</Hit_def>
+  <Hit_accession>MGO2319603</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>127.487</Hsp_bit-score>
+      <Hsp_score>319</Hsp_score>
+      <Hsp_evalue>4.02209e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>71</Hsp_identity>
+      <Hsp_positive>139</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAHIIRSIASLSEGNNLVPSGESDCRLMDKLINLADDIDLQILSYARHPSMEKSEKILDARITKALLMAEQYPELKDNYIVCAKRSENSKLFRVNSKHIEKVEQYALEAISFAEKQLEGNDFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKDQFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S +I+   A L  G   +P+   + +         D ++ Q+++Y  H  + + +++L AR  +A   AE+YPEL+  Y     R         ++  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W+   + P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>85</Hit_num>
+  <Hit_id>gb|MJF2032261.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio splendidus]</Hit_def>
+  <Hit_accession>MJF2032261</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>126.716</Hsp_bit-score>
+      <Hsp_score>317</Hsp_score>
+      <Hsp_evalue>6.22363e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>72</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEVRNGTTKVLTDSAHIIRSIASLSEGNNLVPSGESDCRLMDKLINLADDIDLQILSYARHPSMEKSEKILDARITKALLMAEQYPELKDNYIVCAKRSENSKLFRVNSKHIEKVEQYALEAISFAEKQLEGNHFLLGNVYTLADVIWTVVLSRLDLLGYRKWLDKDQFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ V +   +V+T+S +I+   A L  G   +P+   + +         D ++ Q+++Y  H  + + +++L AR  +A   AE+YPEL+  Y     R         ++  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L    W+   + P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>86</Hit_num>
+  <Hit_id>ref|WP_423176176.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio harveyi] &gt;gb|MFZ8767007.1| glutathione S-transferase family protein [Vibrio harveyi] &gt;gb|MGV0459232.1| glutathione S-transferase family protein [Vibrio harveyi] &gt;gb|MGV0464009.1| glutathione S-transferase family protein [Vibrio harveyi] &gt;gb|MGV0469911.1| glutathione S-transferase family protein [Vibrio harveyi] &gt;gb|MGV0507350.1| glutathione S-transferase family protein [Vibrio harveyi]</Hit_def>
+  <Hit_accession>WP_423176176</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>126.331</Hsp_bit-score>
+      <Hsp_score>316</Hsp_score>
+      <Hsp_evalue>9.4263e-31</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>71</Hsp_identity>
+      <Hsp_positive>139</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRIIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAHIIRSIASLSEGNNLIPSGESDCRLMDKLINLADDIDLQILSYARHPSMEKSEKILDARITKALLMADQYPELKDNYIFCAKRSENSKVFRVNSKHIEKVEQYALESISFAEKQLEGNHFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKDQFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S +I+   A L  G   IP+   + +         D ++ Q+++Y  H  + + +++L AR  +A   A++YPEL+  Y     R         ++  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W+   + P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>87</Hit_num>
+  <Hit_id>ref|WP_269977724.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio sp. MarTm2] &gt;gb|MDA0127793.1| glutathione S-transferase family protein [Vibrio sp. MarTm2]</Hit_def>
+  <Hit_accession>WP_269977724</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>126.331</Hsp_bit-score>
+      <Hsp_score>316</Hsp_score>
+      <Hsp_evalue>1.01554e-30</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>71</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGHIIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAHIIRSIASLSEGNNLIPSGESDCRLMDKLINLADDIDLQILSYARHPSMEKSEKILDARITKALLMADQYPELKDNYIVCAKRSENSKVFRVNSKHIEKVEQYALESISFAEKQLEGNHFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKDQFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +    +DI    E  +P Y++LN + V+PT+ + +   +V+T+S +I+   A L  G   IP+   + +         D ++ Q+++Y  H  + + +++L AR  +A   A++YPEL+  Y     R         ++  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W+   + P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>88</Hit_num>
+  <Hit_id>ref|WP_442480341.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Vibrio toranzoniae] &gt;gb|MGO2162288.1| glutathione S-transferase family protein [Vibrio toranzoniae]</Hit_def>
+  <Hit_accession>WP_442480341</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>125.946</Hsp_bit-score>
+      <Hsp_score>315</Hsp_score>
+      <Hsp_evalue>1.45827e-30</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>70</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>252</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MTSLMLYHHPLSVCSMKVRLALEEKGLAWSGRVIDIMRKQEQLDPWYLKLNPQGVIPTVEIRNGTTKVLTDSAHIIRSIASLSEGNNLVPSGESDCRLMDKLINLADDIDLQILSYARHPSMEKSEKILDTRITKALLMAEQYPELKDNYIVCAKRSENSKLFRVNSKHIEKVEQYALEAISFAEKQLEGNDFLLGNVYTLADVIWTVVLSRLDLLGYSKWLDKDQFPEISSYYLRMQHRKSYTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>M  + LY++ +S+CSMK RLA+EE G+ +  + +DI    E  +P Y++LN + V+PT+ + +   +V+T+S +I+   A L  G   +P+   + +         D ++ Q+++Y  H  + + +++L  R  +A   AE+YPEL+  Y     R         ++  + + E    + +   +  L    F+ G+ Y++AD++WTV+L+R+++L  + W+   + P + +YY RM+ R+S+  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>89</Hit_num>
+  <Hit_id>dbj|GAA3716825.1|</Hit_id>
+  <Hit_def>hypothetical protein GCM10022421_25850 [Oceanisphaera sediminis]</Hit_def>
+  <Hit_accession>GAA3716825</Hit_accession>
+  <Hit_len>240</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>125.176</Hsp_bit-score>
+      <Hsp_score>313</Hsp_score>
+      <Hsp_evalue>1.7924e-30</Hsp_evalue>
+      <Hsp_query-from>16</Hsp_query-from>
+      <Hsp_query-to>244</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>237</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>77</Hsp_identity>
+      <Hsp_positive>127</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>237</Hsp_align-len>
+      <Hsp_qseq>MKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGD---RVVTNSYNIVLEAAKL--GKVGIPADPVENKAALDWFQKGDQVNFQVITYG-HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWI--SERPNLLAYYQRMKARRSFETARVMPNW</Hsp_qseq>
+      <Hsp_hseq>MKVRLALEEKGLDWSSRIVDIVREQEQLEPWYIKLNPNGVIPTLEISNGTTEVVTNSASIIRFIATLPEGNSLSPTDKNDVQLMDKLIDLADEIDLQILSYARHPSMEKSEKILDTRINKSLLLAEQHPELRNNYLACAARSEKNKTFRVDEKHIKDIEQKAVESLSFAEKKLNGNIFLLGDRYSLADVIWTVVLSRLDLLGYTDWVDGNRFPLLGSYYQRAQDRKSFTLAQIQNEW</Hsp_hseq>
+      <Hsp_midline>MK RLA+EE G+D+  + VDI    E  EP Y++LN   V+PTL + +    VVTNS +I+   A L  G    P D  + +         D+++ Q+++Y  H  + + +++L  R  ++   AE++PELR+ Y A   R  ++     D   +   E    + L   +  L    F+ G  YS+AD++WTV+L+R+++L  T W+  +  P L +YYQR + R+SF  A++   W</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>90</Hit_num>
+  <Hit_id>gb|MCB9641671.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Myxococcales bacterium]</Hit_def>
+  <Hit_accession>MCB9641671</Hit_accession>
+  <Hit_len>273</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>125.561</Hsp_bit-score>
+      <Hsp_score>314</Hsp_score>
+      <Hsp_evalue>2.50962e-30</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>240</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>244</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>82</Hsp_identity>
+      <Hsp_positive>126</Hsp_positive>
+      <Hsp_gaps>20</Hsp_gaps>
+      <Hsp_align-len>247</Hsp_align-len>
+      <Hsp_qseq>LYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYG----------HKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARV</Hsp_qseq>
+      <Hsp_hseq>LYHFHLSYAAQIARLGLAEKGVAYDGFSIDL-LGGENYEPWYMEINPKGVVPTFVSDQDTVVGSLNIVRFADAHFPGPQLTPTDQAKRDVMEAWIARHQAVPERELTYALLPGFEGKMARKGFPDRIKILQKNKDKQPHLAEMYDQ-----KIADLKRWEH-DCN-DPETVQKMEAELDALFDDFSQHIADRTWVTGDEYSVADVLWTVLVARMHMMGIGHKVTQRPNLAAYLERAKARPSFKQAPV</Hsp_hseq>
+      <Hsp_midline>LY++ +S  +   RL + E GV YD   +D+    EN+EP Y+ +N K VVPT V     V  S NIV   +A   G    P D  +      W  +   V  + +TY            KG P   ++L   +++    AE Y +     + A  +  EH +C  D +TV + E +L    D+   H+AD+ ++ G  YS+AD++WTVL+AR+ M+ +   +++RPNL AY +R KAR SF+ A V</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>91</Hit_num>
+  <Hit_id>gb|MBL8678024.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Myxococcales bacterium]</Hit_def>
+  <Hit_accession>MBL8678024</Hit_accession>
+  <Hit_len>285</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>124.79</Hsp_bit-score>
+      <Hsp_score>312</Hsp_score>
+      <Hsp_evalue>7.06809e-30</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>246</Hsp_query-to>
+      <Hsp_hit-from>15</Hsp_hit-from>
+      <Hsp_hit-to>261</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>85</Hsp_identity>
+      <Hsp_positive>139</Hsp_positive>
+      <Hsp_gaps>17</Hsp_gaps>
+      <Hsp_align-len>255</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALD-WFQKGDQVNFQVITYGHKGVPRG------DELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVMPNWKG</Hsp_qseq>
+      <Hsp_hseq>MP-ITLFHHPGSLCSQKVRLALAEKGVPFESRVVDIGPRAENYERWYAELNPRMVVPTLVHDGRVVTDSARIVRYIDEQFAGPV-LRAETDEARSIEDAWIALADSLPLRELSYGTLRGPFGWILRHSDRVRLRKLERGRD---ANPDLAPLYQARIDDVRQWFEVSRNPRKVSELVDSVNATLAKLDAHIGQRAFIAGAHYGLADILWTVVIARLYALGLRSTVDAHRNVARYFARIEQRPSLARAGV---WKS</Hsp_hseq>
+      <Hsp_midline>MP ++L+++  S+CS K RLA+ E GV ++ + VDIG   EN+E  Y  LN + VVPTLV   RVVT+S  IV  ++    G V + A+  E ++  D W    D +  + ++YG    P G      D + + + ER ++     P+L  +YQA  D + +    + +   V++    +   L +LDAH+  + FIAG++Y +ADI+WTV++AR+  L + + +    N+  Y+ R++ R S   A V   WK </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>92</Hit_num>
+  <Hit_id>gb|MIA3481185.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Solirhodobacter sp.]</Hit_def>
+  <Hit_accession>MIA3481185</Hit_accession>
+  <Hit_len>245</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>123.635</Hsp_bit-score>
+      <Hsp_score>309</Hsp_score>
+      <Hsp_evalue>8.82141e-30</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>241</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>237</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>83</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>6</Hsp_gaps>
+      <Hsp_align-len>242</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDE-LLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVM</Hsp_qseq>
+      <Hsp_hseq>MSEIVLYDHRGSVCSQMARLALVEKGIAFRRRQIDIMETNEQFEPWYVALNPKAVVPTLAIGDEVVTDTIRIVNRVDAFGGPDLSGDDTTQ----DWLREIMALHYGVLLYRNRLEPDGTSPQIVARGRFLAEMAKTRPDLKEIVAARLKGNEKLKKLLGDPKGIATHIGATRHLVDRLIRTSDRIPFIAGDSYSLADCFATAALARFTIHGFAEWWAD-TSLEAYYARMKSRESFQAAEVL</Hsp_hseq>
+      <Hsp_midline>M E+ LY++  S+CS   RLA+ E G+ +  +Q+DI    E FEP YV LN KAVVPTL +GD VVT++  IV      G   +  D        DW ++   +++ V+ Y ++  P G    ++AR     E A+  P+L+ I  A      +      D   +A      +  +D L       PFIAG +YS+AD   T  LAR  +     W ++  +L AYY RMK+R SF+ A V+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>93</Hit_num>
+  <Hit_id>gb|MIA3851542.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Solirhodobacter sp.]</Hit_def>
+  <Hit_accession>MIA3851542</Hit_accession>
+  <Hit_len>245</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>123.635</Hsp_bit-score>
+      <Hsp_score>309</Hsp_score>
+      <Hsp_evalue>9.0112e-30</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>241</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>237</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>83</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>6</Hsp_gaps>
+      <Hsp_align-len>242</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDE-LLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISERPNLLAYYQRMKARRSFETARVM</Hsp_qseq>
+      <Hsp_hseq>MSEIVLYDHRGSVCSQMARLALVEKGIAFRRRQIDIMETNEQFEPWYVALNPKAVVPTLAIGDEVVTDTIRIVNRVDAFGGPDLSGDDTTQ----DWLREIMALHYGVLLYRNRLEPDGTSPQIVARGRFLAEIAKTRPDLKEIVAARLKGNEKLKKLLGDPKGIATHIGATRHLVDRLIRTSDRIPFIAGDSYSLADCFATAALARFTIHGFAEWWAD-TSLEAYYARMKSRESFQAAEVL</Hsp_hseq>
+      <Hsp_midline>M E+ LY++  S+CS   RLA+ E G+ +  +Q+DI    E FEP YV LN KAVVPTL +GD VVT++  IV      G   +  D        DW ++   +++ V+ Y ++  P G    ++AR     E A+  P+L+ I  A      +      D   +A      +  +D L       PFIAG +YS+AD   T  LAR  +     W ++  +L AYY RMK+R SF+ A V+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>94</Hit_num>
+  <Hit_id>gb|MHK6455512.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Myxococcota bacterium]</Hit_def>
+  <Hit_accession>MHK6455512</Hit_accession>
+  <Hit_len>272</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>123.635</Hsp_bit-score>
+      <Hsp_score>309</Hsp_score>
+      <Hsp_evalue>1.29632e-29</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>240</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>249</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>77</Hsp_identity>
+      <Hsp_positive>127</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>242</Hsp_align-len>
+      <Hsp_qseq>LYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVI---TYGHKGVPRGDELLIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWISE--RPNLLAYYQRMKARRSFETARV</Hsp_qseq>
+      <Hsp_hseq>LYHFPLSPYSMRVRLVLEEKGVDWESRIVDI-VNMENYEPWFVSMNPSATVPALARGDEVIVGSERIARHVDESFPGPRLLPEDLAAREVVEAWVARAAGFPMEVVHAAMAGSTALPFEARTFGPRIKKLRAFAKRRPDLESRYRAKIDDIEKKSAMVASPISREEAEALVSGELDALSAALGAAEWVAGSTYSMADVFWTVVLSRLSLLGASDGFSEARRPAVASWWRRIRERPSFERADV</Hsp_hseq>
+      <Hsp_midline>LY++ +S  SM+ RL +EE GVD++ + VDI   +EN+EP +V +N  A VP L  GD V+  S  I   ++ +  G   +P D    +    W  +      +V+     G   +P        R ++ + +A++ P+L S Y+A  D I +         +  +AE  +   LD L A L    ++AGS YS+AD+ WTV+L+R+ +L  +   SE  RP + ++++R++ R SFE A V</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>95</Hit_num>
+  <Hit_id>gb|MHR5144786.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Paracoccaceae bacterium]</Hit_def>
+  <Hit_accession>MHR5144786</Hit_accession>
+  <Hit_len>250</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>123.25</Hsp_bit-score>
+      <Hsp_score>308</Hsp_score>
+      <Hsp_evalue>1.34179e-29</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>241</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>242</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>88</Hsp_identity>
+      <Hsp_positive>126</Hsp_positive>
+      <Hsp_gaps>15</Hsp_gaps>
+      <Hsp_align-len>249</Hsp_align-len>
+      <Hsp_qseq>MPEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITY-GHKGVPRGDELLIARRERAKEYAEKYPELRSIYQ---AAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWIS--ERPNLLAYYQRMKARRSFETARVM</Hsp_qseq>
+      <Hsp_hseq>MTEILLYDHPASICSQMARLALVEKGVGFRRQTIDIMRKAEQFEPWYVALNPRAVVPTLVVGAEVVTDTIRIVHRINSDFPGPDLAPADPDPME---RWLADIMGLHYGVLLYAGRLGPDRTSPTIIARGEMLRQLRAARPELRGMLDRRIEGNERLQEILKSPEQVDTHVEAARALVRRMEA----ALETPFLCGAAFSLADCFAIAALARFRVHGFETWWSAGQSPRVAAYYRRMKARPSFAGAGVL</Hsp_hseq>
+      <Hsp_midline>M E+ LY++  SICS   RLA+ E GV +  + +DI    E FEP YV LN +AVVPTLVVG  VVT++  IV  + +   G    PADP   +    W      +++ V+ Y G  G  R    +IAR E  ++     PELR +       ++R+ E        DT  +A   L +R++       + PF+ G+ +S+AD      LAR  +     W S  + P + AYY+RMKAR SF  A V+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>96</Hit_num>
+  <Hit_id>gb|MHS5142215.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Nannocystaceae bacterium]</Hit_def>
+  <Hit_accession>MHS5142215</Hit_accession>
+  <Hit_len>314</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>124.79</Hsp_bit-score>
+      <Hsp_score>312</Hsp_score>
+      <Hsp_evalue>1.34266e-29</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>236</Hsp_query-to>
+      <Hsp_hit-from>29</Hsp_hit-from>
+      <Hsp_hit-to>267</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>82</Hsp_identity>
+      <Hsp_positive>133</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>242</Hsp_align-len>
+      <Hsp_qseq>PEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKL-GKVGIPADPVENKAALDWFQKGDQVNFQVITYGH-KGVPRGDEL--LIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVD-LQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWIS--ERPNLLAYYQRMKARRSFE</Hsp_qseq>
+      <Hsp_hseq>PAVRLYHFPTSLCSQKVRLALAEKGVAWQGVIVNIGPAHEQLQPWYAQLNPRLVVPTLAIDDSVITNSRQIVETINGLPGPTLVPDDLRDEVMA--WVELQDRLPMRELELAQTKGLVRWLRRWSFGQKRKRLRKLTKKHPELTEVYRHKLDDI-DKLEQAVSGRAAARELVDEIEAVLDGLERHLADQRWLAGDRYTLADLVWTPVIARLEHIGFARTLAAHRRPNIAGWYARLRERPSWD</Hsp_hseq>
+      <Hsp_midline>P V LY++  S+CS K RLA+ E GV +    V+IG A E  +P Y +LN + VVPTL + D V+TNS  IV     L G   +P D  +   A  W +  D++  + +     KG+ R         +R+R ++  +K+PEL  +Y+   D I +    A      A+  VD ++  LD L+ HLAD+ ++AG  Y++AD++WT ++AR+E +     ++   RPN+  +Y R++ R S++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>97</Hit_num>
+  <Hit_id>gb|MDJ0591639.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Pleurocapsa sp. MO_226.B13]</Hit_def>
+  <Hit_accession>MDJ0591639</Hit_accession>
+  <Hit_len>269</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>123.635</Hsp_bit-score>
+      <Hsp_score>309</Hsp_score>
+      <Hsp_evalue>1.51166e-29</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>238</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>243</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>78</Hsp_identity>
+      <Hsp_positive>129</Hsp_positive>
+      <Hsp_gaps>14</Hsp_gaps>
+      <Hsp_align-len>245</Hsp_align-len>
+      <Hsp_qseq>VSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDELLIARRE-RAKE-----YAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNM-TAWISE-RPNLLAYYQRMKARRSFETA</Hsp_qseq>
+      <Hsp_hseq>LELFHASESLCSQKVKLVLAEKNLEWKSHLLNL-LTFENLQPNYIQLNPKAVVPTLIDDGRVITDSATIIKYLDRQFPNPKLTPAEPKLQEKMNNWIDLQDRFPLRELMYGNY---RGIEGIILRRSVRVKEKLLPQLIQTYPEFRQQYLAKLKDVREWNSTINNKQEIAEIDAKIKPILDRLEEQLSQTPWLCGDTYSLADTVWTAVLNRLNELKYDLLWENNTRPNLELYFARLKSRSSFNTA</Hsp_hseq>
+      <Hsp_midline>+ L++ + S+CS K +L + E  +++    +++    EN +P+Y++LN KAVVPTL+   RV+T+S  I+  L+         PA+P   +   +W    D+   + + YG+    RG E +I RR  R KE       + YPE R  Y A    + E  +   +   +A+ +  ++  LD L+  L+  P++ G  YS+AD +WT +L R+  L     W +  RPNL  Y+ R+K+R SF TA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>98</Hit_num>
+  <Hit_id>gb|MHS8526194.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Nannocystaceae bacterium]</Hit_def>
+  <Hit_accession>MHS8526194</Hit_accession>
+  <Hit_len>314</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>124.79</Hsp_bit-score>
+      <Hsp_score>312</Hsp_score>
+      <Hsp_evalue>1.52346e-29</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>236</Hsp_query-to>
+      <Hsp_hit-from>29</Hsp_hit-from>
+      <Hsp_hit-to>267</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>82</Hsp_identity>
+      <Hsp_positive>133</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>242</Hsp_align-len>
+      <Hsp_qseq>PEVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVLEAAKL-GKVGIPADPVENKAALDWFQKGDQVNFQVITYGH-KGVPRGDEL--LIARRERAKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVD-LQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWIS--ERPNLLAYYQRMKARRSFE</Hsp_qseq>
+      <Hsp_hseq>PAVRLYHFPTSLCSQKVRLALAEKGVAWQGVIVNIGPAHEQLQPWYAQLNPRLVVPTLAIDDSVITNSRQIVETIDGLPGPTLVPDDLRDEVMA--WVELQDRLPMRELELAQTKGLVRWLRRWSFGQKRKRLRKLTKKHPELTEVYRHKLDDI-DKLEQAVSGRAAARELVDEIEAVLDGLERHLADQHWLAGDRYTLADLVWTPVIARLEHIGFARTLAAHRRPNIAGWYARLRERPSWD</Hsp_hseq>
+      <Hsp_midline>P V LY++  S+CS K RLA+ E GV +    V+IG A E  +P Y +LN + VVPTL + D V+TNS  IV     L G   +P D  +   A  W +  D++  + +     KG+ R         +R+R ++  +K+PEL  +Y+   D I +    A      A+  VD ++  LD L+ HLAD+ ++AG  Y++AD++WT ++AR+E +     ++   RPN+  +Y R++ R S++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>99</Hit_num>
+  <Hit_id>gb|MCA9716815.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Myxococcales bacterium] &gt;gb|MCB9750649.1| glutathione S-transferase family protein [Myxococcales bacterium]</Hit_def>
+  <Hit_accession>MCA9716815</Hit_accession>
+  <Hit_len>290</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>124.02</Hsp_bit-score>
+      <Hsp_score>310</Hsp_score>
+      <Hsp_evalue>1.67234e-29</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>243</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>257</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>90</Hsp_identity>
+      <Hsp_positive>135</Hsp_positive>
+      <Hsp_gaps>17</Hsp_gaps>
+      <Hsp_align-len>255</Hsp_align-len>
+      <Hsp_qseq>EVSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIV--LEAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKG-----VPRGDELLIARRERAKE-YAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLAD-KPFIAGSNYSIADIMWTVLLARIEMLNM-TAWISERPNLLAYYQRMKARRSFETA----RVMPN</Hsp_qseq>
+      <Hsp_hseq>QLTLYHFPHSLCSQKVRLALAEKGVRYATRVVNIGPAHENYEPWYMRLNPRGVVPTLVHDGEPIVDSARIVRYIDEHLPGPPLQPEDPDAHAEMEDWIQRQDRFPMRELSYSSGSSFVLPLARGT---ILRRARVLEAHRRRNPALDAAYRARIADVQQWRRTVSSPEAIAELRAQLTDLLEALELQLADGRSFIAGERYSLADVVWTVFLARVRFLRGDGAFTSTMPRVRAYWERVRARPSFARADIRERVKPT</Hsp_hseq>
+      <Hsp_midline>+++LY++  S+CS K RLA+ E GV Y  + V+IG A EN+EP Y+RLN + VVPTLV     + +S  IV  ++    G    P DP  +    DW Q+ D+   + ++Y         + RG    I RR R  E +  + P L + Y+A    + +        + +A+    L   L+ L+  LAD + FIAG  YS+AD++WTV LAR+  L    A+ S  P + AY++R++AR SF  A    RV P </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>100</Hit_num>
+  <Hit_id>gb|MHD4969334.1|</Hit_id>
+  <Hit_def>glutathione S-transferase family protein [Myxococcota bacterium]</Hit_def>
+  <Hit_accession>MHD4969334</Hit_accession>
+  <Hit_len>291</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>124.02</Hsp_bit-score>
+      <Hsp_score>310</Hsp_score>
+      <Hsp_evalue>1.9609e-29</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>236</Hsp_query-to>
+      <Hsp_hit-from>28</Hsp_hit-from>
+      <Hsp_hit-to>266</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>84</Hsp_identity>
+      <Hsp_positive>129</Hsp_positive>
+      <Hsp_gaps>30</Hsp_gaps>
+      <Hsp_align-len>251</Hsp_align-len>
+      <Hsp_qseq>VSLYNYTMSICSMKTRLAMEEFGVDYDDKQVDIGFALENFEPDYVRLNEKAVVPTLVVGDRVVTNSYNIVL--EAAKLGKVGIPADPVENKAALDWFQKGDQVNFQVITYGHKGVPRGDEL---------LIARRER-----AKEYAEKYPELRSIYQAAHDRIVEHGNCAYDADTVAQAEVDLQKRLDELDAHLADKPFIAGSNYSIADIMWTVLLARIEMLNMTAWIS--ERPNLLAYYQRMKARRSFE</Hsp_qseq>
+      <Hsp_hseq>VELYHSGASLCSQKVRLVLHEKGVSWQEHRINLT-AEENLAPAYMRINPRGVVPTLIDGDNTVFDSRTIMLYIDRSFPGPPLLPSGEEARRNVNQWLTLQDEFPVRELTYGNLPGPIGRMMRAKVPKRIALIERLQRENPDLAEAYAVKLADTRNWIRDQAD-----------TKTVSDINARLVSLLDQLEKHLATGPWIGGDSYSLADIAWTTLLARAEVVGLTALVNAPSRPRVSDYYARLRARPSFD</Hsp_hseq>
+      <Hsp_midline>V LY+   S+CS K RL + E GV + + ++++  A EN  P Y+R+N + VVPTL+ GD  V +S  I+L  + +  G   +P+     +    W    D+   + +TYG+   P G  +         LI R +R     A+ YA K  + R+  +   D             TV+     L   LD+L+ HLA  P+I G +YS+ADI WT LLAR E++ +TA ++   RP +  YY R++AR SF+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>1212227759</Statistics_db-num>
+      <Statistics_db-len>285550756</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>

@@ -1,0 +1,159 @@
+ID   PCPC_SPHCR              Reviewed;         248 AA.
+AC   Q03520; Q8KN34;
+DT   01-JUN-1994, integrated into UniProtKB/Swiss-Prot.
+DT   23-JAN-2007, sequence version 3.
+DT   04-NOV-2026, entry version 100.
+DE   RecName: Full=Tetrachloro-p-hydroquinone reductive dehalogenase {ECO:0000303|PubMed:1459949};
+DE            Short=TeCH reductive dehalogenase {ECO:0000303|PubMed:1459949};
+DE            EC=1.21.4.5 {ECO:0000269|PubMed:1459949, ECO:0000269|PubMed:8931562};
+DE   AltName: Full=Tetrachlorohydroquinone dehalogenase {ECO:0000303|PubMed:8931562};
+DE            Short=TCHQ dehalogenase {ECO:0000303|PubMed:8931562};
+GN   Name=pcpC {ECO:0000303|PubMed:8478329};
+OS   Sphingobium chlorophenolicum.
+OC   Bacteria; Pseudomonadati; Pseudomonadota; Alphaproteobacteria;
+OC   Sphingomonadales; Sphingobiaceae; Sphingobium.
+OX   NCBI_TaxID=46429;
+RN   [1] {ECO:0000312|EMBL:AAM96673.1}
+RP   NUCLEOTIDE SEQUENCE [GENOMIC DNA], AND INDUCTION.
+RC   STRAIN=ATCC 39723 / DSM 6824 / L-1;
+RX   PubMed=8478329; DOI=10.1128/jb.175.9.2640-2644.1993;
+RA   Orser C.S., Dutton J., Lange C.C., Jablonski P.E., Xun L., Hargis M.;
+RT   "Characterization of a Flavobacterium glutathione S-transferase gene
+RT   involved reductive dechlorination.";
+RL   J. Bacteriol. 175:2640-2644(1993).
+RN   [2] {ECO:0000312|EMBL:AAM96673.1}
+RP   SEQUENCE REVISION TO 78-79 AND 180, FUNCTION, PATHWAY, AND INDUCTION.
+RC   STRAIN=ATCC 39723 / DSM 6824 / L-1;
+RX   PubMed=12169590; DOI=10.1128/jb.184.17.4672-4680.2002;
+RA   Cai M., Xun L.;
+RT   "Organization and regulation of pentachlorophenol-degrading genes in
+RT   Sphingobium chlorophenolicum ATCC 39723.";
+RL   J. Bacteriol. 184:4672-4680(2002).
+RN   [3]
+RP   PROTEIN SEQUENCE OF 2-19, FUNCTION, CATALYTIC ACTIVITY, BIOPHYSICOCHEMICAL
+RP   PROPERTIES, AND SUBUNIT.
+RC   STRAIN=ATCC 39723 / DSM 6824 / L-1;
+RX   PubMed=1459949; DOI=10.1128/jb.174.24.8003-8007.1992;
+RA   Xun L., Topp E., Orser C.S.;
+RT   "Purification and characterization of a tetrachloro-p-hydroquinone
+RT   reductive dehalogenase from a Flavobacterium sp.";
+RL   J. Bacteriol. 174:8003-8007(1992).
+RN   [4]
+RP   FUNCTION, CATALYTIC ACTIVITY, REACTION MECHANISM, AND MUTAGENESIS OF CYS-14
+RP   AND CYS-157.
+RC   STRAIN=ATCC 39723 / DSM 6824 / L-1;
+RX   PubMed=8931562; DOI=10.1021/bi961730f;
+RA   McCarthy D.L., Navarrete S., Willett W.S., Babbitt P.C., Copley S.D.;
+RT   "Exploration of the relationship between tetrachlorohydroquinone
+RT   dehalogenase and the glutathione S-transferase superfamily.";
+RL   Biochemistry 35:14634-14642(1996).
+CC   -!- FUNCTION: Dehalogenase involved in the degradation of pentachlorophenol
+CC       (PCP), a general biocide and a major environmental pollutant
+CC       (PubMed:12169590, PubMed:1459949). It catalyzes the sequential
+CC       reduction of tetrachlorohydroquinone (TCHQ) to trichlorohydroquinone
+CC       (TrCH) and then to dichlorohydroquinone (DiCH), using glutathione as
+CC       the reducing agent (PubMed:1459949, PubMed:8931562). The enzyme cannot
+CC       use NADPH, NADH, dithiothreitol or ascorbic acid as the reducing agent
+CC       (PubMed:1459949). It also produces substantial amounts of 2,3,5-
+CC       trichloro-6-S-glutathionylhydroquinone (GS-TriCHQ) and an unidentified
+CC       isomer of dichloro-S-glutathionylhydroquinone (GS-DCHQ), which are
+CC       probably not physiologically relevant products (PubMed:8931562).
+CC       {ECO:0000269|PubMed:12169590, ECO:0000269|PubMed:1459949,
+CC       ECO:0000269|PubMed:8931562}.
+CC   -!- CATALYTIC ACTIVITY:
+CC       Reaction=2,3,6-trichlorohydroquinone + glutathione disulfide + chloride
+CC         = 2,3,5,6-tetrachlorohydroquinone + 2 glutathione;
+CC         Xref=Rhea:RHEA:56828, ChEBI:CHEBI:17996, ChEBI:CHEBI:57925,
+CC         ChEBI:CHEBI:57994, ChEBI:CHEBI:58297, ChEBI:CHEBI:141023;
+CC         EC=1.21.4.5; Evidence={ECO:0000269|PubMed:1459949,
+CC         ECO:0000269|PubMed:8931562};
+CC       PhysiologicalDirection=right-to-left; Xref=Rhea:RHEA:56830;
+CC         Evidence={ECO:0000269|PubMed:1459949, ECO:0000269|PubMed:8931562};
+CC   -!- CATALYTIC ACTIVITY:
+CC       Reaction=2,6-dichlorohydroquinone + glutathione disulfide + chloride +
+CC         H(+) = 2,3,6-trichlorohydroquinone + 2 glutathione;
+CC         Xref=Rhea:RHEA:56832, ChEBI:CHEBI:15378, ChEBI:CHEBI:17996,
+CC         ChEBI:CHEBI:57925, ChEBI:CHEBI:58297, ChEBI:CHEBI:141023,
+CC         ChEBI:CHEBI:141024; EC=1.21.4.5;
+CC         Evidence={ECO:0000269|PubMed:1459949, ECO:0000269|PubMed:8931562};
+CC       PhysiologicalDirection=right-to-left; Xref=Rhea:RHEA:56834;
+CC         Evidence={ECO:0000269|PubMed:1459949, ECO:0000269|PubMed:8931562};
+CC   -!- BIOPHYSICOCHEMICAL PROPERTIES:
+CC       pH dependence:
+CC         Optimum pH is 6.0-7.0. {ECO:0000269|PubMed:1459949};
+CC       Temperature dependence:
+CC         Optimum temperature is 40 degrees Celsius.
+CC         {ECO:0000269|PubMed:1459949};
+CC   -!- PATHWAY: Xenobiotic degradation; pentachlorophenol degradation.
+CC       {ECO:0000269|PubMed:12169590, ECO:0000305|PubMed:1459949,
+CC       ECO:0000305|PubMed:8478329}.
+CC   -!- SUBUNIT: Homodimer. {ECO:0000269|PubMed:1459949}.
+CC   -!- INDUCTION: Constitutively expressed. {ECO:0000269|PubMed:12169590,
+CC       ECO:0000269|PubMed:8478329}.
+CC   -!- SIMILARITY: Belongs to the GST superfamily. {ECO:0000305}.
+CC   ---------------------------------------------------------------------------
+CC   Copyrighted by the UniProt Consortium, see https://www.uniprot.org/terms
+CC   Distributed under the Creative Commons Attribution (CC BY 4.0) License
+CC   ---------------------------------------------------------------------------
+DR   EMBL; AF512952; AAM96673.1; -; Genomic_DNA.
+DR   RefSeq; WP_013849830.1; NZ_JFHR01000093.1.
+DR   AlphaFoldDB; Q03520; -.
+DR   SMR; Q03520; -.
+DR   eggNOG; COG0625; Bacteria.
+DR   OrthoDB; 9810080at2; -.
+DR   BioCyc; MetaCyc:PCPCFLAVO-MONOMER; -.
+DR   BRENDA; 1.21.4.5; 7700.
+DR   UniPathway; UPA00691; -.
+DR   GO; GO:0004364; F:glutathione transferase activity; IEA:InterPro.
+DR   GO; GO:0052690; F:trichloro-p-hydroquinone reductive dehalogenase activity; IEA:RHEA.
+DR   GO; GO:0019338; P:pentachlorophenol catabolic process; IEA:UniProtKB-UniPathway.
+DR   CDD; cd00299; GST_C_family; 1.
+DR   CDD; cd00570; GST_N_family; 1.
+DR   Gene3D; 1.20.1050.10; -; 1.
+DR   Gene3D; 3.40.30.10; Glutaredoxin; 1.
+DR   InterPro; IPR010987; Glutathione-S-Trfase_C-like.
+DR   InterPro; IPR036282; Glutathione-S-Trfase_C_sf.
+DR   InterPro; IPR040079; Glutathione_S-Trfase.
+DR   InterPro; IPR004045; Glutathione_S-Trfase_N.
+DR   InterPro; IPR044617; TCHQD.
+DR   InterPro; IPR036249; Thioredoxin-like_sf.
+DR   PANTHER; PTHR45374; GLUTATHIONE S-TRANSFERASE TCHQD; 1.
+DR   PANTHER; PTHR45374:SF1; GLUTATHIONE S-TRANSFERASE TCHQD; 1.
+DR   Pfam; PF13410; GST_C_2; 1.
+DR   Pfam; PF02798; GST_N; 1.
+DR   SFLD; SFLDS00019; Glutathione_Transferase_(cytos; 1.
+DR   SUPFAM; SSF47616; GST C-terminal domain-like; 1.
+DR   SUPFAM; SSF52833; Thioredoxin-like; 1.
+DR   PROSITE; PS50405; GST_CTER; 1.
+DR   PROSITE; PS50404; GST_NTER; 1.
+PE   1: Evidence at protein level;
+KW   Aromatic hydrocarbons catabolism; Direct protein sequencing;
+KW   Oxidoreductase.
+FT   INIT_MET        1
+FT                   /note="Removed"
+FT                   /evidence="ECO:0000269|PubMed:1459949"
+FT   CHAIN           2..248
+FT                   /note="Tetrachloro-p-hydroquinone reductive dehalogenase"
+FT                   /id="PRO_0000185991"
+FT   DOMAIN          2..84
+FT                   /note="GST N-terminal"
+FT                   /evidence="ECO:0000255|PROSITE-ProRule:PRU00684"
+FT   DOMAIN          133..248
+FT                   /note="GST C-terminal"
+FT                   /evidence="ECO:0000255|PROSITE-ProRule:PRU00685"
+FT   MUTAGEN         14
+FT                   /note="C->S: Produces
+FT                   2,3,5-trichloro-6-S-glutathionylhydroquinone and
+FT                   dichloro-S-glutathionylhydroquinone, but no
+FT                   2,6-dichlorohydroquinone."
+FT                   /evidence="ECO:0000269|PubMed:8931562"
+FT   MUTAGEN         157
+FT                   /note="C->S: No effect."
+FT                   /evidence="ECO:0000269|PubMed:8931562"
+SQ   SEQUENCE   248 AA;  28246 MW;  A6B4A59A65F8AC77 CRC64;
+     MPEVSLYNYT MSICSMKTRL AMEEFGVDYD DKQVDIGFAL ENFEPDYVRL NEKAVVPTLV
+     VGDRVVTNSY NIVLEAAKLG KVGIPADPVE NKAALDWFQK GDQVNFQVIT YGHKGVPRGD
+     ELLIARRERA KEYAEKYPEL RSIYQAAHDR IVEHGNCAYD ADTVAQAEVD LQKRLDELDA
+     HLADKPFIAG SNYSIADIMW TVLLARIEML NMTAWISERP NLLAYYQRMK ARRSFETARV
+     MPNWKGGI
+//

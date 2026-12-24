@@ -1,0 +1,8 @@
+Gene,Locus tag,Proteína,Início,Fim,Cadeia,Produto
+,SPHCH_RS20010,WP_013849827.1,1308594,1309790,-1,cation:proton antiporter
+,SPHCH_RS20015,WP_013849828.1,1309914,1310891,-1,MBL fold metallo-hydrolase
+,SPHCH_RS20020,WP_041391151.1,1310907,1313195,-1,TonB-dependent receptor
+,SPHCH_RS20025,WP_013849830.1,1313518,1314264,-1,tetrachloro-P-hydroquinone reductive dehalogenase PcpC
+,SPHCH_RS20030,WP_013849831.1,1314468,1315409,-1,glutathione S-transferase family protein
+,SPHCH_RS20035,WP_013849832.1,1315393,1316436,-1,LysR family transcriptional regulator
+,SPHCH_RS20040,WP_013849833.1,1316598,1317470,-1,methylenetetrahydrofolate reductase

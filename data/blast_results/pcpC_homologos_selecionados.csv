@@ -1,0 +1,74 @@
+Accession,Descrição,E-value,Identidade (%),Cobertura (%),Comprimento do alinhamento
+WP_218016631,"glutathione S-transferase family protein, partial [Sphingobium chlorophenolicum]",0.0,100.0,100.0,248
+A40625,tetrachloro-p-hydroquinone reductive dehalogenase (EC 1.-.-.-) - Flavobacterium sp [Flavobacterium sp.],0.0,98.79032258064517,100.0,248
+AAL24440,tetrachlorohydroquinone reductive dehalogenase [Sphingobium sp. UG30],6.46652e-177,95.56451612903226,100.0,248
+WP_036523909,MULTISPECIES: tetrachloro-P-hydroquinone reductive dehalogenase PcpC [Novosphingobium] >gb|EZP83943.1| Tetrachloro-P-hydroquinone reductive dehalogenase [Novosphingobium resinovorum],1.13972e-146,80.24193548387096,100.0,248
+WP_066959614,tetrachloro-P-hydroquinone reductive dehalogenase PcpC [Rhizorhabdus dicambivorans] >gb|ATE63630.1| glutathione S-transferase family protein [Rhizorhabdus dicambivorans] >gb|AWQ38077.1| glutathione S-transferase [Rhizorhabdus dicambivorans] >gb|PCE42756.1| glutathione S-transferase family protein [Rhizorhabdus dicambivorans],1.18854e-142,78.62903225806451,100.0,248
+WP_176598100,MULTISPECIES: glutathione S-transferase family protein [Sphingobium],2.36865e-138,93.5960591133005,81.85483870967742,203
+MBJ7437756,glutathione S-transferase family protein [Sphingopyxis sp.],5.21107e-131,75.80645161290323,100.0,248
+HUY17934,glutathione S-transferase family protein [Binataceae bacterium (SeqCode)],2.14729e-72,49.799196787148595,100.0,249
+MID3426856,glutathione S-transferase family protein [Paraburkholderia sp. GW821-FHT02A12],9.21671e-67,44.354838709677416,100.0,248
+SOE54686,Glutathione S-transferase [Burkholderia sp. OK233],1.19293e-64,43.95161290322581,100.0,248
+MFM0741173,glutathione S-transferase family protein [Paraburkholderia xenovorans],2.67508e-63,42.74193548387097,100.0,248
+AIO36271,tetrachloro-P-hydroquinone reductive dehalogenase [Burkholderia cenocepacia],1.85245e-62,43.145161290322584,100.0,248
+HWS68874,glutathione S-transferase family protein [Steroidobacteraceae bacterium],6.90116e-62,42.33870967741935,100.0,248
+MCK5506589,glutathione S-transferase family protein [Thermodesulfovibrionia bacterium],2.38499e-61,42.06349206349206,100.0,252
+MGH7964262,glutathione S-transferase family protein [Binatia bacterium] >gb|MGH8006575.1| glutathione S-transferase family protein [Binatia bacterium],2.24103e-60,41.666666666666664,100.0,252
+MBE9503659,glutathione S-transferase family protein [Pseudomonadota bacterium],6.87107e-55,41.26984126984127,100.0,252
+MBL90677,hypothetical protein [Myxococcales bacterium],4.21479e-53,39.75903614457831,99.59677419354838,249
+NWF38999,glutathione S-transferase family protein [Mariprofundus sp. NF],5.75949e-50,37.301587301587304,98.38709677419355,252
+WP_206675293,glutathione S-transferase family protein [Mariprofundus sp. NF],1.30503e-49,37.301587301587304,98.38709677419355,252
+MJD0258729,glutathione S-transferase family protein [Phycisphaerales bacterium],2.14515e-46,35.317460317460316,98.38709677419355,252
+RLL50531,glutathione S-transferase family protein [Mariprofundus sp. EBB-1],3.5093e-45,34.12698412698413,98.38709677419355,252
+WP_370050742,glutathione S-transferase family protein [Mariprofundus sp. EBB-1],3.97707e-45,34.12698412698413,98.38709677419355,252
+WP_490595971,glutathione S-transferase family protein [Psychrobacter immobilis] >gb|MHX1526775.1| glutathione S-transferase family protein [Psychrobacter immobilis],9.26368e-45,36.111111111111114,98.38709677419355,252
+PHS79189,MAG: glutathione S-transferase [Rhodospirillaceae bacterium],9.43328e-43,33.73015873015873,98.38709677419355,252
+MDX8387511,glutathione S-transferase family protein [Ghiorsea sp.],3.88867e-42,33.333333333333336,98.38709677419355,252
+WP_293265453,glutathione S-transferase family protein [Neptunomonas sp.],7.78054e-41,34.92063492063492,98.38709677419355,252
+WP_126486887,glutathione S-transferase family protein [Halomonas nitroreducens] >gb|RTQ98354.1| glutathione S-transferase family protein [Halomonas nitroreducens],9.14257e-41,32.93650793650794,98.38709677419355,252
+MCP5044912,glutathione S-transferase family protein [bacterium],1.0509e-40,37.15415019762846,98.38709677419355,253
+NVK41034,glutathione S-transferase family protein [Oceanospirillaceae bacterium],9.32157e-40,33.333333333333336,98.38709677419355,252
+WP_019620049,glutathione S-transferase family protein [Amphritea japonica] >dbj|BBB27140.1| glutathione S-transferase [Amphritea japonica ATCC BAA-1530],7.09877e-39,34.12698412698413,98.38709677419355,252
+MEH6443683,glutathione S-transferase family protein [Oceanospirillaceae bacterium],1.69376e-38,32.142857142857146,98.38709677419355,252
+MEZ4451630,glutathione S-transferase family protein [Nannocystaceae bacterium],1.77339e-38,35.36585365853659,97.1774193548387,246
+MFT7006976,glutathione S-transferase [Colwellia sp.],1.86555e-38,32.142857142857146,98.38709677419355,252
+MGY8872407,glutathione S-transferase family protein [Pseudomonadales bacterium],3.16057e-38,35.390946502057616,94.75806451612904,243
+WP_054340325,glutathione S-transferase family protein [Neptunomonas antarctica] >emb|SIS82914.1| tetrachloro-p-hydroquinone reductive dehalogenase [Neptunomonas antarctica],9.13105e-38,33.333333333333336,98.38709677419355,252
+MBQ0782960,glutathione S-transferase family protein [Amphritea sp.],9.8431e-38,33.73015873015873,98.38709677419355,252
+MDX2367477,glutathione S-transferase family protein [Colwellia sp.],1.25972e-37,30.952380952380953,98.38709677419355,252
+WP_026006160,glutathione S-transferase family protein [Moritella dasanensis],4.1223e-37,31.746031746031747,98.38709677419355,252
+MJD1972375,glutathione S-transferase family protein [Photobacterium sp.] >gb|MJD2400433.1| glutathione S-transferase family protein [Photobacterium sp.] >gb|MJD2443925.1| glutathione S-transferase family protein [Photobacterium sp.] >gb|MJD2701767.1| glutathione S-transferase family protein [Photobacterium sp.] >gb|MJD2818659.1| glutathione S-transferase family protein [Photobacterium sp.],4.51295e-37,30.952380952380953,98.38709677419355,252
+MGY8739091,glutathione S-transferase family protein [bacterium],6.35996e-37,34.12698412698413,97.98387096774194,252
+MEH6466874,glutathione S-transferase family protein [Porticoccus sp.],6.74131e-37,33.333333333333336,98.38709677419355,252
+WP_290700873,glutathione S-transferase family protein [Amphritea sp.],7.46898e-37,32.93650793650794,98.38709677419355,252
+WP_077640602,glutathione S-transferase family protein [Salinivibrio sp. IB574] >gb|OOF21224.1| glutathione S-transferase [Salinivibrio sp. IB574],7.92769e-37,32.549019607843135,99.19354838709677,255
+WP_344965217,glutathione S-transferase family protein [Oceanisphaera sediminis],1.12236e-36,32.93650793650794,98.38709677419355,252
+WP_077606909,glutathione S-transferase family protein [Salinivibrio sp. ML290] >gb|OOE73879.1| glutathione S-transferase [Salinivibrio sp. ML290],2.63271e-36,32.15686274509804,99.19354838709677,255
+MEH6580733,glutathione S-transferase family protein [Halioglobus sp.],2.73116e-36,33.59683794466403,98.38709677419355,253
+MCA9689169,glutathione S-transferase family protein [Myxococcales bacterium],1.02788e-35,36.8421052631579,95.16129032258064,247
+PHR81285,MAG: glutathione S-transferase [Colwellia sp.],1.3468e-35,30.158730158730158,98.38709677419355,252
+MEH6358519,glutathione S-transferase family protein [Pseudomonadales bacterium],1.65056e-35,32.53968253968254,98.38709677419355,252
+WP_502458124,glutathione S-transferase family protein [Nannocystis konarekensis] >gb|MIJ1943436.1| glutathione S-transferase family protein [Nannocystis konarekensis],2.20072e-35,36.65338645418327,94.75806451612904,251
+MBE9398323,glutathione S-transferase family protein [Pontibacterium sinense],4.37088e-35,30.158730158730158,98.38709677419355,252
+WP_176396822,glutathione S-transferase N-terminal domain-containing protein [Pseudenhygromyxa sp. WMMC2535] >gb|NVB38977.1| glutathione S-transferase family protein [Pseudenhygromyxa sp. WMMC2535],4.56869e-35,35.17786561264822,99.19354838709677,253
+WP_501688860,glutathione S-transferase family protein [Pseudenhygromyxa salsuginis] >gb|MII3722061.1| glutathione S-transferase family protein [Pseudenhygromyxa salsuginis],1.03627e-34,33.333333333333336,93.95161290322581,240
+WP_370277559,glutathione S-transferase family protein [Pontibacterium sp.],1.20752e-34,32.53968253968254,98.38709677419355,252
+MCA9700437,glutathione S-transferase family protein [Myxococcales bacterium],4.96565e-34,32.231404958677686,94.75806451612904,242
+MFZ9886811,glutathione S-transferase family protein [Myxococcota bacterium],9.15637e-34,35.53719008264463,95.56451612903226,242
+MCA9684048,glutathione S-transferase family protein [Myxococcales bacterium],1.51693e-33,32.5,93.95161290322581,240
+NNL67962,glutathione S-transferase family protein [Myxococcales bacterium],5.89271e-33,34.274193548387096,95.16129032258064,248
+MFO0559945,glutathione S-transferase family protein [Polyangiales bacterium],1.66721e-32,36.43724696356275,95.96774193548387,247
+MHD7337518,glutathione S-transferase family protein [Halocynthiibacter sp.],1.72405e-32,36.43724696356275,97.1774193548387,247
+MGE0492669,glutathione S-transferase family protein [Vulcanimicrobiota bacterium] >gb|MGE4205404.1| glutathione S-transferase family protein [Vulcanimicrobiota bacterium],3.79046e-31,33.2,95.96774193548387,250
+GAA3716825,hypothetical protein GCM10022421_25850 [Oceanisphaera sediminis],1.7924e-30,32.48945147679325,92.33870967741936,237
+MCB9641671,glutathione S-transferase family protein [Myxococcales bacterium],2.50962e-30,33.19838056680162,94.75806451612904,247
+MBL8678024,glutathione S-transferase family protein [Myxococcales bacterium],7.06809e-30,33.333333333333336,99.19354838709677,255
+MIA3481185,glutathione S-transferase family protein [Solirhodobacter sp.],8.82141e-30,34.29752066115702,97.1774193548387,242
+MIA3851542,glutathione S-transferase family protein [Solirhodobacter sp.],9.0112e-30,34.29752066115702,97.1774193548387,242
+MHK6455512,glutathione S-transferase family protein [Myxococcota bacterium],1.29632e-29,31.818181818181817,94.75806451612904,242
+MHR5144786,glutathione S-transferase family protein [Paracoccaceae bacterium],1.34179e-29,35.34136546184739,97.1774193548387,249
+MHS5142215,glutathione S-transferase family protein [Nannocystaceae bacterium],1.34266e-29,33.88429752066116,94.75806451612904,242
+MDJ0591639,glutathione S-transferase family protein [Pleurocapsa sp. MO_226.B13],1.51166e-29,31.836734693877553,94.75806451612904,245
+MHS8526194,glutathione S-transferase family protein [Nannocystaceae bacterium],1.52346e-29,33.88429752066116,94.75806451612904,242
+MCA9716815,glutathione S-transferase family protein [Myxococcales bacterium] >gb|MCB9750649.1| glutathione S-transferase family protein [Myxococcales bacterium],1.67234e-29,35.294117647058826,97.1774193548387,255
+MHD4969334,glutathione S-transferase family protein [Myxococcota bacterium],1.9609e-29,33.46613545816733,93.95161290322581,251
