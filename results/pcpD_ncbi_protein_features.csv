@@ -1,9 +1,0 @@
-tipo,posição,nome,db_xref
-Protein,1..324,PcpD,
-Region,13..226,PDR_like,CDD:99782
-Site,54..225,other,CDD:99782
-Site,54..57,active,CDD:99782
-Site,79..92,other,CDD:99782
-Site,115..124,other,CDD:99782
-Site,120..201,other,CDD:99782
-Region,246..324,Fdx,CDD:440398
