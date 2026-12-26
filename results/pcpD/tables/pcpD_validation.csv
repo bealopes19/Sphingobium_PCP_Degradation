@@ -1,0 +1,10 @@
+verificação,resultado
+Comprimento DNA (nt) | múltiplo de 3,975 | True
+Codão inicial | final,ATG | TGA
+"CDS válida (tabela 11: início, stop terminal, sem stops internos)",sim
+Comprimento traduzida | NCBI | UniProt (aa),324 | 324 | 324
+FASTA em cache == CDS do GenBank,True
+Tradução == proteína NCBI,True
+Tradução == /translation (GenBank),True
+Tradução == proteína UniProt,True
+Proteína NCBI == UniProt,True

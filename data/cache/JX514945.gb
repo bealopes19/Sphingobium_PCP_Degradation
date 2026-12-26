@@ -1,0 +1,72 @@
+LOCUS       JX514945                 972 bp    DNA     linear   BCT 13-JUN-2013
+DEFINITION  Sphingobium chlorophenolicum strain ATCC 33790
+            2,3,5,6-tetrachlorobenzoquinone reductase (pcpD) gene, complete
+            cds.
+ACCESSION   JX514945
+VERSION     JX514945.1
+KEYWORDS    .
+SOURCE      Sphingobium chlorophenolicum (Sphingomonas chlorophenolica)
+  ORGANISM  Sphingobium chlorophenolicum
+            Bacteria; Pseudomonadati; Pseudomonadota; Alphaproteobacteria;
+            Sphingomonadales; Sphingobiaceae; Sphingobium.
+REFERENCE   1  (bases 1 to 972)
+  AUTHORS   Yadid,I., Rudolph,J., Hlouchova,K. and Copley,S.D.
+  TITLE     Sequestration of a highly reactive intermediate in an evolving
+            pathway for degradation of pentachlorophenol
+  JOURNAL   Proc. Natl. Acad. Sci. U.S.A. 110 (24), E2182-E2190 (2013)
+   PUBMED   23676275
+REFERENCE   2  (bases 1 to 972)
+  AUTHORS   Yadid,I., Rudolph,J., Hlouchova,K. and Copley,S.D.
+  TITLE     The role of quinone reductases in microbial degradation of
+            substituted aromatic compounds
+  JOURNAL   Unpublished
+REFERENCE   3  (bases 1 to 972)
+  AUTHORS   Yadid,I., Rudolph,J., Hlouchova,K. and Copley,S.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (21-AUG-2012) CIRES, University of Colorado, Boulder, CO
+            80309, USA
+FEATURES             Location/Qualifiers
+     source          1..972
+                     /organism="Sphingobium chlorophenolicum"
+                     /mol_type="genomic DNA"
+                     /strain="ATCC 33790"
+                     /isolation_source="USA: Pennsylvenia, Haverford"
+                     /culture_collection="ATCC:33790"
+                     /type_material="type strain of Sphingomonas
+                     chlorophenolica"
+                     /db_xref="taxon:46429"
+                     /collection_date="1982"
+     gene            1..972
+                     /gene="pcpD"
+     CDS             1..972
+                     /gene="pcpD"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="2,3,5,6-tetrachlorobenzoquinone reductase"
+                     /protein_id="AGJ94017.1"
+                     /translation="MTSPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHI
+                     GVSLPNGILRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIAPPAN
+                     NFVLVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQA
+                     AAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSE
+                     RVRFEHFGAALTGEPADDVFTVVLARSGQEFTVEPGMTILETLLQNGISRNYSCTQGV
+                     CGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI"
+ORIGIN      
+        1 atgacaagcc ccgtttcgac aatcgacatg acggtcacgc agatcacgcg cgtggccaag
+       61 gacatcaact cttacgaact tcgccctgaa cccggcgtga tattgccgga gttcaccgcg
+      121 ggcgcgcata tcggcgtttc gctgcccaac gggatcctgc gcagctattc gctcgttaac
+      181 ccgcagggcg agagggaccg ttatgtgatc acggtcaatc tggaccgcaa cagccgtggc
+      241 ggttcgcgct atctccacga acagttgcgg gtcggccagc gcctgtcgat cgcgccgccc
+      301 gccaataatt tcgtcctggt ggagaccgca ccccactccg tcctgttcgc gggcggcatc
+      361 ggcatcacgc cgatctggtc gatgatccag cggttgcggg aactcggttc cacctgggag
+      421 cttcattacg cctgtcgcgg caaggatttc gtcgcctacc gccaggaact ggagcaggcg
+      481 gcggcggagg ctggagcgag attccacctc cacctcgatg aagaggccga cggcaaattc
+      541 ctggacctgg cgggccccgt ggcgcaggcg ggccaggaca gcatcttcta ttgctgcggc
+      601 cctgaggcga tgctccaggc ctataaggcg gcgacggcgg acctgccgtc cgaacgggtg
+      661 cggttcgaac atttcggcgc ggccttgacc ggcgaaccgg cggacgacgt gttcacggtc
+      721 gtgctggcgc ggtccggcca ggaattcacg gtcgaaccgg ggatgacgat cctggagacg
+      781 ctgctccaga acggcataag ccggaattac tcctgcaccc agggcgtctg cggcacctgc
+      841 gagaccaagg tgctggaggg cgaacccgat catcgcgact gggtcttgtc cgacgagaag
+      901 aaggcgtcaa attcgaccat gttgatctgc tgttcgctga gcaaatcccc gcggctggtg
+      961 ctggacatct ga
+//
+
