@@ -1,0 +1,13 @@
+Base de dados,Accession,Descrição,Início,Fim,Score / E-value,InterPro ID,Anotação InterPro
+Pfam,PF02798,"Glutathione S-transferase, N-terminal domain",3,72,1.4e-05,IPR004045,"Glutathione S-transferase, N-terminal"
+CDD,cd00299,GST_C_family,150,229,4.60043e-13,-,-
+Gene3D,G3DSA:1.20.1050.10,-,140,239,9.6e-19,-,-
+SUPERFAMILY,SSF52833,Thioredoxin-like,4,73,1.32e-12,IPR036249,Thioredoxin-like superfamily
+ProSiteProfiles,PS50405,Soluble glutathione S-transferase C-terminal domain profile.,133,248,14.835187,IPR010987,"Glutathione S-transferase, C-terminal-like"
+CDD,cd00570,GST_N_family,6,73,1.02346e-11,-,-
+ProSiteProfiles,PS50404,Soluble glutathione S-transferase N-terminal domain profile.,2,84,19.366123,IPR004045,"Glutathione S-transferase, N-terminal"
+SFLD,SFLDS00019,Glutathione Transferase (cytosolic),5,232,2.1e-20,IPR040079,Glutathione transferase family
+SUPERFAMILY,SSF47616,GST C-terminal domain-like,156,238,7.24e-20,IPR036282,"Glutathione S-transferase, C-terminal domain superfamily"
+PANTHER,PTHR45374,GLUTATHIONE S-TRANSFERASE TCHQD,5,237,2.9e-38,IPR044617,Tetrachlorohydroquinone dehalogenase
+Gene3D,G3DSA:3.40.30.10,Glutaredoxin,2,74,1.2e-13,IPR036249,Thioredoxin-like superfamily
+Pfam,PF13410,"Glutathione S-transferase, C-terminal domain",163,228,1e-07,-,-

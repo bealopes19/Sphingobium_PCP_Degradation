@@ -1,0 +1,9 @@
+Accession,Descrição,E-value,Identidade (%),Cobertura (%),Comprimento do alinhamento
+AAL24440,tetrachlorohydroquinone reductive dehalogenase [Sphingobium sp. UG30],6.46652e-177,95.56451612903226,100.0,248
+WP_036523909,MULTISPECIES: tetrachloro-P-hydroquinone reductive dehalogenase PcpC [Novosphingobium] >gb|EZP83943.1| Tetrachloro-P-hydroquinone reductive dehalogenase [Novosphingobium resinovorum],1.13972e-146,80.24193548387096,100.0,248
+WP_066959614,tetrachloro-P-hydroquinone reductive dehalogenase PcpC [Rhizorhabdus dicambivorans] >gb|ATE63630.1| glutathione S-transferase family protein [Rhizorhabdus dicambivorans] >gb|AWQ38077.1| glutathione S-transferase [Rhizorhabdus dicambivorans] >gb|PCE42756.1| glutathione S-transferase family protein [Rhizorhabdus dicambivorans],1.18854e-142,78.62903225806451,100.0,248
+MBJ7437756,glutathione S-transferase family protein [Sphingopyxis sp.],5.21107e-131,75.80645161290323,100.0,248
+HUY17934,glutathione S-transferase family protein [Binataceae bacterium (SeqCode)],2.14729e-72,49.799196787148595,100.0,249
+MFM0741173,glutathione S-transferase family protein [Paraburkholderia xenovorans],2.67508e-63,42.74193548387097,100.0,248
+AIO36271,tetrachloro-P-hydroquinone reductive dehalogenase [Burkholderia cenocepacia],1.85245e-62,43.145161290322584,100.0,248
+NWF38999,glutathione S-transferase family protein [Mariprofundus sp. NF],5.75949e-50,37.301587301587304,98.38709677419355,252
