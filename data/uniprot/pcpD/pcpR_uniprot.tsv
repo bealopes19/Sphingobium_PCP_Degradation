@@ -1,0 +1,3 @@
+Entry	Reviewed	Protein names	Gene Names	Length	Function [CC]	Induction	DNA binding
+P52679	reviewed	PCP degradation transcriptional activation protein	pcpR	307	FUNCTION: Transcriptional activator for the pcpA, pcpB and pcpE genes for pentachlorophenol (PCP) degradation. Essential for PCP degradation. {ECO:0000269|PubMed:12169590}.		DNA_BIND 23..42; /note="H-T-H motif"; /evidence="ECO:0000255|PROSITE-ProRule:PRU00253"
+Q8KN37	unreviewed	Putative LysR type transcriptional regulator	pcpR	307			DNA_BIND 19..38; /note="H-T-H motif"; /evidence="ECO:0000256|PROSITE-ProRule:PRU00253"

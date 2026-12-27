@@ -1,0 +1,13 @@
+﻿definição,pLDDT mínimo,categoria,posições,conservação_média,estritamente_conservadas,variáveis,% variáveis
+A (principal): todos os contactos + UniProt,0,sítio funcional,36,0.99,34,2,5.6
+A (principal): todos os contactos + UniProt,0,vizinho do sítio (<=5 Å),73,0.866,42,31,42.5
+A (principal): todos os contactos + UniProt,0,distante do sítio (>5 Å),215,0.859,111,104,48.4
+B: só contactos idênticos à 2PIA + UniProt,0,sítio funcional,21,1.0,21,0,0.0
+B: só contactos idênticos à 2PIA + UniProt,0,vizinho do sítio (<=5 Å),71,0.914,48,23,32.4
+B: só contactos idênticos à 2PIA + UniProt,0,distante do sítio (>5 Å),232,0.852,118,114,49.1
+C: definição anterior (4 Cys + 12 idênticos),0,sítio funcional,16,1.0,16,0,0.0
+C: definição anterior (4 Cys + 12 idênticos),0,vizinho do sítio (<=5 Å),71,0.915,49,22,31.0
+C: definição anterior (4 Cys + 12 idênticos),0,distante do sítio (>5 Å),237,0.855,122,115,48.5
+A (principal): todos os contactos + UniProt,70,sítio funcional,35,0.989,33,2,5.7
+A (principal): todos os contactos + UniProt,70,vizinho do sítio (<=5 Å),69,0.877,41,28,40.6
+A (principal): todos os contactos + UniProt,70,distante do sítio (>5 Å),205,0.87,110,95,46.3
