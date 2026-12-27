@@ -20,8 +20,8 @@ https://doi.org/10.1093/gbe/evr137
 
 ## 2. Bases de dados biológicas
 
-- NCBI: https://www.ncbi.nlm.nih.gov/
-- UniProt: https://www.uniprot.org/
+- NCBI: Sayers, E. W., Beck, J., Bolton, E. E., Brister, J. R., Chan, J., Connor, R., Feldgarden, M., Fine, A. M., Funk, K., Hoffman, J., Kannan, S., Kelly, C., Klimke, W., Kim, S., Lathrop, S., Marchler-Bauer, A., Murphy, T. D, O’Sullivan, C., Schmieder, E., … Pruitt, K. D. (2024). Database resources of the National Center for Biotechnology Information in 2025. Nucleic Acids Research, 53(D1). https://doi.org/10.1093/nar/gkae979
+- UniProt: Ahmad, S., Jose da Costa Gonzales, L., Bowler-Barnett, E. H., Rice, D. L., Kim, M., Wijerathne, S., Luciani, A., Kandasaamy, S., Luo, J., Watkins, X., Turner, E., Martin, M. J., Bateman, A., Martin, M.-J., Orchard, S., Magrane, M., Ye, S., Adesina, A., Bowler-Barnett, E. H., … Zhang, J. (2025). The UniProt website API: Facilitating programmatic access to protein knowledge. Nucleic Acids Research, 53(W1), W547–W553. https://doi.org/10.1093/nar/gkaf394
 - InterPro: https://www.ebi.ac.uk/interpro/
 - Protein Data Bank: https://www.rcsb.org/
 - AlphaFold Database: https://alphafold.ebi.ac.uk/
@@ -29,7 +29,7 @@ https://doi.org/10.1093/gbe/evr137
 
 ## 3. Ferramentas de bioinformática
 
-- BLAST: https://blast.ncbi.nlm.nih.gov/
+- BLAST: Altschul, S. F., Gish, W., Miller, W., Myers, E. W., & Lipman, D. J. (1990). Basic local alignment search tool. Journal of Molecular Biology, 215(3), 403–410. https://doi.org/10.1016/S0022-2836(05)80360-2
 - Biopython: https://biopython.org/
 - Jupyter: https://jupyter.org/
 
