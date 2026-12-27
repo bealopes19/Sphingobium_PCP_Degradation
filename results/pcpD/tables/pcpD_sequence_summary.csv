@@ -1,0 +1,2 @@
+gene,clone_accession,protein_accession,uniprot_accession,organism,strain,taxid,CDS_length_nt,protein_length_aa,CDS_GC_percent,CDS_GC3_percent
+pcpD,U12290.2,AAA68938.2,Q47914,Sphingobium chlorophenolicum L-1,ATCC 39723,690566,975,324,63.794871794871796,84.3076923076923
