@@ -1,0 +1,3 @@
+﻿definição,pLDDT mínimo,comparação,n1,n2,r bisserial,p (MW),tabela Fisher,OR (Fisher),p (Fisher),p (MW) Holm,p (Fisher) Holm
+A (principal): contactos 2PIA + UniProt,50,sítio > resto,36,272,0.09,0.17947558825076593,"[[29, 7], [240, 32]]",0.5523809523809524,0.1500413425021197,0.17947558825076593,0.3000826850042394
+A (principal): contactos 2PIA + UniProt,50,vizinho > distante,71,201,0.13,0.05628808987724682,"[[63, 8], [177, 24]]",1.0677966101694916,0.633556669459227,0.11257617975449365,0.633556669459227

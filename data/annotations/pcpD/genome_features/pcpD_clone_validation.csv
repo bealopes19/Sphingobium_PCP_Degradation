@@ -1,2 +1,0 @@
-clone_accession,genome_accession,gene,clone_length_nt,genome_length_bp,genome_match_start,genome_match_end,genome_match_strand,genome_gene,genome_locus_tag,genome_protein_id,genome_product,nucleotide_identity_percent,clone_coverage_percent,clone_validated
-U12290.2,CP002799.1,pcpD,975,1368670,642192,643166,-,n/d,Sphch_3460,AEG51051.1,"Phthalate 4,5-dioxygenase",100.0,100.0,True

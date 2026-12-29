@@ -1,7 +1,0 @@
-gene,via pcp,cadeia,intergénico (pb),LysR-box (n),p (LysR),σ70-like (n),p (σ70)
-pcpB,True,+,300,5,0.09,0,1.0
-pcpD,True,+,13,0,,0,
-pcpR,True,+,300,2,0.463,0,1.0
-AAM49815.1,False,+,44,0,1.0,0,1.0
-AAM49816.1,False,-,294,6,0.046,1,0.253
-AAM49817.1,False,-,0,0,,0,

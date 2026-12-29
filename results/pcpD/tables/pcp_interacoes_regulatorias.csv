@@ -1,0 +1,5 @@
+﻿tipo de interação,regulador/efetor,alvo,efeito proposto,indutor/condição,evidência disponível,estado da evidência,referência
+Regulação transcricional,PcpR (regulador tipo LysR),Expressão de pcpB e pcpD,Ativação da expressão génica,PCP associado à indução da expressão; papel como indutor direto por confirmar,Expressão induzida na presença de PCP (RT-PCR); classificação de PcpR como regulador tipo LysR baseada na anotação e nos domínios proteicos,Parcialmente sustentada,"Dai et al., 2003; Copley et al., 2012"
+Autorregulação,PcpR (regulador tipo LysR),Expressão de pcpR,Possível autorregulação da expressão do próprio gene,Por determinar,Não confirmada,Hipótese,—
+Regulação da atividade enzimática,PcpD (enzima),Atividade de PcpB,Possível proteção de PcpB contra a inativação pela TCBQ,Não aplicável,Hipótese apoiada por observações em estudos com mutantes,Hipótese funcional,"Dai et al., 2003"
+Regulação metabólica,Repressão catabólica,Expressão dos genes da via pcp,Possível redução da expressão na presença de uma fonte de carbono preferencial,Disponibilidade de uma fonte de carbono preferencial,Não identificada até ao momento,Mecanismo por investigar,—

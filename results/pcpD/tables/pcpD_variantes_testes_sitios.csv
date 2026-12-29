@@ -1,9 +1,9 @@
 ﻿definição,pLDDT mínimo,comparação,n1,n2,r bisserial,p (MW),tabela Fisher,OR (Fisher),p (Fisher),p (MW) Holm,p (Fisher) Holm
-A (principal): todos os contactos + UniProt,0,sítio > resto,36,288,0.43,1.4e-06,"[[2, 34], [135, 153]]",0.07,2.8e-07,1.2e-05,2.2e-06
-A (principal): todos os contactos + UniProt,0,vizinho > distante,73,215,0.05,0.23,"[[31, 42], [104, 111]]",0.79,0.23,0.45,0.46
-B: só contactos idênticos à 2PIA + UniProt,0,sítio > resto,21,303,0.45,5e-05,"[[0, 21], [137, 166]]",0.0,5.9e-06,0.0003,3.5e-05
-B: só contactos idênticos à 2PIA + UniProt,0,vizinho > distante,71,232,0.2,0.0027,"[[23, 48], [114, 118]]",0.5,0.0091,0.01,0.027
-C: definição anterior (4 Cys + 12 idênticos),0,sítio > resto,16,308,0.44,0.00038,"[[0, 16], [137, 171]]",0.0,0.00011,0.0019,0.00057
-C: definição anterior (4 Cys + 12 idênticos),0,vizinho > distante,71,237,0.2,0.0026,"[[22, 49], [115, 122]]",0.48,0.0063,0.01,0.025
-A (principal): todos os contactos + UniProt,70,sítio > resto,35,274,0.4,4.9e-06,"[[2, 33], [123, 151]]",0.07,1.3e-06,3.4e-05,9.4e-06
-A (principal): todos os contactos + UniProt,70,vizinho > distante,69,205,0.05,0.23,"[[28, 41], [95, 110]]",0.79,0.24,0.45,0.46
+A (principal): contactos 2PIA + UniProt,0,sítio > resto,36,281,0.11,0.148,"[[29, 7], [249, 32]]",0.5324153757888698,0.134,0.553,0.954
+A (principal): contactos 2PIA + UniProt,0,vizinho > distante,73,208,0.12,0.0607,"[[65, 8], [184, 24]]",1.059782608695652,0.627,0.364,1.0
+B: contactos idênticos à 2PIA + UniProt,0,sítio > resto,21,296,0.12,0.17,"[[17, 4], [261, 35]]",0.5699233716475096,0.25,0.553,1.0
+B: contactos idênticos à 2PIA + UniProt,0,vizinho > distante,71,225,0.1,0.111,"[[63, 8], [198, 27]]",1.0738636363636365,0.638,0.553,1.0
+C: quatro Cys + resíduos conservados do bolso,0,sítio > resto,16,301,0.17,0.129,"[[12, 4], [266, 35]]",0.39473684210526316,0.119,0.553,0.954
+C: quatro Cys + resíduos conservados do bolso,0,vizinho > distante,71,230,0.15,0.0252,"[[63, 8], [203, 27]]",1.0474137931034482,0.615,0.201,1.0
+A (principal): contactos 2PIA + UniProt,70,sítio > resto,35,267,0.12,0.124,"[[28, 7], [235, 32]]",0.5446808510638298,0.145,0.553,0.954
+A (principal): contactos 2PIA + UniProt,70,vizinho > distante,69,198,0.14,0.0469,"[[61, 8], [174, 24]]",1.0517241379310345,0.62,0.328,1.0

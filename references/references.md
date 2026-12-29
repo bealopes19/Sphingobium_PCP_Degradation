@@ -50,6 +50,7 @@ International Journal of Molecular Sciences , 9 (3), 198–212. https://doi.org/
 
 Correll, C. C., Batie, C. J., Ballou, D. P., & Ludwig, M. L. (1993). Phthalate dioxygenase reductase: A modular structure for electron transfer from pyridine nucleotides to [2FE-2S]. Worldwide Protein Data Bank. https://doi.org/10.2210/pdb2pia/pdb
 
+Dai, M., & Copley, S. D. (2004). Genome shuffling improves degradation of the anthropogenic pesticide pentachlorophenol by sphingobium chlorophenolicum ATCC 39723. Applied and Environmental Microbiology, 70(4), 2391–2397. https://doi.org/10.1128/aem.70.4.2391-2397.2004
 ## 5. Utilização de inteligência artificial
 
 As ferramentas de inteligência artificial utilizadas

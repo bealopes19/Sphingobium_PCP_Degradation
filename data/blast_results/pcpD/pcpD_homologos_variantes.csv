@@ -1,0 +1,9 @@
+﻿accession,descrição,identidade (%),cobertura (%),evalue,bit score
+WP_013849281,PDR/VanB family oxidoreductase [Sphingobium chlorophenolicum] >sp|Q47914.2| RecN,100.0,100.0,0.0,674.47
+AGJ94018,"2,3,5,6-tetrachlorobenzoquinone reductase [Sphingobium chlorophenolicum]",99.4,100.0,0.0,665.996
+AGJ94017,"2,3,5,6-tetrachlorobenzoquinone reductase [Sphingobium chlorophenolicum]",98.5,100.0,0.0,659.833
+WP_037454547,PDR/VanB family oxidoreductase [Sphingobium chlorophenolicum] >gb|KEQ52333.1| Pc,98.1,100.0,0.0,657.907
+AAS20422,"2,3,5,6-tetrachlorobenzoquinone reductase [Sphingobium sp. UG30]",91.4,100.0,0.0,615.15
+MIX2107377,PDR/VanB family oxidoreductase [Tardibacter sp.],87.3,100.0,0.0,598.586
+WP_326914784,PDR/VanB family oxidoreductase [Sphingopyxis chilensis],64.0,100.0,2.3718e-147,429.098
+WP_036523958,MULTISPECIES: PDR/VanB family oxidoreductase [Novosphingobium] >gb|AGJ94016.1| 2,63.3,100.0,1.64773e-142,416.772
