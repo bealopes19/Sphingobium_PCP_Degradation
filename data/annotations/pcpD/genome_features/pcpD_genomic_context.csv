@@ -1,7 +1,6 @@
-início,fim,cadeia,gene,locus_tag,produto,protein_id,gap até ao anterior (pb),mesma cadeia que o anterior
-331,1947,+,pcpB,,PcpB,AAF15368.2,,False
-1961,2935,+,pcpD,,PcpD,AAA68938.2,13.0,True
-3291,4214,+,pcpR,,PCP degradation regulatory protein,AAA68939.2,355.0,True
-4259,5083,+,,,probable succinoglycan biosynthesis protein,AAM49815.1,44.0,True
-5144,7441,-,,,probable outer membrane salicin receptor,AAM49816.1,60.0,False
-7736,8480,-,,,probable TonB-dependent receptor,AAM49817.1,294.0,True
+relative_position,gene,locus_tag,product,protein_id,start,end,length_bp,strand,distance_to_pcpD_bp
+Downstream,unknown,Sphch_3458,hypothetical protein,AEG51049.1,640043,640852,810,-,1339
+Downstream,unknown,Sphch_3459,"transcriptional regulator, LysR family",AEG51050.1,640913,641836,924,-,355
+pcpD,unknown,Sphch_3460,"Phthalate 4,5-dioxygenase",AEG51051.1,642192,643166,975,-,0
+Upstream,unknown,Sphch_3461,Pentachlorophenol monooxygenase,AEG51052.1,643180,644796,1617,-,13
+Upstream,unknown,Sphch_3462,hypothetical protein,AEG51053.1,645141,645860,720,+,1974

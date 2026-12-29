@@ -1,201 +1,201 @@
 acessão,descrição,organismo,identidade_%,cobertura_%,evalue,bitscore,classe
-WP_013849281,PDR/VanB family oxidoreductase,Sphingobium chlorophenolicum,100.0,99.7,0.0,674.5,mesma proteína
-AGJ94018,"2,3,5,6-tetrachlorobenzoquinone reductase",Sphingobium chlorophenolicum,99.4,99.7,0.0,666.0,homologia significativa
-AGJ94017,"2,3,5,6-tetrachlorobenzoquinone reductase",Sphingobium chlorophenolicum,98.5,99.7,0.0,659.8,homologia significativa
-WP_037454547,PDR/VanB family oxidoreductase,Sphingobium chlorophenolicum,98.1,99.7,0.0,657.9,homologia significativa
-AAS20422,"2,3,5,6-tetrachlorobenzoquinone reductase",Sphingobium sp. UG30,91.4,99.7,0.0,615.1,homologia significativa
-MIX2107377,PDR/VanB family oxidoreductase,Tardibacter sp.,87.3,99.7,0.0,598.6,homologia significativa
-AAC15880,"pentachlorophenol 4-monooxygenase reductase, partial",Sphingobium sp. UG30,89.6,76.9,2.49432e-162,464.2,homologia significativa
-WP_326914784,PDR/VanB family oxidoreductase,Sphingopyxis chilensis,64.0,99.7,2.3718e-147,429.1,homologia significativa
-WP_036523958,PDR/VanB family oxidoreductase,Novosphingobium,63.3,99.7,1.64773e-142,416.8,homologia significativa
-HKY21371,PDR/VanB family oxidoreductase,Vicinamibacterales bacterium,55.6,98.5,6.30799e-121,362.1,homologia significativa
-MID3426875,PDR/VanB family oxidoreductase,Paraburkholderia sp. GW821-FHT02A12,54.6,99.7,2.41037e-118,355.5,homologia significativa
-HVL56563,PDR/VanB family oxidoreductase,Burkholderiaceae bacterium,54.1,98.5,3.55517e-110,334.7,homologia significativa
-MHZ8388002,PDR/VanB family oxidoreductase,Alphaproteobacteria bacterium,53.0,98.1,2.01964e-109,332.8,homologia significativa
-MHZ0588086,PDR/VanB family oxidoreductase,Alphaproteobacteria bacterium,54.6,96.9,3.09297e-109,332.4,homologia significativa
-MCS6920938,PDR/VanB family oxidoreductase,Elioraea sp.,53.3,98.1,3.92721e-109,332.4,homologia significativa
-WP_143948578,PDR/VanB family oxidoreductase,Verticiella sediminum,52.7,97.8,7.47652e-109,331.3,homologia significativa
-MGD9951988,2Fe-2S iron-sulfur cluster-binding protein,Burkholderiales bacterium,53.1,99.1,7.60032e-108,328.6,homologia significativa
-AIO33256,2Fe-2S iron-sulfur cluster binding domain protein,Burkholderia cenocepacia,52.5,97.8,9.59437e-108,328.6,homologia significativa
-HMN80719,PDR/VanB family oxidoreductase,Burkholderiaceae bacterium,53.7,99.7,2.0361e-107,327.8,homologia significativa
-HWE74520,PDR/VanB family oxidoreductase,Allostellaceae bacterium,51.9,99.7,2.92005e-107,327.4,homologia significativa
-MIN2134642,PDR/VanB family oxidoreductase,Burkholderiaceae bacterium,50.3,99.7,4.4161e-107,326.6,homologia significativa
-MCB1474511,oxidoreductase,Rhodobiaceae bacterium,50.0,97.8,5.36996e-107,326.6,homologia significativa
-HEY1505133,PDR/VanB family oxidoreductase,Allostellaceae bacterium,50.9,99.7,8.04996e-107,326.2,homologia significativa
-HEY3916964,PDR/VanB family oxidoreductase,Allostellaceae bacterium,51.9,99.7,1.46634e-106,325.5,homologia significativa
-HEX3972735,PDR/VanB family oxidoreductase,Allostellaceae bacterium,51.2,99.7,6.82142e-106,323.9,homologia significativa
-HVA14488,PDR/VanB family oxidoreductase,Allostellaceae bacterium,51.9,99.7,7.77486e-106,323.6,homologia significativa
-MEA3074096,tetrachlorobenzoquinone reductase,Alphaproteobacteria bacterium,49.5,98.1,2.37574e-105,322.8,homologia significativa
-MIU9583177,PDR/VanB family oxidoreductase,Cellvibrionaceae bacterium,52.2,97.2,3.07751e-105,322.4,homologia significativa
-MHH8573558,PDR/VanB family oxidoreductase,Allostellaceae bacterium,52.7,96.9,3.81669e-105,322.0,homologia significativa
-MIY4154976,PDR/VanB family oxidoreductase,Rhodopila sp.,53.4,99.7,7.99048e-105,320.9,homologia significativa
-ODS75681,MAG: ferredoxin,Bordetella sp. SCN 67-23,50.3,98.1,8.37611e-105,321.2,homologia significativa
-MIV2537142,PDR/VanB family oxidoreductase,Variovorax sp.,53.4,97.2,9.03534e-105,320.9,homologia significativa
-WP_211954099,PDR/VanB family oxidoreductase,Cupriavidus numazuensis,53.0,97.8,1.52468e-104,320.5,homologia significativa
-MGE0230755,2Fe-2S iron-sulfur cluster-binding protein,Flavobacteriaceae bacterium,50.0,97.8,1.53968e-104,320.5,homologia significativa
-HMN80760,PDR/VanB family oxidoreductase,Burkholderiaceae bacterium,52.8,98.5,1.57271e-104,320.1,homologia significativa
-MHR4460768,PDR/VanB family oxidoreductase,Alphaproteobacteria bacterium,53.0,96.9,1.59263e-104,320.5,homologia significativa
-MFN3891070,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,52.2,97.8,2.44635e-104,319.3,homologia significativa
-HEV7543650,PDR/VanB family oxidoreductase,Reyranella sp.,50.9,97.8,2.46172e-104,319.7,homologia significativa
-HTG25241,PDR/VanB family oxidoreductase,Reyranella sp.,51.3,97.8,5.39606e-104,318.9,homologia significativa
-MBN9475761,oxidoreductase,Burkholderiales bacterium,50.9,96.9,7.22666e-104,318.5,homologia significativa
-WP_090705995,PDR/VanB family oxidoreductase,unclassified Beijerinckia,49.7,99.7,1.05836e-103,318.2,homologia significativa
-WP_483711673,PDR/VanB family oxidoreductase,unclassified Cupriavidus,52.7,97.8,1.39351e-103,317.8,homologia significativa
-MEA2814548,tetrachlorobenzoquinone reductase,Rhodospirillaceae bacterium,50.9,97.8,1.62244e-103,317.8,homologia significativa
-MHR6358110,PDR/VanB family oxidoreductase,Alphaproteobacteria bacterium,52.5,96.9,1.67717e-103,317.8,homologia significativa
-WP_244544276,PDR/VanB family oxidoreductase,unclassified Beijerinckia,50.0,98.5,2.10541e-103,317.4,homologia significativa
-HXS41298,PDR/VanB family oxidoreductase,Allostellaceae bacterium,51.4,96.9,2.50902e-103,317.4,homologia significativa
-MHQ2374447,PDR/VanB family oxidoreductase,Azospirillaceae bacterium,51.7,96.9,2.68219e-103,317.4,homologia significativa
-HEX7205496,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,49.2,98.8,3.38032e-103,317.4,homologia significativa
-MDB5571541,putative oxidoreductase,Hyphomicrobiales bacterium,50.5,99.4,4.08915e-103,316.6,homologia significativa
-WP_124692487,PDR/VanB family oxidoreductase,unclassified Pigmentiphaga,50.3,98.1,4.14766e-103,316.6,homologia significativa
-HWL03678,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,50.9,99.1,6.56666e-103,316.6,homologia significativa
-WP_071039897,PDR/VanB family oxidoreductase,Cupriavidus sp. USMAA2-4,52.3,99.1,6.91639e-103,316.2,homologia significativa
-HWL18132,PDR/VanB family oxidoreductase,Bradyrhizobium sp.,52.4,97.5,7.77476e-103,315.8,homologia significativa
-MGA6964665,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,49.2,98.1,7.90949e-103,316.2,homologia significativa
-WP_071020475,PDR/VanB family oxidoreductase,Cupriavidus,52.3,99.1,9.38424e-103,315.8,homologia significativa
-MHT7027404,PDR/VanB family oxidoreductase,Micropepsaceae bacterium,49.4,98.8,9.79373e-103,315.8,homologia significativa
-WP_039014309,PDR/VanB family oxidoreductase,Cupriavidus sp. IDO,53.6,99.1,1.00183e-102,315.8,homologia significativa
-MDP2354568,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,50.6,99.7,1.00993e-102,315.5,homologia significativa
-HWI35679,PDR/VanB family oxidoreductase,Burkholderiales bacterium,54.9,97.8,1.17449e-102,315.1,homologia significativa
-WP_488674673,PDR/VanB family oxidoreductase,Cupriavidus sp. 21MJTG02-4,52.6,99.1,1.24528e-102,315.5,homologia significativa
-MBV8630039,oxidoreductase,Silvibacterium sp.,50.9,98.5,1.35872e-102,315.5,homologia significativa
-WP_056899244,PDR/VanB family oxidoreductase,Pseudorhodoferax sp. Leaf274,51.9,98.5,1.42908e-102,315.1,homologia significativa
-MID7710593,PDR/VanB family oxidoreductase,Bauldia sp.,52.2,97.2,1.5227e-102,315.8,homologia significativa
-WP_309182824,PDR/VanB family oxidoreductase,Bradyrhizobium sp. Ash2021,51.6,98.8,1.63455e-102,315.1,homologia significativa
-MIZ8097553,PDR/VanB family oxidoreductase,Caballeronia insecticola,51.5,99.7,1.84352e-102,315.1,homologia significativa
-GAB4193569,MAG: PDR/VanB family oxidoreductase,Thalassobaculales bacterium,51.6,97.5,2.54925e-102,314.3,homologia significativa
-MBX9760140,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,50.2,96.9,2.95755e-102,313.9,homologia significativa
-MIA1169423,PDR/VanB family oxidoreductase,Micropepsaceae bacterium,48.6,99.4,3.14316e-102,314.3,homologia significativa
-MHH9001931,PDR/VanB family oxidoreductase,Burkholderiales bacterium,53.6,98.8,3.90517e-102,313.9,homologia significativa
-MCA1454265,oxidoreductase,Bradyrhizobium sp. BRP22,51.4,98.1,4.65309e-102,313.9,homologia significativa
-WP_011300911,PDR/VanB family oxidoreductase,Cupriavidus,51.7,99.7,4.81152e-102,313.9,homologia significativa
-MDB5944838,oxidoreductase,Ramlibacter sp.,51.6,97.8,4.85621e-102,313.9,homologia significativa
-HVD72709,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,48.6,98.8,4.93067e-102,314.3,homologia significativa
-MHT8452004,PDR/VanB family oxidoreductase,Pseudorhodoferax sp.,51.6,98.5,5.00529e-102,313.5,homologia significativa
-TPQ34352,oxidoreductase,Cupriavidus pinatubonensis,51.7,99.7,6.18194e-102,313.9,homologia significativa
-MHH8954797,PDR/VanB family oxidoreductase,Allostellaceae bacterium,49.4,99.7,6.24967e-102,313.9,homologia significativa
-HET7254531,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,49.8,97.5,6.61211e-102,313.9,homologia significativa
-MIQ9875633,PDR/VanB family oxidoreductase,Paraburkholderia sp. AP1-9,50.3,97.8,6.95792e-102,313.5,homologia significativa
-WP_461333334,PDR/VanB family oxidoreductase,Bradyrhizobium embrapense,53.1,97.8,8.18989e-102,313.2,homologia significativa
-WP_439590650,PDR/VanB family oxidoreductase,Hydrogenophaga sp.,51.6,97.8,8.84299e-102,313.2,homologia significativa
-MFZ1088413,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,48.9,98.1,9.37813e-102,313.5,homologia significativa
-WP_244522206,PDR/VanB family oxidoreductase,Bradyrhizobium embrapense,53.1,97.8,1.06631e-101,313.2,homologia significativa
-WP_276102184,PDR/VanB family oxidoreductase,Cupriavidus sp. WKF15,53.3,99.1,1.28286e-101,312.8,homologia significativa
-WP_018004010,PDR/VanB family oxidoreductase,Cupriavidus neocaledonicus,52.0,97.8,1.31112e-101,312.8,homologia significativa
-WP_245965908,PDR/VanB family oxidoreductase,Pseudorhodoferax soli,51.2,99.7,1.41287e-101,312.8,homologia significativa
-WP_025597319,PDR/VanB family oxidoreductase,Burkholderia sp. WSM2230,48.4,99.1,1.9822e-101,312.4,homologia significativa
-WP_479947198,PDR/VanB family oxidoreductase,Cupriavidus necator,53.3,99.1,2.00534e-101,312.4,homologia significativa
-WP_016347984,PDR/VanB family oxidoreductase,Caballeronia insecticola,51.2,99.7,2.07126e-101,312.4,homologia significativa
-WP_456708940,PDR/VanB family oxidoreductase,Bradyrhizobium sp. USDA 4452,53.1,97.8,2.16498e-101,312.4,homologia significativa
-MET0923140,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,49.2,97.5,2.16922e-101,312.8,homologia significativa
-WP_289654728,PDR/VanB family oxidoreductase,Bradyrhizobium sp. NP1,51.4,97.5,2.63681e-101,313.2,homologia significativa
-CAN7748939,PDR/VanB family oxidoreductase,Cupriavidus necator,53.3,99.1,2.66205e-101,312.0,homologia significativa
-WP_429022095,PDR/VanB family oxidoreductase,unclassified Bradyrhizobium,51.6,97.8,2.66371e-101,312.4,homologia significativa
-MIQ7135216,PDR/VanB family oxidoreductase,Paraburkholderia sp. PFN29,49.1,99.7,2.69207e-101,312.0,homologia significativa
-WP_416569787,PDR/VanB family oxidoreductase,Niveispirillum sp. KHB5.9,51.9,99.7,2.80915e-101,312.0,homologia significativa
-MET0631263,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,49.2,97.5,2.84819e-101,312.4,homologia significativa
-MIW1592671,PDR/VanB family oxidoreductase,Bordetella sp.,51.6,97.2,3.09744e-101,312.0,homologia significativa
-MGD9944306,2Fe-2S iron-sulfur cluster-binding protein,Burkholderiaceae bacterium,51.9,94.1,3.23542e-101,312.0,homologia significativa
-MIV8317173,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,51.1,99.4,3.3041e-101,311.6,homologia significativa
-TMJ33780,MAG: oxidoreductase,Alphaproteobacteria bacterium,47.5,99.7,3.37689e-101,311.6,homologia significativa
-WP_340358171,PDR/VanB family oxidoreductase,Variovorax ureilyticus,51.1,99.7,3.69236e-101,312.0,homologia significativa
-WP_321801691,PDR/VanB family oxidoreductase,Caballeronia sp. J97,50.0,99.7,4.15983e-101,311.6,homologia significativa
-WP_307022525,PDR/VanB family oxidoreductase,Ancylobacter polymorphus,51.4,98.1,4.15983e-101,311.6,homologia significativa
-SHH86500,vanillate O-demethylase ferredoxin subunit,Bradyrhizobium erythrophlei,51.1,98.1,5.05942e-101,311.2,homologia significativa
-MIX2516357,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,50.5,99.4,5.10912e-101,311.2,homologia significativa
-MHL5421997,PDR/VanB family oxidoreductase,Pseudomonadota bacterium,51.4,99.7,5.33882e-101,311.2,homologia significativa
-MCC2096198,oxidoreductase,Hyphomicrobiales bacterium,50.6,97.8,5.56739e-101,310.8,homologia significativa
-WP_115215175,PDR/VanB family oxidoreductase,Cupriavidus lacunae,51.1,99.1,5.58433e-101,311.2,homologia significativa
-WP_454621218,PDR/VanB family oxidoreductase,Bradyrhizobium cenepequi,52.6,95.7,5.80714e-101,310.8,homologia significativa
-WP_441637110,PDR/VanB family oxidoreductase,unclassified Cupriavidus,52.0,97.8,6.29533e-101,311.2,homologia significativa
-MIT1769812,PDR/VanB family oxidoreductase,Micropepsaceae bacterium,47.8,99.4,6.6435e-101,311.2,homologia significativa
-HXJ53141,PDR/VanB family oxidoreductase,Burkholderiales bacterium,51.3,96.3,7.49416e-101,310.8,homologia significativa
-WP_115212436,PDR/VanB family oxidoreductase,Cupriavidus lacunae,52.6,99.1,7.49416e-101,310.8,homologia significativa
-MIV1915701,PDR/VanB family oxidoreductase,Ramlibacter sp.,50.8,99.4,7.82301e-101,310.8,homologia significativa
-WP_054945187,PDR/VanB family oxidoreductase,Novosphingobium sp. KN65.2,49.2,97.5,7.83023e-101,310.8,homologia significativa
-HEY7243690,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,48.9,98.1,8.09984e-101,311.2,homologia significativa
-KJK16899,ferredoxin,Burkholderiaceae bacterium 16,51.7,97.8,8.35675e-101,310.8,homologia significativa
-WP_454754425,PDR/VanB family oxidoreductase,Cupriavidus necator,51.7,99.7,8.92126e-101,310.8,homologia significativa
-WP_223999438,PDR/VanB family oxidoreductase,Cupriavidus pinatubonensis,51.1,99.7,9.01898e-101,310.8,homologia significativa
-WP_428179819,PDR/VanB family oxidoreductase,Cupriavidus sp.,51.7,97.8,9.62822e-101,310.8,homologia significativa
-MIV2381188,PDR/VanB family oxidoreductase,Burkholderiales bacterium,48.1,98.5,9.83735e-101,310.8,homologia significativa
-WP_456660473,PDR/VanB family oxidoreductase,Bradyrhizobium sp. JR3.5,52.5,97.8,1.00509e-100,310.5,homologia significativa
-WP_092125384,PDR/VanB family oxidoreductase,Bradyrhizobium erythrophlei,51.9,97.8,1.00509e-100,310.5,homologia significativa
-WP_488721378,PDR/VanB family oxidoreductase,Cupriavidus sp. 22TCCZM01-5,52.9,99.1,1.19722e-100,310.5,homologia significativa
-WP_079607647,PDR/VanB family oxidoreductase,Bradyrhizobium erythrophlei,51.1,97.5,1.23398e-100,310.1,homologia significativa
-MIJ6344357,PDR/VanB family oxidoreductase,Chloroflexota bacterium,51.3,97.8,1.36642e-100,311.2,homologia significativa
-WP_525308341,2Fe-2S iron-sulfur cluster-binding protein,Achromobacter aegrifaciens,48.9,98.5,1.48867e-100,310.1,homologia significativa
-MIV2168036,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,51.4,97.5,1.7951e-100,310.5,homologia significativa
-WP_483734527,PDR/VanB family oxidoreductase,unclassified Cupriavidus,50.8,99.7,1.99776e-100,310.1,homologia significativa
-ODV40493,ferredoxin,Cupriavidus sp. UYMMa02A,51.7,97.8,2.06413e-100,309.7,homologia significativa
-GHC92580,oxidoreductase,Pseudorhodoferax aquiterrae,51.9,98.5,2.08015e-100,309.7,homologia significativa
-SAL43157,ferredoxin,Caballeronia peredens,50.5,98.1,2.27613e-100,309.7,homologia significativa
-MFM0322658,PDR/VanB family oxidoreductase,Caballeronia glebae,50.0,99.7,2.30106e-100,309.7,homologia significativa
-WP_162070656,PDR/VanB family oxidoreductase,Burkholderia sp. THE68,50.3,99.7,2.32627e-100,309.7,homologia significativa
-OLB75190,MAG: oxidoreductase,Alphaproteobacteria bacterium 13_2_20CM_2_64_7,48.9,96.9,2.33951e-100,309.3,homologia significativa
-WP_300493349,PDR/VanB family oxidoreductase,Sphingomonas sp.,48.5,99.7,2.56787e-100,309.7,homologia significativa
-WP_153101860,PDR/VanB family oxidoreductase,Paraburkholderia hayleyella,51.9,98.5,2.64683e-100,309.3,homologia significativa
-MIW2047953,PDR/VanB family oxidoreductase,Variovorax sp.,50.9,98.5,2.74131e-100,309.7,homologia significativa
-MIT9408014,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,50.6,99.7,2.95151e-100,309.3,homologia significativa
-WP_454856437,PDR/VanB family oxidoreductase,Rhizobium binxianense,51.6,97.8,3.0213e-100,310.5,homologia significativa
-WP_213231881,PDR/VanB family oxidoreductase,Caballeronia sp. NK8,50.3,99.7,3.48108e-100,309.3,homologia significativa
-WP_461317361,PDR/VanB family oxidoreductase,Bradyrhizobium embrapense,52.8,97.8,3.52101e-100,309.3,homologia significativa
-SAK45020,ferredoxin,Caballeronia glebae,49.7,99.7,3.96724e-100,309.3,homologia significativa
-WP_162592377,PDR/VanB family oxidoreductase,Variovorax sp. PBL-E5,51.9,93.8,4.09668e-100,308.9,homologia significativa
-HEY8578257,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,50.3,99.7,4.51425e-100,308.9,homologia significativa
-WP_326541567,PDR/VanB family oxidoreductase,Pseudorhodoferax sp.,51.6,98.5,5.08323e-100,308.5,homologia significativa
-RCW67513,vanillate O-demethylase ferredoxin subunit,Pseudorhodoferax soli,52.4,96.3,5.14096e-100,308.5,homologia significativa
-WP_311849407,PDR/VanB family oxidoreductase,Methylocella sp. CPCC 101449,47.8,99.7,5.37578e-100,308.5,homologia significativa
-SAL26894,ferredoxin,Caballeronia arvi,50.6,97.8,5.48828e-100,308.5,homologia significativa
-MEZ5658160,PDR/VanB family oxidoreductase,Burkholderiaceae bacterium,50.0,97.8,5.4942e-100,308.5,homologia significativa
-MCG2621341,PDR/VanB family oxidoreductase,Arthrobacter hankyongi,49.2,99.4,5.50211e-100,308.9,homologia significativa
-MES2339950,PDR/VanB family oxidoreductase,Pseudomonadota bacterium,48.5,99.7,5.56486e-100,308.9,homologia significativa
-WP_414446981,PDR/VanB family oxidoreductase,Burkholderia sp. 22PA0099,50.0,97.5,6.63011e-100,308.9,homologia significativa
-WP_424138320,PDR/VanB family oxidoreductase,Roseomonas chloroacetimidivorans,52.8,98.8,7.2187e-100,308.5,homologia significativa
-MGO8908765,PDR/VanB family oxidoreductase,Bradyrhizobium sp.,50.3,98.1,7.37977e-100,308.5,homologia significativa
-KUH69825,ferredoxin,Mycolicibacterium novocastrense,51.7,97.5,7.87126e-100,308.1,homologia significativa
-MGA3000765,PDR/VanB family oxidoreductase,Acetobacteraceae bacterium,50.5,98.1,8.41454e-100,308.1,homologia significativa
-WP_244486093,PDR/VanB family oxidoreductase,Bradyrhizobium viridifuturi,52.5,97.8,8.88749e-100,308.1,homologia significativa
-MBV8243237,oxidoreductase,Hyphomicrobiales bacterium,48.9,96.9,9.23547e-100,307.8,homologia significativa
-HEY6992407,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,50.2,97.5,9.70639e-100,308.5,homologia significativa
-MIV6067231,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,50.3,99.7,1.02235e-99,307.8,homologia significativa
-WP_092514446,PDR/VanB family oxidoreductase,Afipia sp. GAS231,50.2,98.1,1.08126e-99,308.1,homologia significativa
-WP_244063683,PDR/VanB family oxidoreductase,Bradyrhizobium sp. Ce-3,53.0,97.8,1.09174e-99,307.8,homologia significativa
-WP_061173230,PDR/VanB family oxidoreductase,Caballeronia pedi,50.0,99.7,1.1921e-99,307.8,homologia significativa
-WP_232080650,PDR/VanB family oxidoreductase,Variovorax sp. SRS16,51.6,93.8,1.24456e-99,307.8,homologia significativa
-MHE9852160,PDR/VanB family oxidoreductase,Rhizobiaceae bacterium,49.4,98.5,1.27083e-99,307.8,homologia significativa
-MGE3248083,2Fe-2S iron-sulfur cluster-binding protein,Beijerinckiaceae bacterium,49.4,97.8,1.35574e-99,307.4,homologia significativa
-WP_407180734,PDR/VanB family oxidoreductase,Bradyrhizobium sp. STM 3562,50.3,97.8,1.35824e-99,307.8,homologia significativa
-WP_130362041,PDR/VanB family oxidoreductase,Pigmentiphaga kullae,49.4,98.1,1.35916e-99,307.8,homologia significativa
-MCC8952320,oxidoreductase,Bradyrhizobium altum,51.9,97.8,1.59933e-99,307.4,homologia significativa
-MBV8289378,oxidoreductase,Hyphomicrobiales bacterium,48.9,96.9,1.70012e-99,307.0,homologia significativa
-MIR5783364,PDR/VanB family oxidoreductase,Ramlibacter sp.,53.3,93.8,1.84167e-99,307.4,homologia significativa
-MGZ5912047,PDR/VanB family oxidoreductase,Reyranella sp.,49.8,97.5,1.86074e-99,307.4,homologia significativa
-MHK4259758,PDR/VanB family oxidoreductase,Pseudomonadota bacterium,51.1,99.7,2.05561e-99,307.4,homologia significativa
-MBV8323167,oxidoreductase,Hyphomicrobiales bacterium,48.9,96.9,2.30667e-99,306.6,homologia significativa
-MBN9429915,oxidoreductase,Burkholderiales bacterium,51.3,94.1,2.36668e-99,307.0,homologia significativa
-MIG5759489,PDR/VanB family oxidoreductase,Bradyrhizobium sp. UFLA05-125,51.1,98.1,2.4194e-99,307.0,homologia significativa
-MFM0359535,PDR/VanB family oxidoreductase,Paraburkholderia sediminicola,50.9,97.8,2.64281e-99,307.4,homologia significativa
-MHT7511575,PDR/VanB family oxidoreductase,Alphaproteobacteria bacterium,49.5,99.7,2.67024e-99,307.0,homologia significativa
-OJY00070,MAG: oxidoreductase,Rhizobiales bacterium 62-17,47.5,99.7,2.72525e-99,307.0,homologia significativa
-WP_420970597,PDR/VanB family oxidoreductase,Bradyrhizobium sp. B120,52.5,97.8,3.17668e-99,306.6,homologia significativa
-MFM0265454,PDR/VanB family oxidoreductase,Paraburkholderia sediminicola,50.9,97.8,3.21513e-99,307.0,homologia significativa
-MGE0733622,2Fe-2S iron-sulfur cluster-binding protein,Alphaproteobacteria bacterium,48.6,99.7,3.39264e-99,306.6,homologia significativa
-WP_254111899,PDR/VanB family oxidoreductase,Bradyrhizobium sp. CCGUVB23,51.1,98.1,3.42837e-99,306.6,homologia significativa
-MFM0070982,PDR/VanB family oxidoreductase,Paraburkholderia sediminicola,50.9,97.8,3.43276e-99,307.0,homologia significativa
-SAK88135,ferredoxin,Caballeronia ptereochthonis,48.9,98.1,3.58252e-99,306.6,homologia significativa
-MBN9044034,oxidoreductase,Hyphomicrobiales bacterium,51.4,97.5,3.74539e-99,307.0,homologia significativa
-HZA02251,PDR/VanB family oxidoreductase,Hyphomicrobiaceae bacterium,48.1,97.5,3.86903e-99,307.0,homologia significativa
-HKI63548,PDR/VanB family oxidoreductase,Burkholderiales bacterium,52.0,97.5,3.89791e-99,306.2,homologia significativa
-MCA6108459,oxidoreductase,Bradyrhizobium cenepequi,51.7,98.1,3.9071e-99,306.6,homologia significativa
-WP_299759713,PDR/VanB family oxidoreductase,Ramlibacter sp.,53.2,99.7,4.31042e-99,306.6,homologia significativa
-HEY1361905,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,49.8,97.5,4.50706e-99,306.6,homologia significativa
-MFM0089382,PDR/VanB family oxidoreductase,Paraburkholderia sediminicola,50.9,97.8,4.6061e-99,306.6,homologia significativa
-MFL9916085,PDR/VanB family oxidoreductase,Paraburkholderia fungorum,51.3,97.8,4.6559e-99,306.6,homologia significativa
-MDB5749899,ferredoxin,Ramlibacter sp.,53.2,99.7,5.13572e-99,306.6,homologia significativa
-MFM0011772,PDR/VanB family oxidoreductase,Paraburkholderia sediminicola,50.9,97.8,5.19157e-99,306.6,homologia significativa
-HEY9531627,PDR/VanB family oxidoreductase,Burkholderiales bacterium,52.7,97.5,5.82876e-99,305.8,homologia significativa
-MDX1485476,PDR/VanB family oxidoreductase,Alphaproteobacteria bacterium,49.5,99.7,6.24541e-99,306.2,homologia significativa
-MFL9900707,PDR/VanB family oxidoreductase,Paraburkholderia fungorum,51.3,97.8,6.45486e-99,306.2,homologia significativa
-WP_456757524,PDR/VanB family oxidoreductase,Bradyrhizobium sp. USDA 4011,52.5,97.2,6.51614e-99,305.8,homologia significativa
+WP_013849281,PDR/VanB family oxidoreductase,Sphingobium chlorophenolicum,100.0,100.0,0.0,674.5,muito semelhante à referência
+AGJ94018,"2,3,5,6-tetrachlorobenzoquinone reductase",Sphingobium chlorophenolicum,99.4,100.0,0.0,666.0,homologia significativa
+AGJ94017,"2,3,5,6-tetrachlorobenzoquinone reductase",Sphingobium chlorophenolicum,98.5,100.0,0.0,659.8,homologia significativa
+WP_037454547,PDR/VanB family oxidoreductase,Sphingobium chlorophenolicum,98.1,100.0,0.0,657.9,homologia significativa
+AAS20422,"2,3,5,6-tetrachlorobenzoquinone reductase",Sphingobium sp. UG30,91.4,100.0,0.0,615.1,homologia significativa
+MIX2107377,PDR/VanB family oxidoreductase,Tardibacter sp.,87.3,100.0,0.0,598.6,homologia significativa
+AAC15880,"pentachlorophenol 4-monooxygenase reductase, partial",Sphingobium sp. UG30,89.6,77.2,2.49432e-162,464.2,homologia significativa
+WP_326914784,PDR/VanB family oxidoreductase,Sphingopyxis chilensis,64.0,100.0,2.3718e-147,429.1,homologia significativa
+WP_036523958,PDR/VanB family oxidoreductase,Novosphingobium,63.3,100.0,1.64773e-142,416.8,homologia significativa
+HKY21371,PDR/VanB family oxidoreductase,Vicinamibacterales bacterium,55.6,98.8,6.30799e-121,362.1,homologia significativa
+MID3426875,PDR/VanB family oxidoreductase,Paraburkholderia sp. GW821-FHT02A12,54.6,100.0,2.41037e-118,355.5,homologia significativa
+HVL56563,PDR/VanB family oxidoreductase,Burkholderiaceae bacterium,54.1,98.8,3.55517e-110,334.7,homologia significativa
+MHZ8388002,PDR/VanB family oxidoreductase,Alphaproteobacteria bacterium,53.0,98.5,2.01964e-109,332.8,homologia significativa
+MHZ0588086,PDR/VanB family oxidoreductase,Alphaproteobacteria bacterium,54.6,97.2,3.09297e-109,332.4,homologia significativa
+MCS6920938,PDR/VanB family oxidoreductase,Elioraea sp.,53.3,98.5,3.92721e-109,332.4,homologia significativa
+WP_143948578,PDR/VanB family oxidoreductase,Verticiella sediminum,52.7,98.1,7.47652e-109,331.3,homologia significativa
+MGD9951988,2Fe-2S iron-sulfur cluster-binding protein,Burkholderiales bacterium,53.1,99.4,7.60032e-108,328.6,homologia significativa
+AIO33256,2Fe-2S iron-sulfur cluster binding domain protein,Burkholderia cenocepacia,52.5,98.1,9.59437e-108,328.6,homologia significativa
+HMN80719,PDR/VanB family oxidoreductase,Burkholderiaceae bacterium,53.7,100.0,2.0361e-107,327.8,homologia significativa
+HWE74520,PDR/VanB family oxidoreductase,Allostellaceae bacterium,51.9,100.0,2.92005e-107,327.4,homologia significativa
+MIN2134642,PDR/VanB family oxidoreductase,Burkholderiaceae bacterium,50.3,100.0,4.4161e-107,326.6,homologia significativa
+MCB1474511,oxidoreductase,Rhodobiaceae bacterium,50.0,98.1,5.36996e-107,326.6,homologia significativa
+HEY1505133,PDR/VanB family oxidoreductase,Allostellaceae bacterium,50.9,100.0,8.04996e-107,326.2,homologia significativa
+HEY3916964,PDR/VanB family oxidoreductase,Allostellaceae bacterium,51.9,100.0,1.46634e-106,325.5,homologia significativa
+HEX3972735,PDR/VanB family oxidoreductase,Allostellaceae bacterium,51.2,100.0,6.82142e-106,323.9,homologia significativa
+HVA14488,PDR/VanB family oxidoreductase,Allostellaceae bacterium,51.9,100.0,7.77486e-106,323.6,homologia significativa
+MEA3074096,tetrachlorobenzoquinone reductase,Alphaproteobacteria bacterium,49.5,98.5,2.37574e-105,322.8,homologia significativa
+MIU9583177,PDR/VanB family oxidoreductase,Cellvibrionaceae bacterium,52.2,97.5,3.07751e-105,322.4,homologia significativa
+MHH8573558,PDR/VanB family oxidoreductase,Allostellaceae bacterium,52.7,97.2,3.81669e-105,322.0,homologia significativa
+MIY4154976,PDR/VanB family oxidoreductase,Rhodopila sp.,53.4,100.0,7.99048e-105,320.9,homologia significativa
+ODS75681,MAG: ferredoxin,Bordetella sp. SCN 67-23,50.3,98.5,8.37611e-105,321.2,homologia significativa
+MIV2537142,PDR/VanB family oxidoreductase,Variovorax sp.,53.4,97.5,9.03534e-105,320.9,homologia significativa
+WP_211954099,PDR/VanB family oxidoreductase,Cupriavidus numazuensis,53.0,98.1,1.52468e-104,320.5,homologia significativa
+MGE0230755,2Fe-2S iron-sulfur cluster-binding protein,Flavobacteriaceae bacterium,50.0,98.1,1.53968e-104,320.5,homologia significativa
+HMN80760,PDR/VanB family oxidoreductase,Burkholderiaceae bacterium,52.8,98.8,1.57271e-104,320.1,homologia significativa
+MHR4460768,PDR/VanB family oxidoreductase,Alphaproteobacteria bacterium,53.0,97.2,1.59263e-104,320.5,homologia significativa
+MFN3891070,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,52.2,98.1,2.44635e-104,319.3,homologia significativa
+HEV7543650,PDR/VanB family oxidoreductase,Reyranella sp.,50.9,98.1,2.46172e-104,319.7,homologia significativa
+HTG25241,PDR/VanB family oxidoreductase,Reyranella sp.,51.3,98.1,5.39606e-104,318.9,homologia significativa
+MBN9475761,oxidoreductase,Burkholderiales bacterium,50.9,97.2,7.22666e-104,318.5,homologia significativa
+WP_090705995,PDR/VanB family oxidoreductase,unclassified Beijerinckia,49.7,100.0,1.05836e-103,318.2,homologia significativa
+WP_483711673,PDR/VanB family oxidoreductase,unclassified Cupriavidus,52.7,98.1,1.39351e-103,317.8,homologia significativa
+MEA2814548,tetrachlorobenzoquinone reductase,Rhodospirillaceae bacterium,50.9,98.1,1.62244e-103,317.8,homologia significativa
+MHR6358110,PDR/VanB family oxidoreductase,Alphaproteobacteria bacterium,52.5,97.2,1.67717e-103,317.8,homologia significativa
+WP_244544276,PDR/VanB family oxidoreductase,unclassified Beijerinckia,50.0,98.8,2.10541e-103,317.4,homologia significativa
+HXS41298,PDR/VanB family oxidoreductase,Allostellaceae bacterium,51.4,97.2,2.50902e-103,317.4,homologia significativa
+MHQ2374447,PDR/VanB family oxidoreductase,Azospirillaceae bacterium,51.7,97.2,2.68219e-103,317.4,homologia significativa
+HEX7205496,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,49.2,99.1,3.38032e-103,317.4,homologia significativa
+MDB5571541,putative oxidoreductase,Hyphomicrobiales bacterium,50.5,99.7,4.08915e-103,316.6,homologia significativa
+WP_124692487,PDR/VanB family oxidoreductase,unclassified Pigmentiphaga,50.3,98.5,4.14766e-103,316.6,homologia significativa
+HWL03678,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,50.9,99.4,6.56666e-103,316.6,homologia significativa
+WP_071039897,PDR/VanB family oxidoreductase,Cupriavidus sp. USMAA2-4,52.3,99.4,6.91639e-103,316.2,homologia significativa
+HWL18132,PDR/VanB family oxidoreductase,Bradyrhizobium sp.,52.4,97.8,7.77476e-103,315.8,homologia significativa
+MGA6964665,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,49.2,98.5,7.90949e-103,316.2,homologia significativa
+WP_071020475,PDR/VanB family oxidoreductase,Cupriavidus,52.3,99.4,9.38424e-103,315.8,homologia significativa
+MHT7027404,PDR/VanB family oxidoreductase,Micropepsaceae bacterium,49.4,99.1,9.79373e-103,315.8,homologia significativa
+WP_039014309,PDR/VanB family oxidoreductase,Cupriavidus sp. IDO,53.6,99.4,1.00183e-102,315.8,homologia significativa
+MDP2354568,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,50.6,100.0,1.00993e-102,315.5,homologia significativa
+HWI35679,PDR/VanB family oxidoreductase,Burkholderiales bacterium,54.9,98.1,1.17449e-102,315.1,homologia significativa
+WP_488674673,PDR/VanB family oxidoreductase,Cupriavidus sp. 21MJTG02-4,52.6,99.4,1.24528e-102,315.5,homologia significativa
+MBV8630039,oxidoreductase,Silvibacterium sp.,50.9,98.8,1.35872e-102,315.5,homologia significativa
+WP_056899244,PDR/VanB family oxidoreductase,Pseudorhodoferax sp. Leaf274,51.9,98.8,1.42908e-102,315.1,homologia significativa
+MID7710593,PDR/VanB family oxidoreductase,Bauldia sp.,52.2,97.5,1.5227e-102,315.8,homologia significativa
+WP_309182824,PDR/VanB family oxidoreductase,Bradyrhizobium sp. Ash2021,51.6,99.1,1.63455e-102,315.1,homologia significativa
+MIZ8097553,PDR/VanB family oxidoreductase,Caballeronia insecticola,51.5,100.0,1.84352e-102,315.1,homologia significativa
+GAB4193569,MAG: PDR/VanB family oxidoreductase,Thalassobaculales bacterium,51.6,97.8,2.54925e-102,314.3,homologia significativa
+MBX9760140,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,50.2,97.2,2.95755e-102,313.9,homologia significativa
+MIA1169423,PDR/VanB family oxidoreductase,Micropepsaceae bacterium,48.6,99.7,3.14316e-102,314.3,homologia significativa
+MHH9001931,PDR/VanB family oxidoreductase,Burkholderiales bacterium,53.6,99.1,3.90517e-102,313.9,homologia significativa
+MCA1454265,oxidoreductase,Bradyrhizobium sp. BRP22,51.4,98.5,4.65309e-102,313.9,homologia significativa
+WP_011300911,PDR/VanB family oxidoreductase,Cupriavidus,51.7,100.0,4.81152e-102,313.9,homologia significativa
+MDB5944838,oxidoreductase,Ramlibacter sp.,51.6,98.1,4.85621e-102,313.9,homologia significativa
+HVD72709,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,48.6,99.1,4.93067e-102,314.3,homologia significativa
+MHT8452004,PDR/VanB family oxidoreductase,Pseudorhodoferax sp.,51.6,98.8,5.00529e-102,313.5,homologia significativa
+TPQ34352,oxidoreductase,Cupriavidus pinatubonensis,51.7,100.0,6.18194e-102,313.9,homologia significativa
+MHH8954797,PDR/VanB family oxidoreductase,Allostellaceae bacterium,49.4,100.0,6.24967e-102,313.9,homologia significativa
+HET7254531,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,49.8,97.8,6.61211e-102,313.9,homologia significativa
+MIQ9875633,PDR/VanB family oxidoreductase,Paraburkholderia sp. AP1-9,50.3,98.1,6.95792e-102,313.5,homologia significativa
+WP_461333334,PDR/VanB family oxidoreductase,Bradyrhizobium embrapense,53.1,98.1,8.18989e-102,313.2,homologia significativa
+WP_439590650,PDR/VanB family oxidoreductase,Hydrogenophaga sp.,51.6,98.1,8.84299e-102,313.2,homologia significativa
+MFZ1088413,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,48.9,98.5,9.37813e-102,313.5,homologia significativa
+WP_244522206,PDR/VanB family oxidoreductase,Bradyrhizobium embrapense,53.1,98.1,1.06631e-101,313.2,homologia significativa
+WP_276102184,PDR/VanB family oxidoreductase,Cupriavidus sp. WKF15,53.3,99.4,1.28286e-101,312.8,homologia significativa
+WP_018004010,PDR/VanB family oxidoreductase,Cupriavidus neocaledonicus,52.0,98.1,1.31112e-101,312.8,homologia significativa
+WP_245965908,PDR/VanB family oxidoreductase,Pseudorhodoferax soli,51.2,100.0,1.41287e-101,312.8,homologia significativa
+WP_025597319,PDR/VanB family oxidoreductase,Burkholderia sp. WSM2230,48.4,99.4,1.9822e-101,312.4,homologia significativa
+WP_479947198,PDR/VanB family oxidoreductase,Cupriavidus necator,53.3,99.4,2.00534e-101,312.4,homologia significativa
+WP_016347984,PDR/VanB family oxidoreductase,Caballeronia insecticola,51.2,100.0,2.07126e-101,312.4,homologia significativa
+WP_456708940,PDR/VanB family oxidoreductase,Bradyrhizobium sp. USDA 4452,53.1,98.1,2.16498e-101,312.4,homologia significativa
+MET0923140,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,49.2,97.8,2.16922e-101,312.8,homologia significativa
+WP_289654728,PDR/VanB family oxidoreductase,Bradyrhizobium sp. NP1,51.4,97.8,2.63681e-101,313.2,homologia significativa
+CAN7748939,PDR/VanB family oxidoreductase,Cupriavidus necator,53.3,99.4,2.66205e-101,312.0,homologia significativa
+WP_429022095,PDR/VanB family oxidoreductase,unclassified Bradyrhizobium,51.6,98.1,2.66371e-101,312.4,homologia significativa
+MIQ7135216,PDR/VanB family oxidoreductase,Paraburkholderia sp. PFN29,49.1,100.0,2.69207e-101,312.0,homologia significativa
+WP_416569787,PDR/VanB family oxidoreductase,Niveispirillum sp. KHB5.9,51.9,100.0,2.80915e-101,312.0,homologia significativa
+MET0631263,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,49.2,97.8,2.84819e-101,312.4,homologia significativa
+MIW1592671,PDR/VanB family oxidoreductase,Bordetella sp.,51.6,97.5,3.09744e-101,312.0,homologia significativa
+MGD9944306,2Fe-2S iron-sulfur cluster-binding protein,Burkholderiaceae bacterium,51.9,94.4,3.23542e-101,312.0,homologia significativa
+MIV8317173,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,51.1,99.7,3.3041e-101,311.6,homologia significativa
+TMJ33780,MAG: oxidoreductase,Alphaproteobacteria bacterium,47.5,100.0,3.37689e-101,311.6,homologia significativa
+WP_340358171,PDR/VanB family oxidoreductase,Variovorax ureilyticus,51.1,100.0,3.69236e-101,312.0,homologia significativa
+WP_321801691,PDR/VanB family oxidoreductase,Caballeronia sp. J97,50.0,100.0,4.15983e-101,311.6,homologia significativa
+WP_307022525,PDR/VanB family oxidoreductase,Ancylobacter polymorphus,51.4,98.5,4.15983e-101,311.6,homologia significativa
+SHH86500,vanillate O-demethylase ferredoxin subunit,Bradyrhizobium erythrophlei,51.1,98.5,5.05942e-101,311.2,homologia significativa
+MIX2516357,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,50.5,99.7,5.10912e-101,311.2,homologia significativa
+MHL5421997,PDR/VanB family oxidoreductase,Pseudomonadota bacterium,51.4,100.0,5.33882e-101,311.2,homologia significativa
+MCC2096198,oxidoreductase,Hyphomicrobiales bacterium,50.6,98.1,5.56739e-101,310.8,homologia significativa
+WP_115215175,PDR/VanB family oxidoreductase,Cupriavidus lacunae,51.1,99.4,5.58433e-101,311.2,homologia significativa
+WP_454621218,PDR/VanB family oxidoreductase,Bradyrhizobium cenepequi,52.6,96.0,5.80714e-101,310.8,homologia significativa
+WP_441637110,PDR/VanB family oxidoreductase,unclassified Cupriavidus,52.0,98.1,6.29533e-101,311.2,homologia significativa
+MIT1769812,PDR/VanB family oxidoreductase,Micropepsaceae bacterium,47.8,99.7,6.6435e-101,311.2,homologia significativa
+HXJ53141,PDR/VanB family oxidoreductase,Burkholderiales bacterium,51.3,96.6,7.49416e-101,310.8,homologia significativa
+WP_115212436,PDR/VanB family oxidoreductase,Cupriavidus lacunae,52.6,99.4,7.49416e-101,310.8,homologia significativa
+MIV1915701,PDR/VanB family oxidoreductase,Ramlibacter sp.,50.8,99.7,7.82301e-101,310.8,homologia significativa
+WP_054945187,PDR/VanB family oxidoreductase,Novosphingobium sp. KN65.2,49.2,97.8,7.83023e-101,310.8,homologia significativa
+HEY7243690,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,48.9,98.5,8.09984e-101,311.2,homologia significativa
+KJK16899,ferredoxin,Burkholderiaceae bacterium 16,51.7,98.1,8.35675e-101,310.8,homologia significativa
+WP_454754425,PDR/VanB family oxidoreductase,Cupriavidus necator,51.7,100.0,8.92126e-101,310.8,homologia significativa
+WP_223999438,PDR/VanB family oxidoreductase,Cupriavidus pinatubonensis,51.1,100.0,9.01898e-101,310.8,homologia significativa
+WP_428179819,PDR/VanB family oxidoreductase,Cupriavidus sp.,51.7,98.1,9.62822e-101,310.8,homologia significativa
+MIV2381188,PDR/VanB family oxidoreductase,Burkholderiales bacterium,48.1,98.8,9.83735e-101,310.8,homologia significativa
+WP_456660473,PDR/VanB family oxidoreductase,Bradyrhizobium sp. JR3.5,52.5,98.1,1.00509e-100,310.5,homologia significativa
+WP_092125384,PDR/VanB family oxidoreductase,Bradyrhizobium erythrophlei,51.9,98.1,1.00509e-100,310.5,homologia significativa
+WP_488721378,PDR/VanB family oxidoreductase,Cupriavidus sp. 22TCCZM01-5,52.9,99.4,1.19722e-100,310.5,homologia significativa
+WP_079607647,PDR/VanB family oxidoreductase,Bradyrhizobium erythrophlei,51.1,97.8,1.23398e-100,310.1,homologia significativa
+MIJ6344357,PDR/VanB family oxidoreductase,Chloroflexota bacterium,51.3,98.1,1.36642e-100,311.2,homologia significativa
+WP_525308341,2Fe-2S iron-sulfur cluster-binding protein,Achromobacter aegrifaciens,48.9,98.8,1.48867e-100,310.1,homologia significativa
+MIV2168036,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,51.4,97.8,1.7951e-100,310.5,homologia significativa
+WP_483734527,PDR/VanB family oxidoreductase,unclassified Cupriavidus,50.8,100.0,1.99776e-100,310.1,homologia significativa
+ODV40493,ferredoxin,Cupriavidus sp. UYMMa02A,51.7,98.1,2.06413e-100,309.7,homologia significativa
+GHC92580,oxidoreductase,Pseudorhodoferax aquiterrae,51.9,98.8,2.08015e-100,309.7,homologia significativa
+SAL43157,ferredoxin,Caballeronia peredens,50.5,98.5,2.27613e-100,309.7,homologia significativa
+MFM0322658,PDR/VanB family oxidoreductase,Caballeronia glebae,50.0,100.0,2.30106e-100,309.7,homologia significativa
+WP_162070656,PDR/VanB family oxidoreductase,Burkholderia sp. THE68,50.3,100.0,2.32627e-100,309.7,homologia significativa
+OLB75190,MAG: oxidoreductase,Alphaproteobacteria bacterium 13_2_20CM_2_64_7,48.9,97.2,2.33951e-100,309.3,homologia significativa
+WP_300493349,PDR/VanB family oxidoreductase,Sphingomonas sp.,48.5,100.0,2.56787e-100,309.7,homologia significativa
+WP_153101860,PDR/VanB family oxidoreductase,Paraburkholderia hayleyella,51.9,98.8,2.64683e-100,309.3,homologia significativa
+MIW2047953,PDR/VanB family oxidoreductase,Variovorax sp.,50.9,98.8,2.74131e-100,309.7,homologia significativa
+MIT9408014,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,50.6,100.0,2.95151e-100,309.3,homologia significativa
+WP_454856437,PDR/VanB family oxidoreductase,Rhizobium binxianense,51.6,98.1,3.0213e-100,310.5,homologia significativa
+WP_213231881,PDR/VanB family oxidoreductase,Caballeronia sp. NK8,50.3,100.0,3.48108e-100,309.3,homologia significativa
+WP_461317361,PDR/VanB family oxidoreductase,Bradyrhizobium embrapense,52.8,98.1,3.52101e-100,309.3,homologia significativa
+SAK45020,ferredoxin,Caballeronia glebae,49.7,100.0,3.96724e-100,309.3,homologia significativa
+WP_162592377,PDR/VanB family oxidoreductase,Variovorax sp. PBL-E5,51.9,94.1,4.09668e-100,308.9,homologia significativa
+HEY8578257,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,50.3,100.0,4.51425e-100,308.9,homologia significativa
+WP_326541567,PDR/VanB family oxidoreductase,Pseudorhodoferax sp.,51.6,98.8,5.08323e-100,308.5,homologia significativa
+RCW67513,vanillate O-demethylase ferredoxin subunit,Pseudorhodoferax soli,52.4,96.6,5.14096e-100,308.5,homologia significativa
+WP_311849407,PDR/VanB family oxidoreductase,Methylocella sp. CPCC 101449,47.8,100.0,5.37578e-100,308.5,homologia significativa
+SAL26894,ferredoxin,Caballeronia arvi,50.6,98.1,5.48828e-100,308.5,homologia significativa
+MEZ5658160,PDR/VanB family oxidoreductase,Burkholderiaceae bacterium,50.0,98.1,5.4942e-100,308.5,homologia significativa
+MCG2621341,PDR/VanB family oxidoreductase,Arthrobacter hankyongi,49.2,99.7,5.50211e-100,308.9,homologia significativa
+MES2339950,PDR/VanB family oxidoreductase,Pseudomonadota bacterium,48.5,100.0,5.56486e-100,308.9,homologia significativa
+WP_414446981,PDR/VanB family oxidoreductase,Burkholderia sp. 22PA0099,50.0,97.8,6.63011e-100,308.9,homologia significativa
+WP_424138320,PDR/VanB family oxidoreductase,Roseomonas chloroacetimidivorans,52.8,99.1,7.2187e-100,308.5,homologia significativa
+MGO8908765,PDR/VanB family oxidoreductase,Bradyrhizobium sp.,50.3,98.5,7.37977e-100,308.5,homologia significativa
+KUH69825,ferredoxin,Mycolicibacterium novocastrense,51.7,97.8,7.87126e-100,308.1,homologia significativa
+MGA3000765,PDR/VanB family oxidoreductase,Acetobacteraceae bacterium,50.5,98.5,8.41454e-100,308.1,homologia significativa
+WP_244486093,PDR/VanB family oxidoreductase,Bradyrhizobium viridifuturi,52.5,98.1,8.88749e-100,308.1,homologia significativa
+MBV8243237,oxidoreductase,Hyphomicrobiales bacterium,48.9,97.2,9.23547e-100,307.8,homologia significativa
+HEY6992407,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,50.2,97.8,9.70639e-100,308.5,homologia significativa
+MIV6067231,PDR/VanB family oxidoreductase,Beijerinckiaceae bacterium,50.3,100.0,1.02235e-99,307.8,homologia significativa
+WP_092514446,PDR/VanB family oxidoreductase,Afipia sp. GAS231,50.2,98.5,1.08126e-99,308.1,homologia significativa
+WP_244063683,PDR/VanB family oxidoreductase,Bradyrhizobium sp. Ce-3,53.0,98.1,1.09174e-99,307.8,homologia significativa
+WP_061173230,PDR/VanB family oxidoreductase,Caballeronia pedi,50.0,100.0,1.1921e-99,307.8,homologia significativa
+WP_232080650,PDR/VanB family oxidoreductase,Variovorax sp. SRS16,51.6,94.1,1.24456e-99,307.8,homologia significativa
+MHE9852160,PDR/VanB family oxidoreductase,Rhizobiaceae bacterium,49.4,98.8,1.27083e-99,307.8,homologia significativa
+MGE3248083,2Fe-2S iron-sulfur cluster-binding protein,Beijerinckiaceae bacterium,49.4,98.1,1.35574e-99,307.4,homologia significativa
+WP_407180734,PDR/VanB family oxidoreductase,Bradyrhizobium sp. STM 3562,50.3,98.1,1.35824e-99,307.8,homologia significativa
+WP_130362041,PDR/VanB family oxidoreductase,Pigmentiphaga kullae,49.4,98.5,1.35916e-99,307.8,homologia significativa
+MCC8952320,oxidoreductase,Bradyrhizobium altum,51.9,98.1,1.59933e-99,307.4,homologia significativa
+MBV8289378,oxidoreductase,Hyphomicrobiales bacterium,48.9,97.2,1.70012e-99,307.0,homologia significativa
+MIR5783364,PDR/VanB family oxidoreductase,Ramlibacter sp.,53.3,94.1,1.84167e-99,307.4,homologia significativa
+MGZ5912047,PDR/VanB family oxidoreductase,Reyranella sp.,49.8,97.8,1.86074e-99,307.4,homologia significativa
+MHK4259758,PDR/VanB family oxidoreductase,Pseudomonadota bacterium,51.1,100.0,2.05561e-99,307.4,homologia significativa
+MBV8323167,oxidoreductase,Hyphomicrobiales bacterium,48.9,97.2,2.30667e-99,306.6,homologia significativa
+MBN9429915,oxidoreductase,Burkholderiales bacterium,51.3,94.4,2.36668e-99,307.0,homologia significativa
+MIG5759489,PDR/VanB family oxidoreductase,Bradyrhizobium sp. UFLA05-125,51.1,98.5,2.4194e-99,307.0,homologia significativa
+MFM0359535,PDR/VanB family oxidoreductase,Paraburkholderia sediminicola,50.9,98.1,2.64281e-99,307.4,homologia significativa
+MHT7511575,PDR/VanB family oxidoreductase,Alphaproteobacteria bacterium,49.5,100.0,2.67024e-99,307.0,homologia significativa
+OJY00070,MAG: oxidoreductase,Rhizobiales bacterium 62-17,47.5,100.0,2.72525e-99,307.0,homologia significativa
+WP_420970597,PDR/VanB family oxidoreductase,Bradyrhizobium sp. B120,52.5,98.1,3.17668e-99,306.6,homologia significativa
+MFM0265454,PDR/VanB family oxidoreductase,Paraburkholderia sediminicola,50.9,98.1,3.21513e-99,307.0,homologia significativa
+MGE0733622,2Fe-2S iron-sulfur cluster-binding protein,Alphaproteobacteria bacterium,48.6,100.0,3.39264e-99,306.6,homologia significativa
+WP_254111899,PDR/VanB family oxidoreductase,Bradyrhizobium sp. CCGUVB23,51.1,98.5,3.42837e-99,306.6,homologia significativa
+MFM0070982,PDR/VanB family oxidoreductase,Paraburkholderia sediminicola,50.9,98.1,3.43276e-99,307.0,homologia significativa
+SAK88135,ferredoxin,Caballeronia ptereochthonis,48.9,98.5,3.58252e-99,306.6,homologia significativa
+MBN9044034,oxidoreductase,Hyphomicrobiales bacterium,51.4,97.8,3.74539e-99,307.0,homologia significativa
+HZA02251,PDR/VanB family oxidoreductase,Hyphomicrobiaceae bacterium,48.1,97.8,3.86903e-99,307.0,homologia significativa
+HKI63548,PDR/VanB family oxidoreductase,Burkholderiales bacterium,52.0,97.8,3.89791e-99,306.2,homologia significativa
+MCA6108459,oxidoreductase,Bradyrhizobium cenepequi,51.7,98.5,3.9071e-99,306.6,homologia significativa
+WP_299759713,PDR/VanB family oxidoreductase,Ramlibacter sp.,53.2,100.0,4.31042e-99,306.6,homologia significativa
+HEY1361905,PDR/VanB family oxidoreductase,Xanthobacteraceae bacterium,49.8,97.8,4.50706e-99,306.6,homologia significativa
+MFM0089382,PDR/VanB family oxidoreductase,Paraburkholderia sediminicola,50.9,98.1,4.6061e-99,306.6,homologia significativa
+MFL9916085,PDR/VanB family oxidoreductase,Paraburkholderia fungorum,51.3,98.1,4.6559e-99,306.6,homologia significativa
+MDB5749899,ferredoxin,Ramlibacter sp.,53.2,100.0,5.13572e-99,306.6,homologia significativa
+MFM0011772,PDR/VanB family oxidoreductase,Paraburkholderia sediminicola,50.9,98.1,5.19157e-99,306.6,homologia significativa
+HEY9531627,PDR/VanB family oxidoreductase,Burkholderiales bacterium,52.7,97.8,5.82876e-99,305.8,homologia significativa
+MDX1485476,PDR/VanB family oxidoreductase,Alphaproteobacteria bacterium,49.5,100.0,6.24541e-99,306.2,homologia significativa
+MFL9900707,PDR/VanB family oxidoreductase,Paraburkholderia fungorum,51.3,98.1,6.45486e-99,306.2,homologia significativa
+WP_456757524,PDR/VanB family oxidoreductase,Bradyrhizobium sp. USDA 4011,52.5,97.5,6.51614e-99,305.8,homologia significativa
