@@ -1,0 +1,48 @@
+﻿Parâmetro,Descrição
+Accession,Q47914
+Nome da entrada,PCPD_SPHCR
+Estado de revisão,reviewed
+Pontuação da anotação,5.0
+Evidência de existência da proteína,Evidence at protein level
+Nome da proteína,Tetrachlorobenzoquinone reductase (TCBQ reductase) (EC 1.1.1.404)
+Genes,pcpD
+Organismo,Sphingobium chlorophenolicum
+Taxonomy ID,46429
+Comprimento (aa),324
+Massa (Da),35598
+Número EC,1.1.1.404
+Função,"FUNCTION: Reductase involved in the degradation of pentachlorophenol (PCP), a general biocide and a major environmental pollutant (PubMed:12486067, PubMed:19325743). It catalyzes the reduction of tetrachlorobenzoquinone (TCBQ) to tetrachlorohydroquinone (TCHQ) (PubMed:12486067, PubMed:19325743, PubMed:23676275). The enzyme can use NADH or NADPH, but it is 550-fold more reactive with NADH (PubMed:19325743, PubMed:23676275). It has broad substrate specificity and can reduce the small molecule 2,6-dichloroindophenol (DCIP) and the protein cytochrome c (PubMed:23676275). {ECO:0000269|PubMed:12486067, ECO:0000269|PubMed:19325743, ECO:0000269|PubMed:23676275}."
+Reação e substratos,"CATALYTIC ACTIVITY: Reaction=2,3,5,6-tetrachlorohydroquinone + NAD(+) + H(+) = 2,3,5,6-tetrachloro-1,4-benzoquinone + NADH; Xref=Rhea:RHEA:51888, ChEBI:CHEBI:15378, ChEBI:CHEBI:36703, ChEBI:CHEBI:57540, ChEBI:CHEBI:57945, ChEBI:CHEBI:57994; EC=1.1.1.404; Evidence={ECO:0000269|PubMed:23676275, ECO:0000305|PubMed:19325743}; PhysiologicalDirection=right-to-left; Xref=Rhea:RHEA:51890; Evidence={ECO:0000269|PubMed:23676275, ECO:0000305|PubMed:19325743};"
+Cofator,"COFACTOR: Name=FMN; Xref=ChEBI:CHEBI:58210; Evidence={ECO:0000269|PubMed:23676275, ECO:0000305|PubMed:19325743}; COFACTOR: Name=[2Fe-2S] cluster; Xref=ChEBI:CHEBI:190135; Evidence={ECO:0000269|PubMed:19325743, ECO:0000305|PubMed:23676275}; Note=Binds 1 [2Fe-2S] cluster. {ECO:0000269|PubMed:19325743};"
+Via metabólica,"PATHWAY: Xenobiotic degradation; pentachlorophenol degradation. {ECO:0000305|PubMed:12486067, ECO:0000305|PubMed:19325743, ECO:0000305|PubMed:23676275}."
+Estrutura quaternária,"SUBUNIT: Homotrimer. {ECO:0000269|PubMed:19325743, ECO:0000269|PubMed:23676275}."
+Indução / regulação,INDUCTION: Expression is induced in the presence of pentachlorophenol. {ECO:0000269|PubMed:12486067}.
+Localização subcelular,Sem informação no registo
+PTM: comentários,Sem informação no registo
+PTM: resíduos modificados,Sem informação no registo
+PTM: pontes dissulfureto,Sem informação no registo
+PTM: glicosilação,Sem informação no registo
+PTM: lipidação,Sem informação no registo
+PTM: ligações cruzadas,Sem informação no registo
+PTM: remoção da metionina inicial,Sem informação no registo
+Cadeia madura,"CHAIN 1..324; /note=""Tetrachlorobenzoquinone reductase""; /id=""PRO_0000444444"""
+Péptido sinal,Sem informação no registo
+Regiões transmembranares,Sem informação no registo
+Resíduos do local ativo,Sem informação no registo
+Resíduos de ligação,"BINDING 273; /ligand=""[2Fe-2S] cluster""; /ligand_id=""ChEBI:CHEBI:190135""; /evidence=""ECO:0000255|PROSITE-ProRule:PRU00465""; BINDING 278; /ligand=""[2Fe-2S] cluster""; /ligand_id=""ChEBI:CHEBI:190135""; /evidence=""ECO:0000255|PROSITE-ProRule:PRU00465""; BINDING 281; /ligand=""[2Fe-2S] cluster""; /ligand_id=""ChEBI:CHEBI:190135""; /evidence=""ECO:0000255|PROSITE-ProRule:PRU00465""; BINDING 311; /ligand=""[2Fe-2S] cluster""; /ligand_id=""ChEBI:CHEBI:190135""; /evidence=""ECO:0000255|PROSITE-ProRule:PRU00465"""
+Mutagénese,Sem informação no registo
+Variantes naturais,Sem informação no registo
+Família proteica,PDR/VanB family
+GO: função molecular,"2 iron, 2 sulfur cluster binding [GO:0051537]; oxidoreductase activity [GO:0016491]"
+GO: processo biológico,pentachlorophenol catabolic process [GO:0019338]
+GO: componente celular,Sem informação no registo
+RefSeq,Sem informação no registo
+InterPro,IPR036010;IPR001041;IPR006058;IPR012675;IPR017927;IPR039261;IPR050415;IPR001433;IPR017938;
+Pfam,PF00111;PF00175;
+PDB,Sem informação no registo
+AlphaFold DB,Q47914;
+PubMed,12169590; 7678243; 12486067; 19325743; 23676275
+RHEA,"RHEA:51888, RHEA:51890"
+Evidência experimental citada (ECO:0000269),Sim
+Proteína NCBI,AAA68938.2
+Sequência UniProt = NCBI,Sim

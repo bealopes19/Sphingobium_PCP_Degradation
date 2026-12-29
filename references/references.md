@@ -48,6 +48,8 @@ Anais da Academia Nacional de Ciências , 110 (24). https://doi.org/10.1073/pnas
 Chen, L., & Yang, J. (2008). Caracterização bioquímica da tetraclorobenzoquinona redutase envolvida na biodegradação do pentaclorofenol. 
 International Journal of Molecular Sciences , 9 (3), 198–212. https://doi.org/10.3390/ijms9030198
 
+Correll, C. C., Batie, C. J., Ballou, D. P., & Ludwig, M. L. (1993). Phthalate dioxygenase reductase: A modular structure for electron transfer from pyridine nucleotides to [2FE-2S]. Worldwide Protein Data Bank. https://doi.org/10.2210/pdb2pia/pdb
+
 ## 5. Utilização de inteligência artificial
 
 As ferramentas de inteligência artificial utilizadas

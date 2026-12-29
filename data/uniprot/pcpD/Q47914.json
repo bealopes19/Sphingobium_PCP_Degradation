@@ -1,0 +1,1331 @@
+{
+    "entryType": "UniProtKB reviewed (Swiss-Prot)",
+    "primaryAccession": "Q47914",
+    "uniProtkbId": "PCPD_SPHCR",
+    "entryAudit": {
+        "firstPublicDate": "2018-06-20",
+        "lastAnnotationUpdateDate": "2026-11-04",
+        "lastSequenceUpdateDate": "2002-10-01",
+        "entryVersion": 136,
+        "sequenceVersion": 2
+    },
+    "annotationScore": 5.0,
+    "organism": {
+        "scientificName": "Sphingobium chlorophenolicum",
+        "taxonId": 46429,
+        "lineage": [
+            "Bacteria",
+            "Pseudomonadati",
+            "Pseudomonadota",
+            "Alphaproteobacteria",
+            "Sphingomonadales",
+            "Sphingobiaceae",
+            "Sphingobium"
+        ]
+    },
+    "proteinExistence": "1: Evidence at protein level",
+    "proteinDescription": {
+        "recommendedName": {
+            "fullName": {
+                "evidences": [
+                    {
+                        "evidenceCode": "ECO:0000303",
+                        "source": "PubMed",
+                        "id": "12486067"
+                    },
+                    {
+                        "evidenceCode": "ECO:0000303",
+                        "source": "PubMed",
+                        "id": "19325743"
+                    },
+                    {
+                        "evidenceCode": "ECO:0000303",
+                        "source": "PubMed",
+                        "id": "23676275"
+                    }
+                ],
+                "value": "Tetrachlorobenzoquinone reductase"
+            },
+            "shortNames": [
+                {
+                    "evidences": [
+                        {
+                            "evidenceCode": "ECO:0000303",
+                            "source": "PubMed",
+                            "id": "12486067"
+                        }
+                    ],
+                    "value": "TCBQ reductase"
+                }
+            ],
+            "ecNumbers": [
+                {
+                    "evidences": [
+                        {
+                            "evidenceCode": "ECO:0000269",
+                            "source": "PubMed",
+                            "id": "23676275"
+                        },
+                        {
+                            "evidenceCode": "ECO:0000305",
+                            "source": "PubMed",
+                            "id": "19325743"
+                        }
+                    ],
+                    "value": "1.1.1.404"
+                }
+            ]
+        }
+    },
+    "genes": [
+        {
+            "geneName": {
+                "evidences": [
+                    {
+                        "evidenceCode": "ECO:0000303",
+                        "source": "PubMed",
+                        "id": "12169590"
+                    }
+                ],
+                "value": "pcpD"
+            }
+        }
+    ],
+    "comments": [
+        {
+            "texts": [
+                {
+                    "evidences": [
+                        {
+                            "evidenceCode": "ECO:0000269",
+                            "source": "PubMed",
+                            "id": "12486067"
+                        },
+                        {
+                            "evidenceCode": "ECO:0000269",
+                            "source": "PubMed",
+                            "id": "19325743"
+                        },
+                        {
+                            "evidenceCode": "ECO:0000269",
+                            "source": "PubMed",
+                            "id": "23676275"
+                        }
+                    ],
+                    "value": "Reductase involved in the degradation of pentachlorophenol (PCP), a general biocide and a major environmental pollutant (PubMed:12486067, PubMed:19325743). It catalyzes the reduction of tetrachlorobenzoquinone (TCBQ) to tetrachlorohydroquinone (TCHQ) (PubMed:12486067, PubMed:19325743, PubMed:23676275). The enzyme can use NADH or NADPH, but it is 550-fold more reactive with NADH (PubMed:19325743, PubMed:23676275). It has broad substrate specificity and can reduce the small molecule 2,6-dichloroindophenol (DCIP) and the protein cytochrome c (PubMed:23676275)"
+                }
+            ],
+            "commentType": "FUNCTION"
+        },
+        {
+            "commentType": "CATALYTIC ACTIVITY",
+            "reaction": {
+                "name": "2,3,5,6-tetrachlorohydroquinone + NAD(+) + H(+) = 2,3,5,6-tetrachloro-1,4-benzoquinone + NADH",
+                "reactionCrossReferences": [
+                    {
+                        "database": "Rhea",
+                        "id": "RHEA:51888"
+                    },
+                    {
+                        "database": "ChEBI",
+                        "id": "CHEBI:15378"
+                    },
+                    {
+                        "database": "ChEBI",
+                        "id": "CHEBI:36703"
+                    },
+                    {
+                        "database": "ChEBI",
+                        "id": "CHEBI:57540"
+                    },
+                    {
+                        "database": "ChEBI",
+                        "id": "CHEBI:57945"
+                    },
+                    {
+                        "database": "ChEBI",
+                        "id": "CHEBI:57994"
+                    }
+                ],
+                "ecNumber": "1.1.1.404",
+                "evidences": [
+                    {
+                        "evidenceCode": "ECO:0000269",
+                        "source": "PubMed",
+                        "id": "23676275"
+                    },
+                    {
+                        "evidenceCode": "ECO:0000305",
+                        "source": "PubMed",
+                        "id": "19325743"
+                    }
+                ]
+            },
+            "physiologicalReactions": [
+                {
+                    "directionType": "right-to-left",
+                    "reactionCrossReference": {
+                        "database": "Rhea",
+                        "id": "RHEA:51890"
+                    },
+                    "evidences": [
+                        {
+                            "evidenceCode": "ECO:0000269",
+                            "source": "PubMed",
+                            "id": "23676275"
+                        },
+                        {
+                            "evidenceCode": "ECO:0000305",
+                            "source": "PubMed",
+                            "id": "19325743"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "commentType": "COFACTOR",
+            "cofactors": [
+                {
+                    "name": "FMN",
+                    "evidences": [
+                        {
+                            "evidenceCode": "ECO:0000269",
+                            "source": "PubMed",
+                            "id": "23676275"
+                        },
+                        {
+                            "evidenceCode": "ECO:0000305",
+                            "source": "PubMed",
+                            "id": "19325743"
+                        }
+                    ],
+                    "cofactorCrossReference": {
+                        "database": "ChEBI",
+                        "id": "CHEBI:58210"
+                    }
+                }
+            ]
+        },
+        {
+            "commentType": "COFACTOR",
+            "cofactors": [
+                {
+                    "name": "[2Fe-2S] cluster",
+                    "evidences": [
+                        {
+                            "evidenceCode": "ECO:0000269",
+                            "source": "PubMed",
+                            "id": "19325743"
+                        },
+                        {
+                            "evidenceCode": "ECO:0000305",
+                            "source": "PubMed",
+                            "id": "23676275"
+                        }
+                    ],
+                    "cofactorCrossReference": {
+                        "database": "ChEBI",
+                        "id": "CHEBI:190135"
+                    }
+                }
+            ],
+            "note": {
+                "texts": [
+                    {
+                        "evidences": [
+                            {
+                                "evidenceCode": "ECO:0000269",
+                                "source": "PubMed",
+                                "id": "19325743"
+                            }
+                        ],
+                        "value": "Binds 1 [2Fe-2S] cluster."
+                    }
+                ]
+            }
+        },
+        {
+            "texts": [
+                {
+                    "evidences": [
+                        {
+                            "evidenceCode": "ECO:0000269",
+                            "source": "PubMed",
+                            "id": "19325743"
+                        }
+                    ],
+                    "value": "The activity is stimulated by tetrachlorohydroquinone (TCHQ) at low concentrations but inhibited at high concentrations (PubMed:19325743). However, inhibition by TCHQ might not happen in vivo because TCHQ is unlikely to accumulate to high concentrations in cells (PubMed:19325743). Is inhibited by pentachlorophenol (PCP) in a concentration-dependent manner, due to competitive binding of PCP to the active site of PcpD (PubMed:19325743)"
+                }
+            ],
+            "commentType": "ACTIVITY REGULATION"
+        },
+        {
+            "commentType": "BIOPHYSICOCHEMICAL PROPERTIES",
+            "kineticParameters": {
+                "michaelisConstants": [
+                    {
+                        "constant": 11.5,
+                        "unit": "uM",
+                        "substrate": "NADH (with 90 uM cytochrome c)",
+                        "evidences": [
+                            {
+                                "evidenceCode": "ECO:0000269",
+                                "source": "PubMed",
+                                "id": "23676275"
+                            }
+                        ]
+                    },
+                    {
+                        "constant": 1.21,
+                        "unit": "mM",
+                        "substrate": "NADPH (with 90 uM cytochrome c)",
+                        "evidences": [
+                            {
+                                "evidenceCode": "ECO:0000269",
+                                "source": "PubMed",
+                                "id": "23676275"
+                            }
+                        ]
+                    },
+                    {
+                        "constant": 17.6,
+                        "unit": "uM",
+                        "substrate": "cytochrome c (with 100 uM NADH)",
+                        "evidences": [
+                            {
+                                "evidenceCode": "ECO:0000269",
+                                "source": "PubMed",
+                                "id": "23676275"
+                            }
+                        ]
+                    },
+                    {
+                        "constant": 38.3,
+                        "unit": "uM",
+                        "substrate": "2,6-dichloroindophenol (DCIP) (with 100 uM NADH)",
+                        "evidences": [
+                            {
+                                "evidenceCode": "ECO:0000269",
+                                "source": "PubMed",
+                                "id": "23676275"
+                            }
+                        ]
+                    }
+                ],
+                "note": {
+                    "texts": [
+                        {
+                            "evidences": [
+                                {
+                                    "evidenceCode": "ECO:0000269",
+                                    "source": "PubMed",
+                                    "id": "23676275"
+                                }
+                            ],
+                            "value": "kcat is 20.1 sec(-1) with NADH as substrate (with 90 uM cytochrome c) (PubMed:23676275). kcat is 3.7 sec(-1) with NADPH as substrate (with 90 uM cytochrome c) (PubMed:23676275). kcat is 9.1 sec(-1) with cytochrome c as substrate (with 100 uM NADH) (PubMed:23676275). kcat is 14.1 sec(-1) with 2,6-dichloroindophenol (DCIP) as substrate (with 100 uM NADH) (PubMed:23676275)."
+                        }
+                    ]
+                }
+            },
+            "phDependence": {
+                "texts": [
+                    {
+                        "evidences": [
+                            {
+                                "evidenceCode": "ECO:0000269",
+                                "source": "PubMed",
+                                "id": "19325743"
+                            }
+                        ],
+                        "value": "Optimum pH is 7.0 (PubMed:19325743). It maintains more than 70% of its optimal activity even at pH 5.0 (PubMed:19325743). PcpD loses its activity quickly in basic solutions, retaining less than 20% of its optimal activity at pH 8.0 (PubMed:19325743)."
+                    }
+                ]
+            }
+        },
+        {
+            "texts": [
+                {
+                    "evidences": [
+                        {
+                            "evidenceCode": "ECO:0000305",
+                            "source": "PubMed",
+                            "id": "12486067"
+                        },
+                        {
+                            "evidenceCode": "ECO:0000305",
+                            "source": "PubMed",
+                            "id": "19325743"
+                        },
+                        {
+                            "evidenceCode": "ECO:0000305",
+                            "source": "PubMed",
+                            "id": "23676275"
+                        }
+                    ],
+                    "value": "Xenobiotic degradation; pentachlorophenol degradation"
+                }
+            ],
+            "commentType": "PATHWAY"
+        },
+        {
+            "texts": [
+                {
+                    "evidences": [
+                        {
+                            "evidenceCode": "ECO:0000269",
+                            "source": "PubMed",
+                            "id": "19325743"
+                        },
+                        {
+                            "evidenceCode": "ECO:0000269",
+                            "source": "PubMed",
+                            "id": "23676275"
+                        }
+                    ],
+                    "value": "Homotrimer"
+                }
+            ],
+            "commentType": "SUBUNIT"
+        },
+        {
+            "texts": [
+                {
+                    "evidences": [
+                        {
+                            "evidenceCode": "ECO:0000269",
+                            "source": "PubMed",
+                            "id": "12486067"
+                        }
+                    ],
+                    "value": "Expression is induced in the presence of pentachlorophenol"
+                }
+            ],
+            "commentType": "INDUCTION"
+        },
+        {
+            "texts": [
+                {
+                    "evidences": [
+                        {
+                            "evidenceCode": "ECO:0000269",
+                            "source": "PubMed",
+                            "id": "12486067"
+                        },
+                        {
+                            "evidenceCode": "ECO:0000269",
+                            "source": "PubMed",
+                            "id": "23676275"
+                        }
+                    ],
+                    "value": "Lack of the gene affects the ability of S.chlorophenolicum to degrade pentachlorophenol (PCP) at high concentrations, but not at low concentrations (PubMed:12486067). It does not affect the ability of the mutant to remove tetrachlorophenol from the medium (PubMed:12486067). Deletion of the gene results in increased sensitivity to phenols that are degraded via a benzoquinone intermediate (PubMed:23676275)"
+                }
+            ],
+            "commentType": "DISRUPTION PHENOTYPE"
+        },
+        {
+            "texts": [
+                {
+                    "evidences": [
+                        {
+                            "evidenceCode": "ECO:0000305"
+                        }
+                    ],
+                    "value": "Belongs to the PDR/VanB family"
+                }
+            ],
+            "commentType": "SIMILARITY"
+        }
+    ],
+    "features": [
+        {
+            "type": "Chain",
+            "location": {
+                "start": {
+                    "value": 1,
+                    "modifier": "EXACT"
+                },
+                "end": {
+                    "value": 324,
+                    "modifier": "EXACT"
+                }
+            },
+            "description": "Tetrachlorobenzoquinone reductase",
+            "featureId": "PRO_0000444444"
+        },
+        {
+            "type": "Domain",
+            "location": {
+                "start": {
+                    "value": 5,
+                    "modifier": "EXACT"
+                },
+                "end": {
+                    "value": 107,
+                    "modifier": "EXACT"
+                }
+            },
+            "description": "FAD-binding FR-type",
+            "evidences": [
+                {
+                    "evidenceCode": "ECO:0000255",
+                    "source": "PROSITE-ProRule",
+                    "id": "PRU00716"
+                }
+            ]
+        },
+        {
+            "type": "Domain",
+            "location": {
+                "start": {
+                    "value": 238,
+                    "modifier": "EXACT"
+                },
+                "end": {
+                    "value": 324,
+                    "modifier": "EXACT"
+                }
+            },
+            "description": "2Fe-2S ferredoxin-type",
+            "evidences": [
+                {
+                    "evidenceCode": "ECO:0000255",
+                    "source": "PROSITE-ProRule",
+                    "id": "PRU00465"
+                }
+            ]
+        },
+        {
+            "type": "Binding site",
+            "location": {
+                "start": {
+                    "value": 273,
+                    "modifier": "EXACT"
+                },
+                "end": {
+                    "value": 273,
+                    "modifier": "EXACT"
+                }
+            },
+            "description": "",
+            "featureCrossReferences": [
+                {
+                    "database": "ChEBI",
+                    "id": "CHEBI:190135"
+                }
+            ],
+            "evidences": [
+                {
+                    "evidenceCode": "ECO:0000255",
+                    "source": "PROSITE-ProRule",
+                    "id": "PRU00465"
+                }
+            ],
+            "ligand": {
+                "name": "[2Fe-2S] cluster",
+                "id": "ChEBI:CHEBI:190135"
+            }
+        },
+        {
+            "type": "Binding site",
+            "location": {
+                "start": {
+                    "value": 278,
+                    "modifier": "EXACT"
+                },
+                "end": {
+                    "value": 278,
+                    "modifier": "EXACT"
+                }
+            },
+            "description": "",
+            "featureCrossReferences": [
+                {
+                    "database": "ChEBI",
+                    "id": "CHEBI:190135"
+                }
+            ],
+            "evidences": [
+                {
+                    "evidenceCode": "ECO:0000255",
+                    "source": "PROSITE-ProRule",
+                    "id": "PRU00465"
+                }
+            ],
+            "ligand": {
+                "name": "[2Fe-2S] cluster",
+                "id": "ChEBI:CHEBI:190135"
+            }
+        },
+        {
+            "type": "Binding site",
+            "location": {
+                "start": {
+                    "value": 281,
+                    "modifier": "EXACT"
+                },
+                "end": {
+                    "value": 281,
+                    "modifier": "EXACT"
+                }
+            },
+            "description": "",
+            "featureCrossReferences": [
+                {
+                    "database": "ChEBI",
+                    "id": "CHEBI:190135"
+                }
+            ],
+            "evidences": [
+                {
+                    "evidenceCode": "ECO:0000255",
+                    "source": "PROSITE-ProRule",
+                    "id": "PRU00465"
+                }
+            ],
+            "ligand": {
+                "name": "[2Fe-2S] cluster",
+                "id": "ChEBI:CHEBI:190135"
+            }
+        },
+        {
+            "type": "Binding site",
+            "location": {
+                "start": {
+                    "value": 311,
+                    "modifier": "EXACT"
+                },
+                "end": {
+                    "value": 311,
+                    "modifier": "EXACT"
+                }
+            },
+            "description": "",
+            "featureCrossReferences": [
+                {
+                    "database": "ChEBI",
+                    "id": "CHEBI:190135"
+                }
+            ],
+            "evidences": [
+                {
+                    "evidenceCode": "ECO:0000255",
+                    "source": "PROSITE-ProRule",
+                    "id": "PRU00465"
+                }
+            ],
+            "ligand": {
+                "name": "[2Fe-2S] cluster",
+                "id": "ChEBI:CHEBI:190135"
+            }
+        }
+    ],
+    "keywords": [
+        {
+            "id": "KW-0001",
+            "category": "Ligand",
+            "name": "2Fe-2S"
+        },
+        {
+            "id": "KW-0058",
+            "category": "Biological process",
+            "name": "Aromatic hydrocarbons catabolism"
+        },
+        {
+            "id": "KW-0285",
+            "category": "Ligand",
+            "name": "Flavoprotein"
+        },
+        {
+            "id": "KW-0288",
+            "category": "Ligand",
+            "name": "FMN"
+        },
+        {
+            "id": "KW-0408",
+            "category": "Ligand",
+            "name": "Iron"
+        },
+        {
+            "id": "KW-0411",
+            "category": "Ligand",
+            "name": "Iron-sulfur"
+        },
+        {
+            "id": "KW-0479",
+            "category": "Ligand",
+            "name": "Metal-binding"
+        },
+        {
+            "id": "KW-0520",
+            "category": "Ligand",
+            "name": "NAD"
+        },
+        {
+            "id": "KW-0560",
+            "category": "Molecular function",
+            "name": "Oxidoreductase"
+        }
+    ],
+    "references": [
+        {
+            "referenceNumber": 1,
+            "citation": {
+                "id": "12169590",
+                "citationType": "journal article",
+                "authors": [
+                    "Cai M.",
+                    "Xun L."
+                ],
+                "citationCrossReferences": [
+                    {
+                        "database": "PubMed",
+                        "id": "12169590"
+                    },
+                    {
+                        "database": "DOI",
+                        "id": "10.1128/jb.184.17.4672-4680.2002"
+                    }
+                ],
+                "title": "Organization and regulation of pentachlorophenol-degrading genes in Sphingobium chlorophenolicum ATCC 39723.",
+                "publicationDate": "2002",
+                "journal": "J. Bacteriol.",
+                "firstPage": "4672",
+                "lastPage": "4680",
+                "volume": "184"
+            },
+            "referencePositions": [
+                "NUCLEOTIDE SEQUENCE [GENOMIC DNA]"
+            ],
+            "referenceComments": [
+                {
+                    "value": "ATCC 39723 / DSM 6824 / L-1",
+                    "type": "STRAIN"
+                }
+            ],
+            "evidences": [
+                {
+                    "evidenceCode": "ECO:0000312",
+                    "source": "EMBL",
+                    "id": "AAA68938.2"
+                }
+            ]
+        },
+        {
+            "referenceNumber": 2,
+            "citation": {
+                "id": "7678243",
+                "citationType": "journal article",
+                "authors": [
+                    "Orser C.S.",
+                    "Lange C.C.",
+                    "Xun L.",
+                    "Zahrt T.C.",
+                    "Schneider B.J."
+                ],
+                "citationCrossReferences": [
+                    {
+                        "database": "PubMed",
+                        "id": "7678243"
+                    },
+                    {
+                        "database": "DOI",
+                        "id": "10.1128/jb.175.2.411-416.1993"
+                    }
+                ],
+                "title": "Cloning, sequence analysis, and expression of the Flavobacterium pentachlorophenol-4-monooxygenase gene in Escherichia coli.",
+                "publicationDate": "1993",
+                "journal": "J. Bacteriol.",
+                "firstPage": "411",
+                "lastPage": "416",
+                "volume": "175"
+            },
+            "referencePositions": [
+                "NUCLEOTIDE SEQUENCE [GENOMIC DNA] OF 1-187"
+            ],
+            "referenceComments": [
+                {
+                    "value": "ATCC 39723 / DSM 6824 / L-1",
+                    "type": "STRAIN"
+                }
+            ],
+            "evidences": [
+                {
+                    "evidenceCode": "ECO:0000312",
+                    "source": "EMBL",
+                    "id": "AAA68938.2"
+                }
+            ]
+        },
+        {
+            "referenceNumber": 3,
+            "citation": {
+                "id": "12486067",
+                "citationType": "journal article",
+                "authors": [
+                    "Dai M.",
+                    "Rogers J.B.",
+                    "Warner J.R.",
+                    "Copley S.D."
+                ],
+                "citationCrossReferences": [
+                    {
+                        "database": "PubMed",
+                        "id": "12486067"
+                    },
+                    {
+                        "database": "DOI",
+                        "id": "10.1128/jb.185.1.302-310.2003"
+                    }
+                ],
+                "title": "A previously unrecognized step in pentachlorophenol degradation in Sphingobium chlorophenolicum is catalyzed by tetrachlorobenzoquinone reductase (PcpD).",
+                "publicationDate": "2003",
+                "journal": "J. Bacteriol.",
+                "firstPage": "302",
+                "lastPage": "310",
+                "volume": "185"
+            },
+            "referencePositions": [
+                "FUNCTION",
+                "INDUCTION",
+                "DISRUPTION PHENOTYPE"
+            ],
+            "referenceComments": [
+                {
+                    "value": "ATCC 39723 / DSM 6824 / L-1",
+                    "type": "STRAIN"
+                }
+            ]
+        },
+        {
+            "referenceNumber": 4,
+            "citation": {
+                "id": "19325743",
+                "citationType": "journal article",
+                "authors": [
+                    "Chen L.",
+                    "Yang J."
+                ],
+                "citationCrossReferences": [
+                    {
+                        "database": "PubMed",
+                        "id": "19325743"
+                    },
+                    {
+                        "database": "DOI",
+                        "id": "10.3390/ijms9030198"
+                    }
+                ],
+                "title": "Biochemical characterization of the tetrachlorobenzoquinone reductase involved in the biodegradation of pentachlorophenol.",
+                "publicationDate": "2008",
+                "journal": "Int. J. Mol. Sci.",
+                "firstPage": "198",
+                "lastPage": "212",
+                "volume": "9"
+            },
+            "referencePositions": [
+                "FUNCTION",
+                "CATALYTIC ACTIVITY",
+                "BIOPHYSICOCHEMICAL PROPERTIES",
+                "COFACTOR",
+                "PATHWAY",
+                "SUBUNIT",
+                "ACTIVITY REGULATION"
+            ],
+            "referenceComments": [
+                {
+                    "value": "ATCC 39723 / DSM 6824 / L-1",
+                    "type": "STRAIN"
+                }
+            ]
+        },
+        {
+            "referenceNumber": 5,
+            "citation": {
+                "id": "23676275",
+                "citationType": "journal article",
+                "authors": [
+                    "Yadid I.",
+                    "Rudolph J.",
+                    "Hlouchova K.",
+                    "Copley S.D."
+                ],
+                "citationCrossReferences": [
+                    {
+                        "database": "PubMed",
+                        "id": "23676275"
+                    },
+                    {
+                        "database": "DOI",
+                        "id": "10.1073/pnas.1214052110"
+                    }
+                ],
+                "title": "Sequestration of a highly reactive intermediate in an evolving pathway for degradation of pentachlorophenol.",
+                "publicationDate": "2013",
+                "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+                "firstPage": "E2182",
+                "lastPage": "E2190",
+                "volume": "110"
+            },
+            "referencePositions": [
+                "FUNCTION",
+                "CATALYTIC ACTIVITY",
+                "BIOPHYSICOCHEMICAL PROPERTIES",
+                "COFACTOR",
+                "PATHWAY",
+                "SUBUNIT",
+                "DISRUPTION PHENOTYPE",
+                "SUBSTRATE SPECIFICITY"
+            ],
+            "referenceComments": [
+                {
+                    "value": "ATCC 39723 / DSM 6824 / L-1",
+                    "type": "STRAIN"
+                },
+                {
+                    "value": "RA2",
+                    "type": "STRAIN"
+                }
+            ]
+        }
+    ],
+    "uniProtKBCrossReferences": [
+        {
+            "database": "EMBL",
+            "id": "U12290",
+            "properties": [
+                {
+                    "key": "ProteinId",
+                    "value": "AAA68938.2"
+                },
+                {
+                    "key": "Status",
+                    "value": "-"
+                },
+                {
+                    "key": "MoleculeType",
+                    "value": "Genomic_DNA"
+                }
+            ]
+        },
+        {
+            "database": "AlphaFoldDB",
+            "id": "Q47914",
+            "properties": [
+                {
+                    "key": "Description",
+                    "value": "-"
+                }
+            ]
+        },
+        {
+            "database": "SMR",
+            "id": "Q47914",
+            "properties": [
+                {
+                    "key": "Description",
+                    "value": "-"
+                }
+            ]
+        },
+        {
+            "database": "BRENDA",
+            "id": "1.1.1.404",
+            "properties": [
+                {
+                    "key": "OrganismId",
+                    "value": "7700"
+                }
+            ]
+        },
+        {
+            "database": "UniPathway",
+            "id": "UPA00691",
+            "properties": [
+                {
+                    "key": "RectionId",
+                    "value": "-"
+                }
+            ]
+        },
+        {
+            "database": "GO",
+            "id": "GO:0051537",
+            "properties": [
+                {
+                    "key": "GoTerm",
+                    "value": "F:2 iron, 2 sulfur cluster binding"
+                },
+                {
+                    "key": "GoEvidenceType",
+                    "value": "IEA:InterPro"
+                }
+            ]
+        },
+        {
+            "database": "GO",
+            "id": "GO:0016491",
+            "properties": [
+                {
+                    "key": "GoTerm",
+                    "value": "F:oxidoreductase activity"
+                },
+                {
+                    "key": "GoEvidenceType",
+                    "value": "IEA:InterPro"
+                }
+            ]
+        },
+        {
+            "database": "GO",
+            "id": "GO:0019338",
+            "properties": [
+                {
+                    "key": "GoTerm",
+                    "value": "P:pentachlorophenol catabolic process"
+                },
+                {
+                    "key": "GoEvidenceType",
+                    "value": "IEA:UniProtKB-UniPathway"
+                }
+            ]
+        },
+        {
+            "database": "CDD",
+            "id": "cd00207",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "fer2"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "CDD",
+            "id": "cd06185",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "PDR_like"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "Gene3D",
+            "id": "3.10.20.30",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "-"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "Gene3D",
+            "id": "3.40.50.80",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "Nucleotide-binding domain of ferredoxin-NADP reductase (FNR) module"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "Gene3D",
+            "id": "2.40.30.10",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "Translation factors"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "InterPro",
+            "id": "IPR036010",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "2Fe-2S_ferredoxin-like_sf"
+                }
+            ]
+        },
+        {
+            "database": "InterPro",
+            "id": "IPR001041",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "2Fe-2S_ferredoxin-type"
+                }
+            ]
+        },
+        {
+            "database": "InterPro",
+            "id": "IPR006058",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "2Fe2S_fd_BS"
+                }
+            ]
+        },
+        {
+            "database": "InterPro",
+            "id": "IPR012675",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "Beta-grasp_dom_sf"
+                }
+            ]
+        },
+        {
+            "database": "InterPro",
+            "id": "IPR017927",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "FAD-bd_FR_type"
+                }
+            ]
+        },
+        {
+            "database": "InterPro",
+            "id": "IPR039261",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "FNR_nucleotide-bd"
+                }
+            ]
+        },
+        {
+            "database": "InterPro",
+            "id": "IPR050415",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "MRET"
+                }
+            ]
+        },
+        {
+            "database": "InterPro",
+            "id": "IPR001433",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "OxRdtase_FAD/NAD-bd"
+                }
+            ]
+        },
+        {
+            "database": "InterPro",
+            "id": "IPR017938",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "Riboflavin_synthase-like_b-brl"
+                }
+            ]
+        },
+        {
+            "database": "PANTHER",
+            "id": "PTHR47354:SF1",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "CARNITINE MONOOXYGENASE REDUCTASE SUBUNIT"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "PANTHER",
+            "id": "PTHR47354",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "NADH OXIDOREDUCTASE HCR"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "Pfam",
+            "id": "PF00111",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "Fer2"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "Pfam",
+            "id": "PF00175",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "NAD_binding_1"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "PRINTS",
+            "id": "PR00409",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "PHDIOXRDTASE"
+                }
+            ]
+        },
+        {
+            "database": "SUPFAM",
+            "id": "SSF54292",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "2Fe-2S ferredoxin-like"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "SUPFAM",
+            "id": "SSF52343",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "Ferredoxin reductase-like, C-terminal NADP-linked domain"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "SUPFAM",
+            "id": "SSF63380",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "Riboflavin synthase domain-like"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "PROSITE",
+            "id": "PS00197",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "2FE2S_FER_1"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "PROSITE",
+            "id": "PS51085",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "2FE2S_FER_2"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "database": "PROSITE",
+            "id": "PS51384",
+            "properties": [
+                {
+                    "key": "EntryName",
+                    "value": "FAD_FR"
+                },
+                {
+                    "key": "MatchStatus",
+                    "value": "1"
+                }
+            ]
+        }
+    ],
+    "sequence": {
+        "value": "MTNPVSTIDMTVTQITRVAKDINSYELRPEPGVILPEFTAGAHIGVSLPNGIQRSYSLVNPQGERDRYVITVNLDRNSRGGSRYLHEQLRVGQRLSIVPPANNFALVETAPHSVLFAGGIGITPIWSMIQRLRELGSTWELHYACRGKDFVAYRQELEQAAAEAGARFHLHLDEEADGKFLDLAGPVAQAGQDSIFYCCGPEAMLQAYKAATADLPSERVRFEHFGAALTGEPADDVFTVVLARRSGQEFTVEPGMTILETLLQNGISRNYSCTQGVCGTCETKVLEGEPDHRDWVLSDEKKASNSTMLICCSLSKSPRLVLDI",
+        "length": 324,
+        "molWeight": 35598,
+        "crc64": "1FADB899AECC90AE",
+        "md5": "D41A9B09EFA4CFE89553733C0E58842B"
+    },
+    "extraAttributes": {
+        "countByCommentType": {
+            "FUNCTION": 1,
+            "CATALYTIC ACTIVITY": 1,
+            "COFACTOR": 2,
+            "ACTIVITY REGULATION": 1,
+            "BIOPHYSICOCHEMICAL PROPERTIES": 1,
+            "PATHWAY": 1,
+            "SUBUNIT": 1,
+            "INDUCTION": 1,
+            "DISRUPTION PHENOTYPE": 1,
+            "SIMILARITY": 1
+        },
+        "countByFeatureType": {
+            "Chain": 1,
+            "Domain": 2,
+            "Binding site": 4
+        },
+        "uniParcId": "UPI00000B98D5"
+    }
+}
