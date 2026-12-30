@@ -1,0 +1,54 @@
+LOCUS       QB517893                1414 bp    DNA     linear   BCT 20-DEC-2026
+DEFINITION  Ectopseudomonas oleovorans strain CA79A2T2R2 16S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   QB517893
+VERSION     QB517893.1
+KEYWORDS    .
+SOURCE      Ectopseudomonas oleovorans
+  ORGANISM  Ectopseudomonas oleovorans
+            Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria;
+            Pseudomonadales; Pseudomonadaceae; Ectopseudomonas.
+REFERENCE   1  (bases 1 to 1414)
+  AUTHORS   Amato,M., Ventorino,V., Magaraci,G. and Pepe,O.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (15-DEC-2026) Agricultural Sciences, University of Naples
+            Federico II, Piazza Carlo di Borbone I, Portici, Napoli 80055, Italy
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1414
+                     /organism="Ectopseudomonas oleovorans"
+                     /mol_type="genomic DNA"
+                     /strain="CA79A2T2R2"
+                     /db_xref="taxon:301"
+                     /geo_loc_name="Italy: Portici, Campania"
+                     /collection_date="Mar-2024"
+     rRNA            <1..>1414
+                     /product="16S ribosomal RNA"
+ORIGIN
+        1 gtcgagcgga tgagaggagc attgctcctt gatttagcgg cggacgggtg agtaatgcct
+       61 aggaatctgc ccggtagtgg gggataacgt tccgaaagga acgctaatac cgcatacgtc
+      121 ctacgggaga aagcagggga ccttcgggcc ttgcgctatc ggatgagcct aggtcggatt
+      181 agctagttgg tgaggtaaag gctcaccaag gcgacgatcc gtaactggtc tgagaggatg
+      241 atcagtcaca ctggaactga gacacggtcc agactcctac gggaggcagc agtggggaat
+      301 attggacaat gggcgaaagc ctgatccagc catgccgcgt gtgtgaagaa ggtcttcgga
+      361 ttgtaaagca ctttaagttg ggaggaaggg cagtaagtta ataccttgct gttttgacgt
+      421 taccgacaga ataagcaccg gctaacttcg tgccagcagc cgcggtaata cgaagggtgc
+      481 aagcgttaat cggaattact gggcgtaaaa agcgcgcgta ggtggttcgt taagttggat
+      541 gtgaaagccc cgggctcaac ctgggaactg catccaaaac tggcgagcta gagtacggta
+      601 gagggtggtg gaatttcctg tgtagcggtg aaatgcgtag atataggaag gaacaccagt
+      661 ggcgaaggcg accacctgga ctgatactga cactgaggtg cgaaagcgtg gggagcaaac
+      721 aggattagat accctggtag tccacgccgt aaacgatgtc aactagccgt tggaatcctt
+      781 gagattttag tggcgcagct aacgcattaa gttgaccgcc tggggagtac ggccgcaagg
+      841 ttaaaactca aatgaattga cgggggcccg cacaagcggt ggagcatgtg gtttaattcg
+      901 aagcaacgcg aagaacctta cctggccttg acatgctgag aactttccag agatggattg
+      961 gtgccttcgg gaactcagac acaggtgctg catggctgtc gtcagctcgt gtcgtgagat
+     1021 gttgggttaa gtcccgtaac gagcgcaacc cttgtcctta gttaccagca cgttatggtg
+     1081 ggcactctaa ggagactgcc ggtgacaaac cggaggaagg tggggatgac gtcaagtcat
+     1141 catggccctt acggccaggg ctacacacgt gctacaatgg tcggtacaaa gggttgccag
+     1201 ccgcgagggg agctaatccc ataaacgatc gtagtccgga tcgcagtctg caactcgact
+     1261 gcgtgaagtc ggaatcgcta gtaatcgtga atcagaatgt cacggtgaat acgttcccgg
+     1321 gccttgtaca caccgcccgt cacaccatgg gagtgggttg ctccagaagt agctagtcta
+     1381 accttcgggg ggacggttac cacggagtga ttca
+//

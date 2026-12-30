@@ -1,4 +1,4 @@
 ﻿tipo de contacto,posições,conservação_média,estritamente_conservadas
-contacto idêntico à 2PIA,21,0.616,4
-contacto não idêntico à 2PIA,15,0.574,3
-outro (inclui sítios só da UniProt),281,0.534,32
+contacto idêntico à 2PIA,21,1.0,21
+contacto não idêntico à 2PIA,15,0.975,13
+outro (inclui sítios só da UniProt),288,0.864,154

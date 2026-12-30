@@ -1,0 +1,60 @@
+LOCUS       NR_179488               1342 bp    rRNA    linear   BCT 29-NOV-2022
+DEFINITION  Bradyrhizobium altum strain Pear77 16S ribosomal RNA, partial
+            sequence.
+ACCESSION   NR_179488
+VERSION     NR_179488.1
+DBLINK      Project: 33175
+            BioProject: PRJNA33175
+KEYWORDS    RefSeq.
+SOURCE      Bradyrhizobium altum
+  ORGANISM  Bradyrhizobium altum
+            Bacteria; Pseudomonadati; Pseudomonadota; Alphaproteobacteria;
+            Hyphomicrobiales; Nitrobacteraceae; Bradyrhizobium.
+REFERENCE   1  (bases 1 to 1342)
+  CONSRTM   NCBI RefSeq Targeted Loci Project
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-OCT-2022) National Center for Biotechnology
+            Information, Nih, Bethesda, MD 20894, USA
+REFERENCE   2
+  AUTHORS   Avontuur,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-AUG-2020) Department of Biochemistry, Genetics and
+            Microbiology, Cnr of Roper and Lunnon road, Hatfield, South Africa
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence is identical to LR877298.1:1-1342.
+FEATURES             Location/Qualifiers
+     source          1..1342
+                     /organism="Bradyrhizobium altum"
+                     /mol_type="rRNA"
+                     /strain="Pear77"
+                     /isolation_source="Root nodules of Pearsonia obovata"
+                     /type_material="type strain of Bradyrhizobium altum"
+                     /db_xref="taxon:1571202"
+                     /geo_loc_name="South Africa: Mpumalanga Province"
+     rRNA            <1..>1342
+                     /product="16S ribosomal RNA"
+ORIGIN
+        1 gcagtcgagc gggcatagca atatgtcagc ggcagacggg tgagtaacgc gtgggaacgt
+       61 accttttggt tcggaacaac acagggaaac ttgtgctaat accggataag cccttacggg
+      121 gaaagattta tcgccgaaag atcggcccgc gtctgattag ctagttggtg aggtaatggc
+      181 tcaccaaggc gacgatcagt agctggtctg agaggatgat cagccacatt gggactgaga
+      241 cacggcccaa actcctacgg gaggcagcag tggggaatat tggacaatgg gcgcaagcct
+      301 gatccagcca tgccgcgtga gtgatgaagg ccctagggtt gtaaagctct tttgtgcggg
+      361 aagataatga cggtaccgca agaataagcc ccggctaact tcgtgccagc agccgcggta
+      421 atacgaaggg ggctagcgtt gctcggaatc actgggcgta aagggtgcgt aggcgggtct
+      481 ttaagtcagg ggtgaaatcc tggagctcaa ctccagaact gcctttgata ctgaagatct
+      541 tgagttcggg agaggtgagt ggaactgcga gtgtagaggt gaaattcgta gatattcgca
+      601 agaacaccag tggcgaaggc ggctcactgg cccgatactg acgctgaggc acgaaagcgt
+      661 ggggagcaaa caggattaga taccctggta gtccacgccg taaacgatga atgccagccg
+      721 ttagtgggtt tactcactag tggcgcagct aacgctttaa gcattccgcc tggggagtac
+      781 ggtcgcaaga ttaaaactca aaggaattga cgggggcccg cacaagcggt ggagcatgtg
+      841 gtttaattcg acgcaacgcg cagaacctta ccagcccttg acatcccggt cgcggactcc
+      901 agagacggag ttcttcagtt cggctggacc ggagacaggt gctgcatggc tgtcgtcagc
+      961 tcgtgtcgtg agatgttggg ttaagtcccg caacgagcgc aacccccgtc cttagttgct
+     1021 accatttagt tgagcactct aaggagactg ccggtgataa gccgcgagga aggtggggat
+     1081 gacgtcaagt cctcatggcc cttacgggct gggctacaca cgtgctacaa tggcggtgac
+     1141 aatgggatgc taaggggcga cccttcgcaa atctcaaaaa gccgtctcag ttcggattgg
+     1201 gctctgcaac tcgagcccat gaagttggaa tcgctagtaa tcgtggatca gcacgccacg
+     1261 gtgaatacgt tcccgggcct tgtacacacc gcccgtccct ccttggagtt ggttttacct
+     1321 gaagacggtg cgctaacccg ca
+//

@@ -1,4 +1,4 @@
 ﻿categoria,posições,conservação_média,estritamente_conservadas,variáveis,% variáveis
-distante (>5 Å),230,0.517,27,203,88.3
-resíduo de referência,16,0.632,4,12,75.0
-vizinho (<=5 Å),71,0.599,8,63,88.7
+distante (>5 Å),237,0.858,123,114,48.1
+resíduo de referência,16,1.0,16,0,0.0
+vizinho (<=5 Å),71,0.915,49,22,31.0

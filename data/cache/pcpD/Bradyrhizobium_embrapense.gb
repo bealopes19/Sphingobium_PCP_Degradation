@@ -1,0 +1,67 @@
+LOCUS       LC460915                1406 bp    DNA     linear   BCT 29-SEP-2020
+DEFINITION  Bradyrhizobium embrapense TrV2B gene for 16S ribosomal RNA, partial
+            sequence.
+ACCESSION   LC460915
+VERSION     LC460915.1
+KEYWORDS    .
+SOURCE      Bradyrhizobium embrapense
+  ORGANISM  Bradyrhizobium embrapense
+            Bacteria; Pseudomonadati; Pseudomonadota; Alphaproteobacteria;
+            Hyphomicrobiales; Nitrobacteraceae; Bradyrhizobium.
+REFERENCE   1
+  AUTHORS   Artigas,R.M.D., Espana,M., Lewandowska,S., Yuan,K., Okazaki,S.,
+            Ohkama-Ohtsu,N. and Yokoyama,T.
+  TITLE     Phylogenetic analysis of symbiotic bacteria associated with two
+            Vigna species under different agro-ecological conditions in
+            Venezuela
+  JOURNAL   Microbes Environ. 35, 1-13 (2020)
+  REMARK    DOI:10.1264/jsme2.ME19120
+REFERENCE   2  (bases 1 to 1406)
+  AUTHORS   Artigas,R.M.D., Yokoyama,T. and Ohkama-Ohtsu,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-JAN-2019) Contact:Maria Daniela Artigas Ramirez
+            Institute of Global Innovation Research, Plant Production;
+            Harumi-cho 3-5-8, Fuchu, Tokyo 183-8509, Japan URL
+            :https://www.tuat-global.jp/english/
+FEATURES             Location/Qualifiers
+     source          1..1406
+                     /organism="Bradyrhizobium embrapense"
+                     /mol_type="genomic DNA"
+                     /strain="TrV2B"
+                     /isolation_source="root nodules"
+                     /host="Vigna unguiculata 'Tuy'"
+                     /db_xref="taxon:630921"
+                     /geo_loc_name="Venezuela:Trujillo State"
+                     /collection_date="2017-12-01"
+                     /collected_by="Maria Daniela Artigas Ramirez"
+                     /PCR_primers="fwd_name: 16s rRNAF, fwd_seq:
+                     agtttgatcctggctc, rev_name: 16s rRNAR, rev_seq:
+                     aaggaggctgatccagc"
+     rRNA            <1..>1406
+                     /product="16S ribosomal RNA"
+ORIGIN
+        1 agcgaacgct ggcggcaggc ttaacacatg caagtcgagc gggcatagca atatgtcagc
+       61 ggcagacggg tgagtaacgc gtgggaacgt accttttggt tcggaacaac tgagggaaac
+      121 ttcagctaat accggataag cccttacggg gaaagattta tcgccgaaag atcggcccgc
+      181 gtctgattag ctagttggtg aggtaatggc tcaccaaggc gacgatcagt agctggtctg
+      241 agaggatgat cagccacatt gggactgaga cacggcccaa actcctacgg gaggcagcag
+      301 tggggaatat tggacaatgg gcgcaagcct gatccagcca tgccgcgtga gtgatgaagg
+      361 ccctagggtt gtaaagctct tttgtgcggg aagataatga cggtaccgca agaataagcc
+      421 ccggctaact tcgtgccagc agccgcggta atacgaaggg ggctagcgtt gctcggaatc
+      481 actgggcgta aagggtgcgt aggcgggtct ttaagtcagg ggtgaaatcc tggagctcaa
+      541 ctccagaact gcctttgata ctgaagatct tgagttcggg agaggtgagt ggaactgcga
+      601 gtgtagaggt gaaattcgta gatattcgca agaacaccag tggcgaaggc ggctcactgg
+      661 cccgatactg acgctgaggc acgaaagcgt ggggagcaaa caggattaga taccctggta
+      721 gtccacgccg taaacgatga atgccagccg ttagtgggtt tactcactag tggcgcagct
+      781 aacgctttaa gcattccgcc tggggagtac ggtcgcaaga ttaaaactca aaggaattga
+      841 cgggggcccg cacaagcggg ggagcatgtg gtttaattcg acgcaacgcg cagaacctta
+      901 ccagcccttg acatcccggt cgcggactcc agagacggag ttcttcagtt cggctggacc
+      961 ggagacaggt gctgcatggc tgtcgtcaac cagtgtggac agacgttggt ataagtccgg
+     1021 caacgagcgc aagagccgtc tgttcaagca accattaaca tgagcactct aaggagacgg
+     1081 ccgacgataa gtcgcgagga aggtgtggat gtagtcattt cttcatgttc catacgacct
+     1141 gcagtacaca tgagatgtag tcatggtgac aggcgcctgc taagcggcga tccttagcga
+     1201 atctcaaaaa gccgtgtcat ttaggaggag gctcttcaac tcgagctcgg gaacttggat
+     1261 tggctagtaa tagtggatca ccaagtcacg gtgattacgt tccccgacca tctacacact
+     1321 gcccgtcaca tcatgggagt cggtcacacg ggaagagtct gacttcccga aaagggggca
+     1381 gccggccacg gtagggtcag cgactg
+//

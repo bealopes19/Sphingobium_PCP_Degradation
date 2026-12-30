@@ -1,13 +1,13 @@
 ﻿definição,pLDDT mínimo,categoria,posições,conservação_média,estritamente_conservadas,variáveis,% variáveis
-A (principal): contactos 2PIA + UniProt,0,sítio funcional,36,0.599,7,29,80.6
-A (principal): contactos 2PIA + UniProt,0,vizinho do sítio (<=5 Å),73,0.579,8,65,89.0
-A (principal): contactos 2PIA + UniProt,0,distante do sítio (>5 Å),208,0.518,24,184,88.5
-B: contactos idênticos à 2PIA + UniProt,0,sítio funcional,21,0.616,4,17,81.0
-B: contactos idênticos à 2PIA + UniProt,0,vizinho do sítio (<=5 Å),71,0.572,8,63,88.7
-B: contactos idênticos à 2PIA + UniProt,0,distante do sítio (>5 Å),225,0.524,27,198,88.0
-C: quatro Cys + resíduos conservados do bolso,0,sítio funcional,16,0.632,4,12,75.0
-C: quatro Cys + resíduos conservados do bolso,0,vizinho do sítio (<=5 Å),71,0.599,8,63,88.7
-C: quatro Cys + resíduos conservados do bolso,0,distante do sítio (>5 Å),230,0.517,27,203,88.3
-A (principal): contactos 2PIA + UniProt,70,sítio funcional,35,0.613,7,28,80.0
-A (principal): contactos 2PIA + UniProt,70,vizinho do sítio (<=5 Å),69,0.597,8,61,88.4
-A (principal): contactos 2PIA + UniProt,70,distante do sítio (>5 Å),198,0.526,24,174,87.9
+A (principal): contactos 2PIA + UniProt,0,sítio funcional,36,0.99,34,2,5.6
+A (principal): contactos 2PIA + UniProt,0,vizinho do sítio (<=5 Å),73,0.866,42,31,42.5
+A (principal): contactos 2PIA + UniProt,0,distante do sítio (>5 Å),215,0.863,112,103,47.9
+B: contactos idênticos à 2PIA + UniProt,0,sítio funcional,21,1.0,21,0,0.0
+B: contactos idênticos à 2PIA + UniProt,0,vizinho do sítio (<=5 Å),71,0.914,48,23,32.4
+B: contactos idênticos à 2PIA + UniProt,0,distante do sítio (>5 Å),232,0.856,119,113,48.7
+C: quatro Cys + resíduos conservados do bolso,0,sítio funcional,16,1.0,16,0,0.0
+C: quatro Cys + resíduos conservados do bolso,0,vizinho do sítio (<=5 Å),71,0.915,49,22,31.0
+C: quatro Cys + resíduos conservados do bolso,0,distante do sítio (>5 Å),237,0.858,123,114,48.1
+A (principal): contactos 2PIA + UniProt,70,sítio funcional,35,0.989,33,2,5.7
+A (principal): contactos 2PIA + UniProt,70,vizinho do sítio (<=5 Å),69,0.877,41,28,40.6
+A (principal): contactos 2PIA + UniProt,70,distante do sítio (>5 Å),205,0.873,111,94,45.9

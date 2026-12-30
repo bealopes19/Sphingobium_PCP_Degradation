@@ -1,0 +1,55 @@
+LOCUS       EF540877                1409 bp    DNA     linear   BCT 04-SEP-2007
+DEFINITION  Alcaligenes sp. NyZ215 16S ribosomal RNA gene, partial sequence.
+ACCESSION   EF540877
+VERSION     EF540877.1
+KEYWORDS    .
+SOURCE      Alcaligenes sp. NyZ215
+  ORGANISM  Alcaligenes sp. NyZ215
+            Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria;
+            Burkholderiales; Alcaligenaceae; Alcaligenes.
+REFERENCE   1  (bases 1 to 1409)
+  AUTHORS   Xiao,Y., Zhang,J.J., Liu,H. and Zhou,N.Y.
+  TITLE     Molecular characterization of a novel ortho-nitrophenol catabolic
+            gene cluster in Alcaligenes sp. strain NyZ215
+  JOURNAL   J. Bacteriol. 189 (18), 6587-6593 (2007)
+   PUBMED   17616586
+REFERENCE   2  (bases 1 to 1409)
+  AUTHORS   Xiao,Y., Zhang,J.J., Liu,H. and Zhou,N.Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-APR-2007) Environmental Microbiology Group, Wuhan
+            Institute of Virology, Chinese Academy of Sciences, 44 Xiaohongshan,
+            Wuhan, Hubei 430071, China
+FEATURES             Location/Qualifiers
+     source          1..1409
+                     /organism="Alcaligenes sp. NyZ215"
+                     /mol_type="genomic DNA"
+                     /strain="NyZ215"
+                     /db_xref="taxon:441452"
+     rRNA            <1..>1409
+                     /product="16S ribosomal RNA"
+ORIGIN
+        1 tgcaagtcga acggcagcac ggacttcggt ctggtggcga gtggcgaacg ggtgagtaat
+       61 gtatcggaac gtgcccagta gcgggggata actacgcgaa agcgtagcta ataccgcata
+      121 cgccctacgg gggaaagcag gggatcgcaa gaccttgcac tattggagcg gccgatatcg
+      181 gattagctag ttggtggggt aacggctcac caaggcgacg atccgtagct ggtttgagag
+      241 gacgaccagc cacactggga ctgagacacg gcccagactc ctacgggagg cagcagtggg
+      301 gaattttgga caatggggga aaccctgatc cagccatccc gcgtgtgcga tgaaggcctt
+      361 cgggttgtaa agcacttttg gcaggaaaga aacgtcgcgg gttaataccc cgcggaactg
+      421 acggtacctg cagaataagc accggctaac tacgtgccag cagccgcggt aatacgtagg
+      481 gtgcaagcgt taatcggaat tactgggcgt aaagcgtgcg caggcggttc ggaaagaaag
+      541 atgtgaaatc ccagagctta actttggaac tgcattttta actaccgggc tagagtgtgt
+      601 cagagggagg tggaattccg cgtgtagcag tgaaatgcgt agatatgcgg aggaacaccg
+      661 atggcgaagg cagcctcctg ggataacact gacgctcatg cacgaaagcg tggggagcaa
+      721 acaggattag ataccctggt agtccacgcc ctaaacgatg tcaactagct gttggggcct
+      781 tcgggccttg gtagcgcagc taacgcgtga agttgaccgc ctggggagta cggtcgcaag
+      841 attaaaactc aaaggaattg acggggaccc gcacaagcgg tggatgatgt ggattaattc
+      901 gatgcaacgc gaaaaacctt acctaccctt gacatgtctg gaatcctgaa gagatttagg
+      961 agtgctcgca agagaaccgg aacacaggtg ctgcatggct gtcgtcagct cgtgtcgtga
+     1021 gatgttgggt taagtcccgc aacgagcgca acccttgtca ttagttgcta cgaaagggca
+     1081 ctctaatgag actgccggtg acaaaccgga ggaaggtggg gatgacgtca agtcctcatg
+     1141 gcccttatgg gtagggcttc acacgtcata caatggtcgg gacagagggt cgccaacccg
+     1201 cgagggggag ccaatcccag aaacccgatc gtagtccgga tcgcagtctg caactcgact
+     1261 gcgtgaagtc ggaatcgcta gtaatcgcgg atcagcatgt cgcggtgaat acgttcccgg
+     1321 gtcttgtaca caccgcccgt cacaccatgg gagtgggttt taccagaagt agttagccta
+     1381 accgcaagga gggcgattac cacggtagg
+//

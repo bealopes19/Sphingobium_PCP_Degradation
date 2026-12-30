@@ -1,0 +1,61 @@
+LOCUS       QB531056                1520 bp    DNA     linear   BCT 21-DEC-2026
+DEFINITION  Pseudomonas putida strain EF30-2 16S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   QB531056
+VERSION     QB531056.1
+KEYWORDS    .
+SOURCE      Pseudomonas putida
+  ORGANISM  Pseudomonas putida
+            Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria;
+            Pseudomonadales; Pseudomonadaceae; Pseudomonas.
+REFERENCE   1  (bases 1 to 1520)
+  AUTHORS   Kumar,D. and Sharma,D.R.
+  TITLE     Molecular identification of Pseudomonas species associated with
+            Eisenia fetida
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1520)
+  AUTHORS   Kumar,D. and Sharma,D.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-DEC-2026) School of Applied Science, Suresh Gyan Vihar
+            University, Chaudhary Syonath Marg, Jaipur, Rajasthan 303905, India
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1520
+                     /organism="Pseudomonas putida"
+                     /mol_type="genomic DNA"
+                     /strain="EF30-2"
+                     /db_xref="taxon:303"
+                     /geo_loc_name="India: Jaipur, Rajasthan"
+                     /collection_date="12-Sep-2026"
+     rRNA            <1..>1520
+                     /product="16S ribosomal RNA"
+ORIGIN
+        1 tgatcctggc tcagattgaa cgctggcggc aggcctaaca catgcaagtc gagcggatga
+       61 gaagagcttg ctcttcgatt cagcggcgga cgggtgagta atgcctagga atctgcctgg
+      121 tagtggggga caacgtttcg aaaggaacgc taataccgca tacgtcctac gggagaaagc
+      181 gggggacctt cgggccttgc gctatcagat gagcctaggt cggattagct agttggtgag
+      241 gtaatggctc accaaggcga cgatccgtaa ctggtctgag aggatgatca gtcacactgg
+      301 aactgagaca cggtccagac tcctacggga ggcagcagtg gggaatattg gacaatgggc
+      361 gaaagcctga tccagccatg ccgcgtgtgt taagaaggtc ttcggattgt aaagcacttt
+      421 aagttgggag gaagggcatt aacctaatac gttagtgttt tcacgttacc gacagaataa
+      481 gcaccggcta actctgtgcc agcagccgcg gtaatacaga gggtgcaagc gttaatcgga
+      541 attactgggc gtaaagcgcg cgtgggtggt ttgttaagtt ggatgtgaaa gccccgggct
+      601 caacctggga actgcatcca aaactggcaa gctagagtac ggtagagggt ggtggaattt
+      661 cctgtgtagc ggtgaaatgc gtagatatag gaaggaacac cagtggcgaa agcgaccacc
+      721 tggactgata ctgacactga ggtgcgaaag cgtggggagc aaacaggatt agataccctg
+      781 gtagtccacg ccgtaaacga tgtcaactag ccgttggaat ccttgagatt ttagtggcgc
+      841 agctaacgca ttaagttgac cgcctgggga gtacggccgc aaggttaaaa ctcaaatgaa
+      901 ttgacggggg cccgcacaag cggtggagca tgtggtttaa ttcgaagcaa cgcgaagaac
+      961 cttaccaggc cttgacatgc agagaacttt ccagagatgg attggtgcct tcgggaactc
+     1021 tgacacaggt gctgcatggc tgtcgtcagc tcgtgtcgtg agatgttggg ttaagtcccg
+     1081 taacgagcgc aacccttgtc cttagttacc agcacgtaat ggtgggcact ctaaggagac
+     1141 tgccggtgac aaaccggagg aaggtgggga tgacgtcaag tcatcatggc ccttacggcc
+     1201 tgggctacac acgtgctaca atggtcggta cagagggttg ccaagccgcg aggtggagct
+     1261 aatctcacaa aaccgaacgt agtccggatc gcagtctgca actcgactgc gtgaagtcgg
+     1321 aatcgctagt aatcgcgaat cagaatgtcg cggtgaatac gttcccgggc cttgtacaca
+     1381 ccgcccgtca caccatggga gtgggttgca ccagaagtag ctagtctaac cttcgggagg
+     1441 acggttacca cggtgtgatt catgactggg gtgaagtcgt aacaaggtag ccgtagggga
+     1501 acctgcggct ggatcacctc
+//

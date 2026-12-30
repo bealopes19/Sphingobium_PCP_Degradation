@@ -1,4 +1,4 @@
 ﻿categoria,posições,conservação_média,estritamente_conservadas,variáveis,% variáveis
-sítio funcional,36,0.599,7,29,80.6
-vizinho do sítio (<=5 Å),71,0.59,8,63,88.7
-distante do sítio (>5 Å),201,0.525,24,177,88.1
+sítio funcional,36,0.99,34,2,5.6
+vizinho do sítio (<=5 Å),71,0.864,41,30,42.3
+distante do sítio (>5 Å),208,0.871,111,97,46.6

@@ -1,0 +1,87 @@
+LOCUS       9N2C_16                 1542 bp    RNA     linear   BCT 19-MAR-2025
+DEFINITION  Chain 16, 16S ribosomal RNA (rRNA) from the rrnH operon.
+ACCESSION   9N2C_16
+VERSION     9N2C_16
+KEYWORDS    .
+SOURCE      Escherichia coli K-12
+  ORGANISM  Escherichia coli K-12
+            Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria;
+            Enterobacterales; Enterobacteriaceae; Escherichia.
+REFERENCE   1  (bases 1 to 1542)
+  AUTHORS   Kurylo,C.M., Parks,M.M., Juette,M.F., Zinshteyn,B., Altman,R.B.,
+            Thibado,J.K., Vincent,C.T. and Blanchard,S.C.
+  TITLE     Endogenous rRNA Sequence Variation Can Regulate Stress Response Gene
+            Expression and Phenotype
+  JOURNAL   Cell Rep 25 (1), 236-248 (2018)
+   PUBMED   30282032
+REFERENCE   2  (bases 1 to 1542)
+  AUTHORS   Welfer,G.A., Brady,R.A., Natchiar,S.K., Watson,Z.L., Rundlet,E.J.,
+            Alejo,J.L., Singh,A.P., Mishra,N.K., Altman,R.B. and Blanchard,S.C.
+  TITLE     Impacts of ribosomal RNA sequence variation on gene expression and
+            phenotype
+  JOURNAL   Philos Trans R Soc Lond B Biol Sci 380 (1921), 20230379 (2025)
+   PUBMED   40045785
+REFERENCE   3  (bases 1 to 1542)
+  AUTHORS   Welfer,G.A., Brady,R.A., Natchiar,S.K., Watson,Z.L., Rundlet,E.J.,
+            Alejo,J.L., Singh,A.P., Mishra,N.K., Altman,R.B. and Blanchard,S.C.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (28-JAN-2025)
+COMMENT     Impacts of ribosomal RNA sequence variation on gene expression and
+            phenotype: Cryo-EM structure of the rrsH ribosome (HBB-70S).
+FEATURES             Location/Qualifiers
+     source          1..1542
+                     /organism="Escherichia coli K-12"
+                     /mol_type="other RNA"
+                     /db_xref="taxon:83333"
+     NonStdRes       1
+                     /non_std_residue="A RNA 5'OH"
+     NonStdRes       516
+                     /non_std_residue="PSU RNA"
+     NonStdRes       527
+                     /non_std_residue="G7M RNA"
+     NonStdRes       966
+                     /non_std_residue="2MG RNA"
+     NonStdRes       967
+                     /non_std_residue="5MC RNA"
+     NonStdRes       1207
+                     /non_std_residue="2MG RNA"
+     NonStdRes       1402
+                     /non_std_residue="4OC RNA"
+     NonStdRes       1407
+                     /non_std_residue="5MC RNA"
+     NonStdRes       1498
+                     /non_std_residue="UR3 RNA"
+     NonStdRes       1516
+                     /non_std_residue="2MG RNA"
+     NonStdRes       1518
+                     /non_std_residue="MA6 RNA"
+     NonStdRes       1519
+                     /non_std_residue="MA6 RNA"
+ORIGIN
+        1 naattgaaga gtttgatcat ggctcagatt gaacgctggc ggcaggccta acacatgcaa
+       61 gtcgaacggt aacaggaaga agcttgcttc tttgctgacg agtggcggac gggtgagtaa
+      121 tgtctgggaa actgcctgat ggagggggat aactactgga aacggtagct aataccgcat
+      181 aacgtcgcaa gaccaaagag ggggaccttc gggcctcttg ccatcggatg tgcccagatg
+      241 ggattagcta gtaggtgggg taacggctca cctaggcgac gatccctagc tggtctgaga
+      301 ggatgaccag ccacactgga actgagacac ggtccagact cctacgggag gcagcagtgg
+      361 ggaatattgc acaatgggcg caagcctgat gcagccatgc cgcgtgtatg aagaaggcct
+      421 tcgggttgta aagtactttc agcggggagg aagggagtaa agttaatacc tttgctcatt
+      481 gacgttaccc gcagaagaag caccggctaa ctccgngcca gcagccncgg taatacggag
+      541 ggtgcaagcg ttaatcggaa ttactgggcg taaagcgcac gcaggcggtt tgttaagtca
+      601 gatgtgaaat ccccgggctc aacctgggaa ctgcatctga tactggcaag cttgagtctc
+      661 gtagaggggg gtagaattcc aggtgtagcg gtgaaatgcg tagagatctg gaggaatacc
+      721 ggtggcgaag gcggccccct ggacgaagac tgacgctcag gtgcgaaagc gtggggagca
+      781 aacaggatta gataccctgg tagtccacgc cgtaaacgat gtcgacttgg aggttgtgcc
+      841 cttgaggcgt ggcttccgga gctaacgcgt taagtcgacc gcctggggag tacggccgca
+      901 aggttaaaac tcaaatgaat tgacgggggc ccgcacaagc ggtggagcat gtggtttaat
+      961 tcgatnnaac gcgaagaacc ttacctggtc ttgacatcca cagaactttc cagagatgga
+     1021 ttggtgcctt cgggaactgt gagacaggtg ctgcatggct gtcgtcagct cgtgttgtga
+     1081 aatgttgggt taagtcccgc aacgagcgca acccttatct tttgttgcca gcggtccggc
+     1141 cgggaactca aaggagactg ccagtgataa actggaggaa ggtggggatg acgtcaagtc
+     1201 atcatgnccc ttacgaccag ggctacacac gtgctacaat ggcgcataca aagagaagcg
+     1261 acctcgcgag agcaagcgga cctcataaag tgcgtcgtag tccggattgg agtctgcaac
+     1321 tcgactccat gaagtcggaa tcgctagtaa tcgtggatca gaatgccacg gtgaatacgt
+     1381 tcccgggcct tgtacacacc gnccgtnaca ccatgggagt gggttgcaaa agaagtaggt
+     1441 agcttaacct tcgggagggc gcttaccact ttgtgattca tgactggggt gaagtcgnaa
+     1501 caaggtaacc gtaggngnnc ctgcggttgg atcacctcct ta
+//

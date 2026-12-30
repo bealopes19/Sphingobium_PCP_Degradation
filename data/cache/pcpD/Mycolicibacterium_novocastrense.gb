@@ -1,0 +1,63 @@
+LOCUS       OP580796                1420 bp    DNA     linear   BCT 10-OCT-2022
+DEFINITION  Mycolicibacterium novocastrense strain 143 16S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   OP580796
+VERSION     OP580796.1
+KEYWORDS    .
+SOURCE      Mycolicibacterium novocastrense (Mycobacterium novocastrense)
+  ORGANISM  Mycolicibacterium novocastrense
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes; Mycobacteriales;
+            Mycobacteriaceae; Mycobacterium; Mycobacterium (subgen.
+            Mycolicibacterium).
+REFERENCE   1  (bases 1 to 1420)
+  AUTHORS   Moghaddam,S., Nojoomi,F., Dabbagh Moghaddam,A., Mohammadimehr,M.,
+            Sakhaee,F., Masoumi,M., Siadat,S.D. and Fateh,A.
+  TITLE     Isolation of Nontuberculous Mycobacteria Species from Different
+            Water Sources: A Study of Six Hospitals in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1420)
+  AUTHORS   Moghaddam,S., Nojoomi,F., Dabbagh Moghaddam,A., Mohammadimehr,M.,
+            Sakhaee,F., Masoumi,M., Siadat,S.D. and Fateh,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-SEP-2022) Department of Mycobacteriology and Pulmonary
+            Research, Pasteur Institute of Iran (IPI), No. 69, 12th Farwardin
+            Ave, Tehran 1316943551, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1420
+                     /organism="Mycolicibacterium novocastrense"
+                     /mol_type="genomic DNA"
+                     /strain="143"
+                     /isolation_source="water"
+                     /db_xref="taxon:59813"
+                     /geo_loc_name="Iran"
+     rRNA            <1..>1420
+                     /product="16S ribosomal RNA"
+ORIGIN
+        1 aggctcagga cgaacgctgg cggcgtgctt aacacatgca agtcgaacgg aaaggccctt
+       61 tcgggggtac tcgagtggcg aacgggtgag taacacgtgg gtgatctgcc ctgcactttg
+      121 ggataagcct gggaaactgg gtctaatacc gaatatttcc ttttggtcgc atggctggga
+      181 ggggaaagct tttgcggtgt gggatgggcc cgcggcctat cagcttgttg gtgaggttat
+      241 ggcttaccaa ggcgacgacg ggtagccggc ctgagagggt gaccggccac actgggactg
+      301 agatacggcc cagactccta cgggaggcag cagtggggaa tattgcacaa tgggcgcaag
+      361 cctgatgcag cgacgccgcg tgggggatga cggccttcgg gttgtaaacc tctttcaata
+      421 gggacgaagc gtaagtgacg gtacctatag aagaaggacc ggccaactac gtgccagcag
+      481 ccgcggtaat acgtagggtc cgagcgttgt ccggaattac tgggcgtaaa gagctcgtag
+      541 gtggtgtgtc gcgtcgtccg tgaaaactca cagcttaact gtgggcgtgc gggcgatacc
+      601 cccagacttg agtactgcag gggagactgg aattcctggt gtagcggtgg aatgcgcaga
+      661 tatcaggagg aacaccggtg gcgaaggcgg gtctctgggc agtaactgac gctgaggagc
+      721 gaaagcgtgg ggagcgaaca ggattagata ccctggtagt ccacgccgta aacggtgggt
+      781 actaggtgtg ggtttccttc cttgggatcc gtgccgtagc taacgcatta agtaccccgc
+      841 ctggggagta cggccgcaag gctaaaactc aaagaaattg acgggggccc gcacaagcgg
+      901 cggagcatgt ggattaattc gatgcaacgc gaagaacctt acctgggttt gacatgcaca
+      961 ggacgactgc agagatgtgg tttcccttgt ggcctgtgtg caggtggtgc atggctgtcg
+     1021 tcagctcgtg tcgtgagatg ttgggttaag tcccgcaacg agcgcaaccc ttgtctcatg
+     1081 ttgccagcgc gttatggcgg ggactcgtga gagactgccg gggtcaactc ggaggaaggt
+     1141 ggggatgacg tcaagtcatc atgcccctta tgtccagggc ttcacacatg ctacaatggc
+     1201 cggtacaaag ggctgcgatg ccgtgaggtg gagcgaatcc tttcaaagcc ggtctcagtt
+     1261 cggatcgggg tctgcaactc gaccccgtga agtcggagtc gctagtaatc gcagatcagc
+     1321 aacgctgcgg tgaatacgtt cccgggcctt gtacacaccg cccgtcacgt catgaaagtc
+     1381 ggtaacaccc gaagccggtg gcctaacccc ttgtgggagg
+//

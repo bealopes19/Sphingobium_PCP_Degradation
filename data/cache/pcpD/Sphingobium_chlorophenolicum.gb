@@ -1,0 +1,59 @@
+LOCUS       OP986470                1487 bp    DNA     linear   BCT 17-DEC-2022
+DEFINITION  Sphingobium chlorophenolicum strain AFS002732 16S ribosomal RNA
+            gene, partial sequence.
+ACCESSION   OP986470
+VERSION     OP986470.1
+KEYWORDS    .
+SOURCE      Sphingobium chlorophenolicum (Sphingomonas chlorophenolica)
+  ORGANISM  Sphingobium chlorophenolicum
+            Bacteria; Pseudomonadati; Pseudomonadota; Alphaproteobacteria;
+            Sphingomonadales; Sphingobiaceae; Sphingobium.
+REFERENCE   1  (bases 1 to 1487)
+  AUTHORS   Twizeyimana,M.
+  TITLE     Diverse environmental bacteria displaying activity against
+            Phakopsora pachyrhizi, the cause of soybean rust
+  JOURNAL   Front Plant Sci (2022) In press
+REFERENCE   2  (bases 1 to 1487)
+  AUTHORS   Twizeyimana,M. and Dove,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (08-DEC-2022) Research, AgBiome, 104 T. W. Alexander
+            Drive, Research Triangle Park, NC 27709, USA
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: CLC v. 8.0.2
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1487
+                     /organism="Sphingobium chlorophenolicum"
+                     /mol_type="genomic DNA"
+                     /strain="AFS002732"
+                     /db_xref="taxon:46429"
+     rRNA            <1..>1487
+                     /product="16S ribosomal RNA"
+ORIGIN
+        1 aaacttgaga gtttgatcct ggctcagaac gaacgctggc ggcatgccta atacatgcaa
+       61 gtcgaacgat cacttcggtg atagtggcgc acgggtgcgt aacgcgtggg aatctgccct
+      121 tgggttcgga ataacgtctg gaaacggacg ctaataccgg atgatgacgt aagtccaaag
+      181 atttatcgcc cagggatgag cccgcgtagg attagctagt tggtgaggta aaggctcacc
+      241 aaggcgacga tccttagctg gtctgagagg atgatcagcc acactgggac tgagacacgg
+      301 cccagactcc tacgggaggc agcagtaggg aatattggac aatgggggca accctgatcc
+      361 agcaatgccg cgtgagtgat gaaggcctta gggttgtaaa gctcttttac ccgggatgat
+      421 aatgacagta ccgggagaat aagccccggc taactccgtg ccagcagccg cggtaatacg
+      481 gagggggcta gcgttgttcg gaattactgg gcgtaaagcg cacgtaggcg gcgatttaag
+      541 tcaggggtga aagcccagtg ctcaacactg gaactgcctt tgagactgga ttgcttgaat
+      601 cacggagagg tgggtggaat tccgagtgta gaggtgaaat tcgtagatat tcggaagaac
+      661 accagtggcg aaggcggccc actggacgtg tattgacgct gaggtgcgaa agcgtgggga
+      721 gcaaacagga ttagataccc tggtagtcca cgccgtaaac gatgataact agctgctggg
+      781 gtgcatggca tttcagtggc gcagctaacg cattaagtta tccgcctggg gagtacggtc
+      841 gcaagattaa aactcaaagg aattgacggg ggcctgcaca agcggtggag catgtggttt
+      901 aattcgaagc aacgcgcaga accttaccaa cgtttgacat ccctatcgcg gatcgtggag
+      961 acactttcct tcagttcggc tggataggtg acaggtgctg catggctgtc gtcagctcgt
+     1021 gtcgtgagat gttgggttaa gtcccgcaac gagcgcaacc ctcgccttta gttgccatca
+     1081 ttcagttggg tactctaaag gaaccgccgg tgataagccg gaggaaggtg gggatgacgt
+     1141 caagtcctca tggcccttac gcgttgggct acacacgtgc tacaatggcg actacagtgg
+     1201 gcagccactc cgcgaggagg agctaatctc caaaagtcgt ctcagttcgg attgttctct
+     1261 gcaactcgag agcatgaagg cggaatcgct agtaatcgcg gatcagcatg ccgcggtgaa
+     1321 tacgttccca ggccttgtac acaccgcccg tcacaccatg ggagttggat tcactcgaag
+     1381 gcgttgagct aaccgcaagg aggcaggcga ccacagtggg tttagcgact ggggtgaagt
+     1441 cgtaacaagg tagccgtagg ggaacctgcg gctggatcac ctccttt
+//

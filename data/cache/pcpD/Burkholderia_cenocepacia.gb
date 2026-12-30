@@ -1,0 +1,67 @@
+LOCUS       QB539671                1441 bp    DNA     linear   BCT 21-DEC-2026
+DEFINITION  Burkholderia cenocepacia strain BP5 16S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   QB539671
+VERSION     QB539671.1
+KEYWORDS    .
+SOURCE      Burkholderia cenocepacia
+  ORGANISM  Burkholderia cenocepacia
+            Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria;
+            Burkholderiales; Burkholderiaceae; Burkholderia; Burkholderia
+            cepacia complex.
+REFERENCE   1  (bases 1 to 1441)
+  AUTHORS   Sun,G., Gong,J., Liu,L., Li,W., Xu,C., Wang,R., Chen,Z., Sun,J.,
+            Zhang,B. and Liu,Y.
+  TITLE     Screening and Characterization of Phosphate-Solubilizing Bacteria
+            from the Tobacco Rhizosphere: Insights into Root Growth Promotion
+            from Transcriptomic Analysis
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1441)
+  AUTHORS   Sun,G., Gong,J., Liu,L., Li,W., Xu,C., Wang,R., Chen,Z., Sun,J.,
+            Zhang,B. and Liu,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-DEC-2026) School of Life Sciences, Hubei University,
+            Youyi Street, Wuhan, Hubei 430062, China
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: FLASH v. 1.2.11; DADA2 v. 1.30.0
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+            Sequences were screened for chimeras by the submitter using DADA2
+            1.30.0.
+FEATURES             Location/Qualifiers
+     source          1..1441
+                     /organism="Burkholderia cenocepacia"
+                     /mol_type="genomic DNA"
+                     /strain="BP5"
+                     /db_xref="taxon:95486"
+                     /geo_loc_name="China: Hubei, Wuhan"
+                     /collection_date="15-Jul-2026"
+     rRNA            <1..>1441
+                     /product="16S ribosomal RNA"
+ORIGIN
+        1 gcatccttac acatgcaagt cgaacggcag cacgggtgct tgcacctggt ggcgagtggc
+       61 gaacgggtga gtaatacatc ggaacatgtc ctgtagtggg ggatagcccg gcgaaagccg
+      121 gattaatacc gcatacgatc cacggatgaa agcgggggac cttcgggcct cgcgctatag
+      181 ggttggccga tggctgatta gctagttggt ggggtaaagg cctaccaagg cgacgatcag
+      241 tagctggtct gagaggacga ccagccacac tgggactgag acacggccca gactcctacg
+      301 ggaggcagca gtggggaatt ttggacaatg ggcgaaagcc tgatccagca atgccgcgtg
+      361 tgtgaagaag gccttcgggt tgtaaagcac ttttgtccgg aaagaaatcc ttggttctaa
+      421 tacagccggg ggatgacggt accggaagaa taagcaccgg ctaactacgt gccagcagcc
+      481 gcggtaatac gtagggtgcg agcgttaatc ggaattactg ggcgtaaagc gtgcgcaggc
+      541 ggtttgctaa gaccgatgtg aaatccccgg gctcaacctg ggaactgcat tggtgactgg
+      601 caggctagag tatggcagag gggggtagaa ttccacgtgt agcagtgaaa tgcgtagaga
+      661 tgtggaggaa taccgatggc gaaggcagcc ccctgggcca atactgacgc tcatgcacga
+      721 aagcgtgggg agcaaacagg attagatacc ctggtagtcc acgccctaaa cgatgtcaac
+      781 tagttgttgg ggattcattt ccttagtaac gtagctaacg cgtgaagttg accgcctggg
+      841 gagtacggtc gcaagattaa aactcaaagg aattgacggg gacccgcaca agcggtggat
+      901 gatgtggatt aattcgatgc aacgcgaaaa accttaccta cccttgacat ggtcggaatc
+      961 ccgctgagag gtgggagtgc tcgaaagaga accggcgcac aggtgctgca tggctgtcgt
+     1021 cagctcgtgt cgtgagatgt tgggttaagt cccgcaacga gcgcaaccct tgtccttagt
+     1081 tgctacgcaa gagcactcta aggagactgc cggtgacaaa ccggaggaag gtggggatga
+     1141 cgtcaagtcc tcatggccct tatgggtagg gcttcacacg tcatacaatg gtcggaacag
+     1201 agggttgcca acccgcgagg gggagctaat cccagaaaac cgatcgtagt ccggattgca
+     1261 ctctgcaact cgagtgcatg aagctggaat cgctagtaat cgcggatcag catgccgcgg
+     1321 tgaatacgtt cccgggtctt gtacacaccg cccgtcacac catgggagtg ggttttacca
+     1381 gaagtggcta gtctaaccgc aaggaggacg gtcaccacgg taggattcat gactggggtg
+     1441 a
+//

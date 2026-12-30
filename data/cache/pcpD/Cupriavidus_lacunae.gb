@@ -1,0 +1,58 @@
+LOCUS       MG745916                1468 bp    DNA     linear   BCT 06-JAN-2020
+DEFINITION  Cupriavidus lacunae 16S ribosomal RNA gene, partial sequence.
+ACCESSION   MG745916
+VERSION     MG745916.1
+KEYWORDS    .
+SOURCE      Cupriavidus lacunae
+  ORGANISM  Cupriavidus lacunae
+            Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria;
+            Burkholderiales; Burkholderiaceae; Cupriavidus.
+REFERENCE   1  (bases 1 to 1468)
+  AUTHORS   Feng,T., Kim,K.H., Oh,J. and Jeon,C.O.
+  TITLE     Cupriavidus lacunae sp. nov., isolated from pond-side soil
+  JOURNAL   Antonie Van Leeuwenhoek 112 (4), 543-551 (2019)
+   PUBMED   30317454
+REFERENCE   2  (bases 1 to 1468)
+  AUTHORS   Feng,T.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-JAN-2018) Life Science, Chung-Ang University, 84
+            Heukseok-Ro, Dongjak-Gu, seoul 06974, Republic of Korea
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1468
+                     /organism="Cupriavidus lacunae"
+                     /mol_type="genomic DNA"
+                     /strain="S23"
+                     /type_material="type material of Cupriavidus lacunae"
+                     /db_xref="taxon:2666307"
+     rRNA            <1..>1468
+                     /product="16S ribosomal RNA"
+ORIGIN
+        1 ggctcagatt gaacgctggc ggcatgcctt acacatgcaa gtcgaacggc agcacgggag
+       61 caatcctggt ggcgagtggc gaacgggtga gtaatacatc ggaacgtgcc ctgtagtggg
+      121 ggataactag tcgaaagatt agctaatacc gcatacgacc tgagggtgaa agcgggggac
+      181 cgcaaggcct cgcgctacag gagcggccga tgtctgatta gctagttggt ggggtaaaag
+      241 cctaccaagg cgacgatcag tagctggtct gagaggacga tcagccacac tgggactgag
+      301 acacggccca gactcctacg ggaggcagca gtggggaatt ttggacaatg ggggcaaccc
+      361 tgatccagca atgccgcgtg tgtgaagaag gccttcgggt tgtaaagcac ttttgtccgg
+      421 aaagaaatgg cctgggctaa tacctcgggt cgatgacggt accggaagaa taagcaccgg
+      481 ctaactacgt gccagcagcc gcggtaatac gtagggtgcg agcgttaatc ggaattactg
+      541 ggcgtaaagc gtgcgcaggc ggttttgtaa gacaggcgtg aaatccccga gctcaacttg
+      601 ggaatggcgc ttgtgactgc aaggctagag tatgtcagag gggggtagaa ttccacgtgt
+      661 agcagtgaaa tgcgtagaga tgtggaggaa taccgatggc gaaggcagcc ccctgggacg
+      721 tcactgacgc tcatgcacga aagcgtgggg agcaaacagg attagatacc ctggtagtcc
+      781 acgccctaaa cgatgtcaac tagttgttgg ggattcattt cttcagtaac gtagctaacg
+      841 cgtgaagttg accgcctggg gagtacggtc gcaagattaa aactcaaagg aattgacggg
+      901 gacccgcaca agcggtggat gatgtggatt aattcgatgc aacgcgaaaa accttaccta
+      961 cccttgacat gccactaacg aagcaragat gcattaggtg cccgaaaggg aaagtggaca
+     1021 caggtgctgc atggctgtcg tcagctcgtg tcgtgagatg ttgggttaag tcccgcaacg
+     1081 agcgcaaccc ttgtctctag ttgctacgaa agggcactct agagagactg ccggtgacaa
+     1141 accggaggaa ggtggggatg acgtcaagtc ctcatggccc ttatgggtag ggcttcacac
+     1201 gtcatacaat ggtgcgtaca gagggttgcc aacccgcgag ggggagctaa tcccagaaaa
+     1261 cgcatcgtag tccggatcgt agtctgcaac tcgactacgt gaagctggaa tcgctagtaa
+     1321 tcgcggatca gcatgccgcg gtgaatacgt tcccgggtct tgtacacacc gcccgtcaca
+     1381 ccatgggagt gggttttgcc agaagtagtt agcctaaccg caaggagggc gattaccacg
+     1441 gcagggttca tgactggggt gaagtcta
+//

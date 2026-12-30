@@ -1,0 +1,58 @@
+LOCUS       PZ263866                1517 bp    DNA     linear   BCT 18-SEP-2026
+DEFINITION  Achromobacter aegrifaciens strain SXZY 16S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   PZ263866
+VERSION     PZ263866.1
+KEYWORDS    .
+SOURCE      Achromobacter aegrifaciens
+  ORGANISM  Achromobacter aegrifaciens
+            Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria;
+            Burkholderiales; Alcaligenaceae; Achromobacter.
+REFERENCE   1  (bases 1 to 1517)
+  AUTHORS   Wang,j.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-APR-2026) High Magnetic Field Laboratory, Chinese
+            academy of sciences, Shushanhu, Hefei, Anhui 230031, China
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Unicycler v. unknown
+            Sequencing Technology :: PacBio
+            ##Assembly-Data-END##
+            Sequences were screened for chimeras by the submitter using UCHIME.
+FEATURES             Location/Qualifiers
+     source          1..1517
+                     /organism="Achromobacter aegrifaciens"
+                     /mol_type="genomic DNA"
+                     /strain="SXZY"
+                     /db_xref="taxon:1287736"
+                     /geo_loc_name="China: Shaanxi"
+                     /collection_date="2025"
+     rRNA            <1..>1517
+                     /product="16S ribosomal RNA"
+ORIGIN
+        1 agagtttgat cctggctcag attgaacgct agcgggatgc cttacacatg caagtcgaac
+       61 ggcagcacgg acttcggtct ggtggcgagt ggcgaacggg tgagtaatgt atcggaacgt
+      121 gcccagtagc gggggataac tacgcgaaag cgtagctaat accgcatacg ccctacgggg
+      181 gaaagcaggg gatcgcaaga ccttgcacta ttggagcggc cgatatcgga ttagctagtt
+      241 ggtggggtaa cggctcacca aggcgacgat ccgtagctgg tttgagagga cgaccagcca
+      301 cactgggact gagacacggc ccagactcct acgggaggca gcagtgggga attttggaca
+      361 atggggaaac cctgatccag ccatcccgcg tgtgcgatga aggccttcgg gttgtaaagc
+      421 acttttggca ggaaagaaac gtcatgggtt aataccccgt gaaactgacg gtacctgcag
+      481 aataagcacc ggctaactac gtgccagcag ccgcggtaat acgtagggtg caagcgttaa
+      541 tcggaattac tgggcgtaaa gcgtgcgcag gcggttcgga aagaaagatg tgaaatccca
+      601 gagcttaact ttggaactgc atttttaact accgggctag agtgtgtcag agggaggtgg
+      661 aattccgcgt gtagcagtga aatgcgtaga tatgcggagg aacaccgatg gcgaaggcag
+      721 cctcctggga taacactgac gctcatgcac gaaagcgtgg ggagcaaaca ggattagata
+      781 ccctggtagt ccacgcccta aacgatgtca actagctgtt ggggccttcg ggccttggta
+      841 gcgcagctaa cgcgtgaagt tgaccgcctg gggagtacgg tcgcaagatt aaaactcaaa
+      901 ggaattgacg gggacccgca caagcggtgg atgatgtgga ttaattcgat gcaacgcgaa
+      961 aaaccttacc tacccttgac atgtctggaa tcctgaagag atttaggagt gctcgcaaga
+     1021 gaaccggaac acaggtgctg catggctgtc gtcagctcgt gtcgtgagat gttgggttaa
+     1081 gtcccgcaac gagcgcaacc cttgtcatta gttgctacga aagggcactc taatgagact
+     1141 gccggtgaca aaccggagga aggtggggat gacgtcaagt cctcatggcc cttatgggta
+     1201 gggcttcaca cgtcatacaa tggtcgggac agagggtcgc caacccgcga gggggagcca
+     1261 atcccagaaa cccgatcgta gtccggatcg cagtctgcaa ctcgactgcg tgaagtcgga
+     1321 atcgctagta atcgcggatc agcatgtcgc ggtgaatacg ttcccgggtc ttgtacacac
+     1381 cgcccgtcac accatgggag tgggttttac cagaagtagt tagcctaacc gtaagggggc
+     1441 gattaccacg gtaggattca tgactggggt gaagtcgtaa caaggtagcc gtatcggaag
+     1501 gtgcggctgg atcacct
+//
