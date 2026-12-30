@@ -116,8 +116,8 @@ TIM+I+G4          -7829.708   15707.416 - 9.5e-013   15708.199 - 1.03e-012   158
 TIMe+I+G4         -7829.710   15707.420 - 9.48e-013   15708.203 - 1.03e-012   15835.848 - 1.13e-010
 TIMe+I+G4         -7829.710   15707.420 - 9.48e-013   15708.203 - 1.03e-012   15835.848 - 1.13e-010
 HKY+R2            -7837.419   15718.838 - 3.14e-015   15719.497 - 3.64e-015   15836.564 - 7.91e-011
-K2P+R2            -7837.455   15718.909 - 3.03e-015   15719.569 - 3.51e-015   15836.635 - 7.64e-011
-K2P+R2            -7837.455   15718.909 - 3.03e-015   15719.569 - 3.51e-015   15836.635 - 7.64e-011
+K2P+R2            -7837.455   15718.910 - 3.03e-015   15719.569 - 3.51e-015   15836.635 - 7.64e-011
+K2P+R2            -7837.455   15718.910 - 3.03e-015   15719.569 - 3.51e-015   15836.635 - 7.64e-011
 TPM2u+F+I+G4      -7822.829   15697.659 - 1.25e-010   15698.576 - 1.27e-010   15836.789 - 7.07e-011
 K3Pu+F+I+G4       -7822.873   15697.746 - 1.2e-010   15698.663 - 1.22e-010   15836.876 - 6.77e-011
 TPM3u+I+G4        -7834.430   15714.861 - 2.3e-014   15715.580 - 2.58e-014   15837.937 - 3.98e-011
@@ -177,11 +177,11 @@ JC+I+G4           -7895.092   15832.184 - 7.67e-040   15832.785 - 9.15e-040   15
 JC+I+G4           -7895.092   15832.184 - 7.67e-040   15832.785 - 9.15e-040   15944.558 - 2.8e-034
 F81+F+I+G4        -7884.745   15817.490 - 1.19e-036   15818.273 - 1.3e-036   15945.918 - 1.42e-034
 F81+R2            -7896.777   15835.554 - 1.42e-040   15836.155 - 1.7e-040   15947.928 - 5.2e-035
-JC+R2             -7896.824   15835.648 - 1.36e-040   15836.250 - 1.62e-040   15948.022 - 4.96e-035
-JC+R2             -7896.824   15835.648 - 1.36e-040   15836.250 - 1.62e-040   15948.022 - 4.96e-035
+JC+R2             -7896.824   15835.648 - 1.36e-040   15836.250 - 1.62e-040   15948.023 - 4.96e-035
+JC+R2             -7896.824   15835.648 - 1.36e-040   15836.250 - 1.62e-040   15948.023 - 4.96e-035
 F81+F+R2          -7886.774   15821.548 - 1.56e-037   15822.331 - 1.7e-037   15949.976 - 1.87e-035
 JC+I+R2           -7896.183   15836.365 - 9.48e-041   15837.025 - 1.1e-040   15954.091 - 2.39e-036
-JC+R3             -7895.261   15836.523 - 8.76e-041   15837.243 - 9.85e-041   15959.600 - 1.52e-037
+JC+R3             -7895.261   15836.523 - 8.76e-041   15837.243 - 9.85e-041   15959.599 - 1.52e-037
 JC+I+R3           -7895.116   15838.231 - 3.73e-041   15839.014 - 4.06e-041   15966.659 - 4.45e-039
 JC+I              -7920.061   15880.122 - 2.99e-050   15880.668 - 3.66e-050   15987.145 - 1.59e-043
 JC                -8218.060   16474.119 - 3.09e-179   16474.613 - 3.89e-179   16575.791 - 2.38e-171
@@ -271,7 +271,7 @@ Numbers in parentheses are  ultrafast bootstrap support (%)
 
 Tree in newick format:
 
-(Achromobacter_aegrifaciens:0.0025948868,Alcaligenes_sp_NyZ215:0.0009674549,(((((Bradyrhizobium_altum:0.0031332089,Bradyrhizobium_embrapense:0.0954394855)100:0.1132219930,Sphingobium_chlorophenolicum:0.0950353669)100:0.0900838886,Mycolicibacterium_novocastrense:0.2781275161)100:0.0788216582,((Ectopseudomonas_oleovorans:0.0111782526,Pseudomonas_putida:0.0175425206)100:0.0572066670,Escherichia_coli_K-12:0.1309177187)77:0.0338581339)100:0.1025100189,(Burkholderia_cenocepacia:0.0516537179,Cupriavidus_lacunae:0.0452172539)94:0.0330749944)100:0.0475037092);
+(Achromobacter_aegrifaciens:0.0025948868,Alcaligenes_sp_NyZ215:0.0009674549,(((((Bradyrhizobium_altum:0.0031331915,Bradyrhizobium_embrapense:0.0954394555)100:0.1132219930,Sphingobium_chlorophenolicum:0.0950351751)100:0.0900843221,Mycolicibacterium_novocastrense:0.2781268831)100:0.0788224511,((Ectopseudomonas_oleovorans:0.0111782526,Pseudomonas_putida:0.0175425206)100:0.0572066670,Escherichia_coli_K-12:0.1309177186)77:0.0338579671)100:0.1025100193,(Burkholderia_cenocepacia:0.0516537179,Cupriavidus_lacunae:0.0452172539)94:0.0330749944)100:0.0475037092);
 
 CONSENSUS TREE
 --------------
@@ -309,7 +309,7 @@ Numbers in parentheses are bootstrap supports (%)
 
 Consensus tree in newick format: 
 
-(Achromobacter_aegrifaciens:0.0025879165,Alcaligenes_sp_NyZ215:0.0009697160,(((((Bradyrhizobium_altum:0.0031342584,Bradyrhizobium_embrapense:0.0954146423)100:0.1131825595,Sphingobium_chlorophenolicum:0.0950247522)100:0.0900313208,Mycolicibacterium_novocastrense:0.2780549664)100:0.0788314235,((Ectopseudomonas_oleovorans:0.0111815970,Pseudomonas_putida:0.0175375142)100:0.0572003572,Escherichia_coli_K-12:0.1308935494)77:0.0338517194)100:0.1024939069,(Burkholderia_cenocepacia:0.0516501231,Cupriavidus_lacunae:0.0452113907)94:0.0330668135)100:0.0475015056);
+(Achromobacter_aegrifaciens:0.0025879165,Alcaligenes_sp_NyZ215:0.0009697160,(((((Bradyrhizobium_altum:0.0031342584,Bradyrhizobium_embrapense:0.0954146423)100:0.1131825595,Sphingobium_chlorophenolicum:0.0950247521)100:0.0900313208,Mycolicibacterium_novocastrense:0.2780549664)100:0.0788314235,((Ectopseudomonas_oleovorans:0.0111815970,Pseudomonas_putida:0.0175375142)100:0.0572003572,Escherichia_coli_K-12:0.1308935494)77:0.0338517194)100:0.1024939069,(Burkholderia_cenocepacia:0.0516501231,Cupriavidus_lacunae:0.0452113907)94:0.0330668135)100:0.0475015056);
 
 ALISIM COMMAND
 --------------
@@ -330,7 +330,7 @@ For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
 TIME STAMP
 ----------
 
-Date and time: Wed Dec 30 02:04:14 2026
-Total CPU time used: 49.359375 seconds (0h:0m:49s)
-Total wall-clock time used: 24.6044924 seconds (0h:0m:24s)
+Date and time: Wed Dec 30 17:29:07 2026
+Total CPU time used: 70.1875 seconds (0h:1m:10s)
+Total wall-clock time used: 35.1472905 seconds (0h:0m:35s)
 

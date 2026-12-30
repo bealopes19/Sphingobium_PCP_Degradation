@@ -1,9 +1,9 @@
 ﻿definição,pLDDT mínimo,comparação,n1,n2,r bisserial,p (MW),tabela Fisher,OR (Fisher),p (Fisher),p (MW) Holm,p (Fisher) Holm
-A (principal): contactos 2PIA + UniProt,0,sítio > resto,36,288,0.42,1.74e-06,"[[2, 34], [134, 154]]",0.06760316066725197,3.39e-07,1.39e-05,2.71e-06
-A (principal): contactos 2PIA + UniProt,0,vizinho > distante,73,215,0.04,0.266,"[[31, 42], [103, 112]]",0.8025889967637541,0.252,0.531,0.504
-B: contactos idênticos à 2PIA + UniProt,0,sítio > resto,21,303,0.45,5.53e-05,"[[0, 21], [136, 167]]",0.0,6.6e-06,0.000332,3.96e-05
-B: contactos idênticos à 2PIA + UniProt,0,vizinho > distante,71,232,0.19,0.00378,"[[23, 48], [113, 119]]",0.5046091445427728,0.0107,0.014,0.0322
-C: quatro Cys + resíduos conservados do bolso,0,sítio > resto,16,308,0.44,0.000409,"[[0, 16], [136, 172]]",0.0,0.000125,0.00204,0.000624
-C: quatro Cys + resíduos conservados do bolso,0,vizinho > distante,71,237,0.19,0.00349,"[[22, 49], [114, 123]]",0.48442534908700324,0.00745,0.014,0.0298
-A (principal): contactos 2PIA + UniProt,70,sítio > resto,35,274,0.4,5.85e-06,"[[2, 33], [122, 152]]",0.07550919026328863,1.61e-06,4.1e-05,1.13e-05
-A (principal): contactos 2PIA + UniProt,70,vizinho > distante,69,205,0.04,0.272,"[[28, 41], [94, 111]]",0.8064348728593669,0.267,0.531,0.504
+A (principal): contactos 2PIA + UniProt,0,sítio > resto,36,288,0.44,6.67e-06,"[[19, 17], [249, 39]]",0.17505315379163713,7.96e-06,4e-05,4.78e-05
+A (principal): contactos 2PIA + UniProt,0,vizinho > distante,73,215,0.1,0.112,"[[57, 16], [192, 23]]",0.4267578125,0.0156,0.209,0.0569
+B: contactos idênticos à 2PIA + UniProt,0,sítio > resto,21,303,0.77,1.57e-09,"[[5, 16], [263, 40]]",0.04752851711026616,9.1e-10,1.25e-08,7.28e-09
+B: contactos idênticos à 2PIA + UniProt,0,vizinho > distante,71,232,0.17,0.0139,"[[57, 14], [206, 26]]",0.513869625520111,0.0528,0.0416,0.0569
+C: quatro Cys + resíduos conservados do bolso,0,sítio > resto,16,308,0.82,1.43e-08,"[[3, 13], [265, 43]]",0.0374455732946299,1.28e-08,1e-07,8.98e-08
+C: quatro Cys + resíduos conservados do bolso,0,vizinho > distante,71,237,0.21,0.00326,"[[55, 16], [210, 27]]",0.4419642857142857,0.0174,0.013,0.0569
+A (principal): contactos 2PIA + UniProt,70,sítio > resto,35,274,0.45,7.56e-06,"[[18, 17], [235, 39]]",0.17571964956195243,9.63e-06,4e-05,4.81e-05
+A (principal): contactos 2PIA + UniProt,70,vizinho > distante,69,205,0.1,0.104,"[[53, 16], [182, 23]]",0.4186126373626374,0.0142,0.209,0.0569
